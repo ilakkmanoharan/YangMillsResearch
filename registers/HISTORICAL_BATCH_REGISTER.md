@@ -2,7 +2,7 @@
 
 **Live GitHub read-back:** 45 archived manuscript batches; verified 45 open non-draft PRs and exact current head SHAs in each dedicated repository (135 total, 123 newly opened, 12 existing PR heads extended). Backup private PR URLs intentionally omitted from public artifacts. No merge or new publication inferred.
 
-185 reduction groups; 417 individual hypothesis/proof-target records; 90 explicit open obligations; 188 original Lean references, including 142 with recorded historical acceptance and 46 needing stronger individual audit linkage. No new compiler replay.
+185 reduction groups; 417 individual hypothesis/proof-target records; 90 explicit open obligations; 188 original Lean references, including 188 with recorded historical acceptance, including 46 independently re-linked to original successful checks. No new compiler replay.
 
 The original standalone manuscripts and PDFs remain canonical; the review supplements organize existing analytic results and restricted certificates, not new or duplicate papers. The IRC overview and joint spectral historical preprint remain historical records rather than being represented as single newly solved focal theorems. Additional historical PR candidates still require exact mathematical identity matching.
 
@@ -63,3 +63,7 @@ The original standalone manuscripts and PDFs remain canonical; the review supple
 ## Publication reconciliation
 
 [Individual venue and profile receipts](HISTORICAL_PUBLICATION_RECONCILIATION.md) · [JSON](HISTORICAL_PUBLICATION_RECONCILIATION.json).
+
+## Later evidence recovery
+
+[Exact 111-PR source matching](HISTORICAL_PR_EXACT_MATCHES.md) · [46 recovered exact historical audit receipts](HISTORICAL_EXACT_AUDIT.md). All six affected papers have updated, still non-draft PR heads in all three dedicated repositories. The historical table above records the earlier snapshot; the machine-readable batch register reflects the updated exact head SHAs and check counts.

@@ -8,9 +8,10 @@
     "reductions": 185,
     "hypotheses": 417,
     "original_lean_references": 188,
-    "recorded_verified": 142,
-    "audit_link_required": 46,
-    "open": 90
+    "recorded_verified": 188,
+    "audit_link_required": 0,
+    "open": 90,
+    "historical_exact_audit_recovered": 46
   },
   "records": [
     {
@@ -987,14 +988,14 @@
       "hypothesis_records": 39,
       "historical_lean_references": 20,
       "open": 1,
-      "recorded_verified": 0,
-      "audit_link_required": 20,
+      "recorded_verified": 20,
+      "audit_link_required": 0,
       "canonical": {
         "id": "interaction-rotation-curvature",
         "r": "YangMillsResearch",
         "branch": "reconcile/2026-12-28/interaction-rotation-curvature",
-        "sha": "dcebcfc8b43a036a2ae40088272acf9870d4cde6",
-        "tree": "7594757975b649856a715551eaf2d3d94f74c6c8",
+        "sha": "c01ed243d52362df7305da69dc781de49bbe9635",
+        "tree": "a493c406cdfd422848b1ee2cd7bac206f1467b68",
         "status": "non-draft batch PR",
         "number": 39,
         "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/39",
@@ -1004,13 +1005,14 @@
         "id": "interaction-rotation-curvature",
         "r": "YangMillsMassGapLab",
         "branch": "reconcile/2026-12-28/interaction-rotation-curvature",
-        "sha": "08b9a7a2b235d43eb47ec74dcfbe5154e97d15c6",
-        "tree": "7594757975b649856a715551eaf2d3d94f74c6c8",
+        "sha": "a16ee32bd6bec6f4dab8d9f960eb81b395ede89b",
+        "tree": "a493c406cdfd422848b1ee2cd7bac206f1467b68",
         "status": "non-draft batch PR",
         "number": 26,
         "url": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/26",
         "draft": false
-      }
+      },
+      "historical_exact_audit_recovered": 20
     },
     {
       "id": "ym-gr-01",
@@ -1024,14 +1026,14 @@
       "hypothesis_records": 9,
       "historical_lean_references": 5,
       "open": 1,
-      "recorded_verified": 0,
-      "audit_link_required": 5,
+      "recorded_verified": 5,
+      "audit_link_required": 0,
       "canonical": {
         "id": "ym-gr-01",
         "r": "YangMillsResearch",
         "branch": "reconcile/2026-12-28/ym-gr-01",
-        "sha": "99749aa20c826db68817a5802217893143b27da4",
-        "tree": "329f4a234c56df660d0f4fabb6c5714d085eedff",
+        "sha": "17dbc7a535b37b7728bf314b57354962a945ad0c",
+        "tree": "05e6c8e5295dd54af849ef2d8574b63a2c505ba9",
         "status": "non-draft batch PR",
         "number": 40,
         "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/40",
@@ -1041,13 +1043,14 @@
         "id": "ym-gr-01",
         "r": "YangMillsMassGapLab",
         "branch": "reconcile/2026-12-28/ym-gr-01",
-        "sha": "c3eda07f21e81944ca2f0eeba32a0f16dd6f2267",
-        "tree": "329f4a234c56df660d0f4fabb6c5714d085eedff",
+        "sha": "72a39b406070894642896cf78e9d81aebf75e224",
+        "tree": "05e6c8e5295dd54af849ef2d8574b63a2c505ba9",
         "status": "non-draft batch PR",
         "number": 30,
         "url": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/30",
         "draft": false
-      }
+      },
+      "historical_exact_audit_recovered": 5
     },
     {
       "id": "ym-gr-04",
@@ -1061,14 +1064,14 @@
       "hypothesis_records": 10,
       "historical_lean_references": 5,
       "open": 1,
-      "recorded_verified": 0,
-      "audit_link_required": 5,
+      "recorded_verified": 5,
+      "audit_link_required": 0,
       "canonical": {
         "id": "ym-gr-04",
         "r": "YangMillsResearch",
         "branch": "reconcile/2026-12-28/ym-gr-04",
-        "sha": "442a2967f872281ec112737e78ea756a8319fdd1",
-        "tree": "67365ec8efd77fe2ae296e771c8d8974a18aecff",
+        "sha": "67c453520d9285e8fde1e329e015825c5280ec81",
+        "tree": "91e4d01c1dd00a4aaff45cf7b8dc51d932d53018",
         "status": "non-draft batch PR",
         "number": 42,
         "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/42",
@@ -1078,13 +1081,14 @@
         "id": "ym-gr-04",
         "r": "YangMillsMassGapLab",
         "branch": "reconcile/2026-12-28/ym-gr-04",
-        "sha": "f63b33523c4d85c9586cef9c5eec7348fba81fde",
-        "tree": "67365ec8efd77fe2ae296e771c8d8974a18aecff",
+        "sha": "fff3c69945303e5a826aa1d87848535c1af3f4bd",
+        "tree": "91e4d01c1dd00a4aaff45cf7b8dc51d932d53018",
         "status": "non-draft batch PR",
         "number": 28,
         "url": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/28",
         "draft": false
-      }
+      },
+      "historical_exact_audit_recovered": 5
     },
     {
       "id": "ym-gr-05",
@@ -1098,14 +1102,14 @@
       "hypothesis_records": 9,
       "historical_lean_references": 5,
       "open": 1,
-      "recorded_verified": 0,
-      "audit_link_required": 5,
+      "recorded_verified": 5,
+      "audit_link_required": 0,
       "canonical": {
         "id": "ym-gr-05",
         "r": "YangMillsResearch",
         "branch": "reconcile/2026-12-28/ym-gr-05",
-        "sha": "22b4aa5aec52dd013777b49c97f7d8fa1974450a",
-        "tree": "0cbde1d84b252be1f88c2bfa14d4056e8d09b878",
+        "sha": "9bcd907baef84d710f8928043afb4cdf61e2aee0",
+        "tree": "958096e36e0a3cb3fba7182bd471e07884b63c3a",
         "status": "non-draft batch PR",
         "number": 41,
         "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/41",
@@ -1115,13 +1119,14 @@
         "id": "ym-gr-05",
         "r": "YangMillsMassGapLab",
         "branch": "reconcile/2026-12-28/ym-gr-05",
-        "sha": "b2b8ea49db93344c83a1db3163bb30a3c0ac173a",
-        "tree": "0cbde1d84b252be1f88c2bfa14d4056e8d09b878",
+        "sha": "e0106318a132f02a214d09b37d2135d145999e4c",
+        "tree": "958096e36e0a3cb3fba7182bd471e07884b63c3a",
         "status": "non-draft batch PR",
         "number": 29,
         "url": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/29",
         "draft": false
-      }
+      },
+      "historical_exact_audit_recovered": 5
     },
     {
       "id": "ym-gr-06",
@@ -1135,14 +1140,14 @@
       "hypothesis_records": 9,
       "historical_lean_references": 5,
       "open": 1,
-      "recorded_verified": 0,
-      "audit_link_required": 5,
+      "recorded_verified": 5,
+      "audit_link_required": 0,
       "canonical": {
         "id": "ym-gr-06",
         "r": "YangMillsResearch",
         "branch": "reconcile/2026-12-28/ym-gr-06",
-        "sha": "9b0bc3c4d98131ee9b17f335bc118260a5012de4",
-        "tree": "66fb68290b534817e0ff010a9e3e70718d29bbaf",
+        "sha": "18d14b2711ec993fc33b696ecbbf085fd27749da",
+        "tree": "a0699094c71815a5e1f4e73e3c6620cda54f854d",
         "status": "non-draft batch PR",
         "number": 43,
         "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/43",
@@ -1152,13 +1157,14 @@
         "id": "ym-gr-06",
         "r": "YangMillsMassGapLab",
         "branch": "reconcile/2026-12-28/ym-gr-06",
-        "sha": "b606f661f98f8bdec0fc7751709ad9f58c527cf8",
-        "tree": "66fb68290b534817e0ff010a9e3e70718d29bbaf",
+        "sha": "dcd1edb27386e597f64f30ba6b96f5c740c27286",
+        "tree": "a0699094c71815a5e1f4e73e3c6620cda54f854d",
         "status": "non-draft batch PR",
         "number": 33,
         "url": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/33",
         "draft": false
-      }
+      },
+      "historical_exact_audit_recovered": 5
     },
     {
       "id": "L5D3-W4",
@@ -1616,14 +1622,14 @@
       "hypothesis_records": 11,
       "historical_lean_references": 6,
       "open": 1,
-      "recorded_verified": 0,
-      "audit_link_required": 6,
+      "recorded_verified": 6,
+      "audit_link_required": 0,
       "canonical": {
         "id": "YM-MIDPOINT-OBSTRUCTION",
         "r": "YangMillsResearch",
         "branch": "reconcile/2026-12-28/ym-midpoint-obstruction",
-        "sha": "c8dd5090a0e385959261521daaaac94c2faee022",
-        "tree": "b113fc6411b5be96e5cd2133b908f3c8f05b9c3c",
+        "sha": "db3c2dfcef8a8c8053042edbd251d1dfdb9140b0",
+        "tree": "bb44995610f140f735809ef37019993250cda609",
         "status": "non-draft batch PR",
         "number": 45,
         "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/45",
@@ -1633,13 +1639,14 @@
         "id": "YM-MIDPOINT-OBSTRUCTION",
         "r": "YangMillsMassGapLab",
         "branch": "reconcile/2026-12-28/ym-midpoint-obstruction",
-        "sha": "1c867486bcc6fd6e78173c92ff75dc573e9cde39",
-        "tree": "b113fc6411b5be96e5cd2133b908f3c8f05b9c3c",
+        "sha": "4fe18a0246b3bd3abf33552da93968238e33ded9",
+        "tree": "bb44995610f140f735809ef37019993250cda609",
         "status": "non-draft batch PR",
         "number": 45,
         "url": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/45",
         "draft": false
-      }
+      },
+      "historical_exact_audit_recovered": 6
     },
     {
       "id": "YM-CONDITIONAL-SPECTRAL",

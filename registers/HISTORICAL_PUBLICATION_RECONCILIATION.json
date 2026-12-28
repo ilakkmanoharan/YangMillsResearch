@@ -562,9 +562,10 @@
     "zenodo_record": null,
     "alphaXiv_status": "no_new_submission_verified_in_this_reconciliation",
     "historical_lean_refs": 20,
-    "recorded_historic_checks": 0,
-    "individual_audit_link_required": 20,
-    "open_obligations": 1
+    "recorded_historic_checks": 20,
+    "individual_audit_link_required": 0,
+    "open_obligations": 1,
+    "historical_exact_audit_recovered": true
   },
   {
     "id": "ym-gr-01",
@@ -583,9 +584,10 @@
     "zenodo_record": "https://zenodo.org/records/25699713",
     "alphaXiv_status": "no_new_submission_verified_in_this_reconciliation",
     "historical_lean_refs": 5,
-    "recorded_historic_checks": 0,
-    "individual_audit_link_required": 5,
-    "open_obligations": 1
+    "recorded_historic_checks": 5,
+    "individual_audit_link_required": 0,
+    "open_obligations": 1,
+    "historical_exact_audit_recovered": true
   },
   {
     "id": "ym-gr-04",
@@ -604,9 +606,10 @@
     "zenodo_record": "https://zenodo.org/records/25699713",
     "alphaXiv_status": "no_new_submission_verified_in_this_reconciliation",
     "historical_lean_refs": 5,
-    "recorded_historic_checks": 0,
-    "individual_audit_link_required": 5,
-    "open_obligations": 1
+    "recorded_historic_checks": 5,
+    "individual_audit_link_required": 0,
+    "open_obligations": 1,
+    "historical_exact_audit_recovered": true
   },
   {
     "id": "ym-gr-05",
@@ -625,9 +628,10 @@
     "zenodo_record": "https://zenodo.org/records/25699713",
     "alphaXiv_status": "no_new_submission_verified_in_this_reconciliation",
     "historical_lean_refs": 5,
-    "recorded_historic_checks": 0,
-    "individual_audit_link_required": 5,
-    "open_obligations": 1
+    "recorded_historic_checks": 5,
+    "individual_audit_link_required": 0,
+    "open_obligations": 1,
+    "historical_exact_audit_recovered": true
   },
   {
     "id": "ym-gr-06",
@@ -646,9 +650,10 @@
     "zenodo_record": "https://zenodo.org/records/25699713",
     "alphaXiv_status": "no_new_submission_verified_in_this_reconciliation",
     "historical_lean_refs": 5,
-    "recorded_historic_checks": 0,
-    "individual_audit_link_required": 5,
-    "open_obligations": 1
+    "recorded_historic_checks": 5,
+    "individual_audit_link_required": 0,
+    "open_obligations": 1,
+    "historical_exact_audit_recovered": true
   },
   {
     "id": "L5D3-W4",
@@ -919,9 +924,10 @@
     "zenodo_record": null,
     "alphaXiv_status": "no_new_submission_verified_in_this_reconciliation",
     "historical_lean_refs": 6,
-    "recorded_historic_checks": 0,
-    "individual_audit_link_required": 6,
-    "open_obligations": 1
+    "recorded_historic_checks": 6,
+    "individual_audit_link_required": 0,
+    "open_obligations": 1,
+    "historical_exact_audit_recovered": true
   },
   {
     "id": "YM-CONDITIONAL-SPECTRAL",

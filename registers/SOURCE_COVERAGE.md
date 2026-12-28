@@ -18,3 +18,7 @@ The public mirror and private backup were imported from the same consolidated pu
 ## Individual historical review batches (2026-12-28)
 
 The 45 cataloged manuscripts now each have an open, non-draft individually scoped review PR in all three dedicated repositories. See [exact live PR and paper links](HISTORICAL_BATCH_REGISTER.md) and per-hypothesis matrices. No additional physical hypothesis was proven by this archival reconciliation; 46 original Lean references require stronger exact audit linkage and candidate external PRs require identity verification. The original PDFs and DOI records are retained; no redundant deposits.
+
+## Exact PR and named audit resolution
+
+See [exact 111-PR source matching](HISTORICAL_PR_EXACT_MATCHES.md) and [46 exact audit receipts](HISTORICAL_EXACT_AUDIT.md). All 109 owner PRs had matching substantive source blobs; two official upstream reductions were already merged and are precisely linked without duplicate submissions. All 46 earlier candidate historical Lean references now have exact recovered audit linkage. Open continuum and physical hypotheses remain open.

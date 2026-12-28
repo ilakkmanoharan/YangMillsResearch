@@ -7,7 +7,7 @@
 - Signed-in Zenodo search showed six already-published records or collections by title and scope, and one pre-existing five-paper draft (deposit ID 25705635). The groups below are title/scope matches, not individual DOI assignments or freshly verified uploaded PDF hashes. No new DOI was created. Remaining unmatched deposits require exact independent deduplication and publication; the draft is not listed as published.
 - alphaXiv's Publish interface initially failed with error ID 497fe43f7a; on retry the AI Track advertised submission through alphaXiv MCP. No new alphaXiv submission was verified here. Existing receipts must be reconciled individually before a new deposit.
 - No new official upstream acceptance or other venue acceptance is inferred. Historical jointly credited LeftToSolve reductions and independently merged child proofs retain their original attribution.
-- All 135 owner batch PRs were open, non-draft, and matched their pushed head SHAs on review. The 142 historical checks are not a new CI run. No proof or publication claim is made for 90 open obligations, or for the 46 candidate records needing individual audit linkage. There are still 111 historical source PR candidates requiring exact mathematical identity matching. No Yang–Mills mass-gap solution is claimed.
+- All 135 owner batch PRs were open, non-draft, and matched their pushed head SHAs on review. The 142 historical checks are not a new CI run. No proof or publication claim is made for 90 open obligations, or for the original 46 candidate records (individual audit linkage has now been recovered; see the later addendum). The later exact-source reconciliation resolves the 111 candidate PR records. No Yang–Mills mass-gap solution is claimed.
 
 See the [historical batch register](HISTORICAL_BATCH_REGISTER.md) and [machine-readable per-paper records](HISTORICAL_PUBLICATION_RECONCILIATION.json).
 
@@ -327,3 +327,7 @@ See the [historical batch register](HISTORICAL_BATCH_REGISTER.md) and [machine-r
 - ORCID and Scholar: individual title matched; see profiles above.
 - Zenodo: [published record](https://zenodo.org/records/25646017). alphaXiv: no new submission verified.
 - Historical Lean references: 2; recorded checks: 2; individual audit linkage needed: 0; explicitly open: 2.
+
+## Subsequent historical evidence correction
+
+All 46 individual audit links recovered; see [exact audit receipt](HISTORICAL_EXACT_AUDIT.md). The original per-paper publication snapshot above is retained; updated historical verification status is in the JSON receipt. No change to published DOI/profile records.
