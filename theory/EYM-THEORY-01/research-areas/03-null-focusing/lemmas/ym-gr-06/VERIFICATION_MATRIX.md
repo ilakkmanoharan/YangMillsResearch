@@ -10,10 +10,14 @@ Historical reconciliation dated 2026-12-28. No new kernel run is asserted. A res
 | [R2.H90](reductions/R2/hypotheses/R2.H90.md) | Analytical statement or conditional implication; not newly kernel-verified | — | — |
 | [R3.H90](reductions/R3/hypotheses/R3.H90.md) | Analytical obstruction / scope limitation | — | — |
 | [R80.H1](reductions/R80/hypotheses/R80.H1.md) | OPEN — not discharged | — | — |
-| [R90.H101](reductions/R90/hypotheses/R90.H101.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR06.integrated_focusing` | `a93c0972bbbb30a519da5bc4f38063ec1292b796` |
-| [R90.H102](reductions/R90/hypotheses/R90.H102.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR06.flux_threshold` | `a93c0972bbbb30a519da5bc4f38063ec1292b796` |
-| [R90.H103](reductions/R90/hypotheses/R90.H103.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR06.trapped_proxy` | `a93c0972bbbb30a519da5bc4f38063ec1292b796` |
-| [R90.H104](reductions/R90/hypotheses/R90.H104.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR06.compactness_error_margin` | `a93c0972bbbb30a519da5bc4f38063ec1292b796` |
-| [R90.H105](reductions/R90/hypotheses/R90.H105.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR06.threshold_sharp_example` | `a93c0972bbbb30a519da5bc4f38063ec1292b796` |
+| [R90.H101](reductions/R90/hypotheses/R90.H101.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `YMGR06.integrated_focusing` | `a93c0972bbbb30a519da5bc4f38063ec1292b796` |
+| [R90.H102](reductions/R90/hypotheses/R90.H102.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `YMGR06.flux_threshold` | `a93c0972bbbb30a519da5bc4f38063ec1292b796` |
+| [R90.H103](reductions/R90/hypotheses/R90.H103.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `YMGR06.trapped_proxy` | `a93c0972bbbb30a519da5bc4f38063ec1292b796` |
+| [R90.H104](reductions/R90/hypotheses/R90.H104.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `YMGR06.compactness_error_margin` | `a93c0972bbbb30a519da5bc4f38063ec1292b796` |
+| [R90.H105](reductions/R90/hypotheses/R90.H105.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `YMGR06.threshold_sharp_example` | `a93c0972bbbb30a519da5bc4f38063ec1292b796` |
 
  
+
+## Recovered historical audit linkage
+
+All 5 formerly weakly linked declarations now have exact checked-commit source hashes, independently computed SHA-256, original successful run/job identification, named timestamped axiom output and scope in their individual hypothesis files. [Machine-readable receipt](HISTORICAL_EXACT_AUDIT.json). No new kernel run and no physical claim discharged.
