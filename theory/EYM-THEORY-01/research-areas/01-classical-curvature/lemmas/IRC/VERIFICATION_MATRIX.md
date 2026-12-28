@@ -25,25 +25,29 @@ Historical reconciliation dated 2026-12-28. No new kernel run is asserted. A res
 | [R17.H90](reductions/R17/hypotheses/R17.H90.md) | Analytical statement or conditional implication; not newly kernel-verified | — | — |
 | [R18.H90](reductions/R18/hypotheses/R18.H90.md) | Analytical statement or conditional implication; not newly kernel-verified | — | — |
 | [R80.H1](reductions/R80/hypotheses/R80.H1.md) | OPEN — not discharged | — | — |
-| [R90.H101](reductions/R90/hypotheses/R90.H101.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.energy_proxy_monotone` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H102](reductions/R90/hypotheses/R90.H102.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.torque_balance` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H103](reductions/R90/hypotheses/R90.H103.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.internal_torque_cancels` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H104](reductions/R90/hypotheses/R90.H104.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.transfer_conserves` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H105](reductions/R90/hypotheses/R90.H105.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.height_monotone` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H106](reductions/R90/hypotheses/R90.H106.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.two_cell_budget` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H107](reductions/R90/hypotheses/R90.H107.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.source_sum_bound` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H108](reductions/R90/hypotheses/R90.H108.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.compactness_perturbation` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H109](reductions/R90/hypotheses/R90.H109.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.sonic_outward_nonpositive` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H110](reductions/R90/hypotheses/R90.H110.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.sonic_strict_inward` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H111](reductions/R90/hypotheses/R90.H111.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.enclosed_mass_split` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H112](reductions/R90/hypotheses/R90.H112.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.closed_region` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H113](reductions/R90/hypotheses/R90.H113.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.inaccessible` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H114](reductions/R90/hypotheses/R90.H114.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.archive_transfer` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H115](reductions/R90/hypotheses/R90.H115.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.decoder_implies_injective` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H116](reductions/R90/hypotheses/R90.H116.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.identical_observation` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H117](reductions/R90/hypotheses/R90.H117.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.spin_flux` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H118](reductions/R90/hypotheses/R90.H118.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.two_step_loss` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H119](reductions/R90/hypotheses/R90.H119.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.gap_survives_error` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
-| [R90.H120](reductions/R90/hypotheses/R90.H120.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `IRC.compact_without_spin` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H101](reductions/R90/hypotheses/R90.H101.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.energy_proxy_monotone` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H102](reductions/R90/hypotheses/R90.H102.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.torque_balance` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H103](reductions/R90/hypotheses/R90.H103.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.internal_torque_cancels` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H104](reductions/R90/hypotheses/R90.H104.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.transfer_conserves` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H105](reductions/R90/hypotheses/R90.H105.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.height_monotone` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H106](reductions/R90/hypotheses/R90.H106.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.two_cell_budget` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H107](reductions/R90/hypotheses/R90.H107.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.source_sum_bound` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H108](reductions/R90/hypotheses/R90.H108.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.compactness_perturbation` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H109](reductions/R90/hypotheses/R90.H109.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.sonic_outward_nonpositive` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H110](reductions/R90/hypotheses/R90.H110.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.sonic_strict_inward` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H111](reductions/R90/hypotheses/R90.H111.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.enclosed_mass_split` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H112](reductions/R90/hypotheses/R90.H112.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.closed_region` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H113](reductions/R90/hypotheses/R90.H113.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.inaccessible` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H114](reductions/R90/hypotheses/R90.H114.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.archive_transfer` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H115](reductions/R90/hypotheses/R90.H115.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.decoder_implies_injective` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H116](reductions/R90/hypotheses/R90.H116.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.identical_observation` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H117](reductions/R90/hypotheses/R90.H117.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.spin_flux` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H118](reductions/R90/hypotheses/R90.H118.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.two_step_loss` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H119](reductions/R90/hypotheses/R90.H119.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.gap_survives_error` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
+| [R90.H120](reductions/R90/hypotheses/R90.H120.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `IRC.compact_without_spin` | `e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5` |
 
  
+
+## Recovered historical audit linkage
+
+All 20 formerly weakly linked declarations now have exact checked-commit source hashes, independently computed SHA-256, original successful run/job identification, named timestamped axiom output and scope in their individual hypothesis files. [Machine-readable receipt](HISTORICAL_EXACT_AUDIT.json). No new kernel run and no physical claim discharged.
