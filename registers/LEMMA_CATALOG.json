@@ -1036,6 +1036,48 @@
         "open_obligations": 2,
         "review_status": "open non-draft, read-back verified"
       }
+    },
+    {
+      "id": "YM-53B4B",
+      "title": "Quadratic Interscale Leakage and Uniform Conditional-Channel Contraction",
+      "area": "03-neutral-sector",
+      "path": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/YM-53B4B",
+      "pdf": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/YM-53B4B/packet/Research_Paper.pdf",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/46",
+      "source_note_blob": "327f1e49730bb5ea49ac543dca1eaed16608a23b",
+      "original_lean_blob": "504ca7fe61b71ff34f735fc57a39d333372e61cc",
+      "status": "Analytical restricted results and historical scalar Lean declarations; actual Wilson hypotheses remain open.",
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/46",
+        "canonical_head": "ec981e82177778e2415a39949d5a70d22451173d",
+        "mirror_head": "f9cc573e01c8555f1b554a9143e0a3566e1d2c8d",
+        "hypotheses": 7,
+        "recorded_lean_checks": 2,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
+    },
+    {
+      "id": "YM-53B6F",
+      "title": "Action-Budget Partitions and Coarse-Transfer Gap Comparison",
+      "area": "04-spectral-assembly",
+      "path": "theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-53B6F",
+      "pdf": "theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-53B6F/packet/Research_Paper.pdf",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/47",
+      "source_note_blob": "90edb46926bb62a7e000dfd1056b3a3288373137",
+      "original_lean_blob": "d6f7ff66cf0c93b5ec21ad18b7c997da0c19f589",
+      "status": "Analytical restricted results and historical scalar Lean declarations; actual Wilson hypotheses remain open.",
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/47",
+        "canonical_head": "21db019164885f3e51498f3c81cd70d8818ae5c9",
+        "mirror_head": "8b24a6190b2863ac3970c7c807f8cc72dc50cf12",
+        "hypotheses": 10,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 1,
+        "review_status": "open non-draft, read-back verified"
+      }
     }
   ]
 }
