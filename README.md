@@ -6,6 +6,10 @@ A public research archive documenting the route toward the four-dimensional Yang
 
 [Chapter catalog](CATALOG.md) · [Proof status](PROOF_STATUS.md) · [Public PR index](PR_INDEX.md) · [External contributions](EXTERNAL_CONTRIBUTIONS.md) · [Publication register](PUBLICATION_REGISTER.md) · [Research workflow](AGENTS.md)
 
+## Theory-first library
+
+[Browse theories, research areas, questions and lemma batches](theory/README.md) · [source coverage](registers/SOURCE_COVERAGE.md) · [lemma catalog](registers/LEMMA_CATALOG.json) · [source provenance](registers/SOURCE_PROVENANCE.json).
+
 ## Most recent milestone — W6
 
 [Four W6 papers and verification source](research/ym-wilson-w6-20261228/README.md) · [W5 archive](research/ym-wilson-w5-20261228/README.md).
