@@ -10,6 +10,10 @@ A public research archive documenting the route toward the four-dimensional Yang
 
 [Browse theories, research areas, questions and lemma batches](theory/README.md) · [source coverage](registers/SOURCE_COVERAGE.md) · [lemma catalog](registers/LEMMA_CATALOG.json) · [source provenance](registers/SOURCE_PROVENANCE.json).
 
+## Historical reconciliation — review batches
+
+[45 focal manuscript review records, direct papers and PR links](registers/HISTORICAL_BATCH_REGISTER.md) · [machine-readable register](registers/HISTORICAL_BATCH_REGISTER.json). Each repository has 45 live non-draft review PRs; no new source-proof verification or merge is implied.
+
 ## Most recent milestone — W6
 
 [Four W6 papers and verification source](research/ym-wilson-w6-20261228/README.md) · [W5 archive](research/ym-wilson-w5-20261228/README.md).

@@ -11,8 +11,19 @@
       "pdf": "archive/new-conjectures-catelog/CCGV-11/PAPER.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical analytical/conditional or theory paper; no new Lean verification claimed.",
-      "pr": null,
-      "packet_file_count": 2
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/15",
+      "packet_file_count": 2,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/1",
+        "canonical_head": "3747721c84a298b2e0ef6c6bfd52cafcd1608df5",
+        "mirror_head": "f1da760a42d0edc45bb530cbbec2e9af62e3b7c7",
+        "numbered_reductions": 2,
+        "hypotheses": 3,
+        "recorded_lean_checks": 0,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "CCGV-11A",
@@ -23,8 +34,19 @@
       "pdf": "archive/research/CCGV-11A/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 18
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/14",
+      "packet_file_count": 18,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/3",
+        "canonical_head": "b94fc69c54eb15f63a304610c89873808702b3a8",
+        "mirror_head": "f1068dc7933e6733dc0fb609c34bffc6df26182d",
+        "numbered_reductions": 3,
+        "hypotheses": 5,
+        "recorded_lean_checks": 2,
+        "audit_link_required": 0,
+        "open_obligations": 1,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "CCGV-11B",
@@ -35,8 +57,19 @@
       "pdf": "archive/research/CCGV-11B/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 18
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/13",
+      "packet_file_count": 18,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/2",
+        "canonical_head": "67f9aea89af410dca5c9f3e734ab101625d29e1c",
+        "mirror_head": "519610b3babad64b717be4821f890605e5b45625",
+        "numbered_reductions": 4,
+        "hypotheses": 7,
+        "recorded_lean_checks": 2,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5A",
@@ -47,8 +80,19 @@
       "pdf": "archive/research/ym-53b7d-h2-w-l5/L5A/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/16",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/4",
+        "canonical_head": "9f0c43cbfe3bfb7a0da8f2b9245e2faace47f4db",
+        "mirror_head": "6a30b00e13fc461a62ec426c3ac26231dd5f1364",
+        "numbered_reductions": 3,
+        "hypotheses": 8,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5B",
@@ -59,8 +103,19 @@
       "pdf": "archive/research/ym-53b7d-h2-w-l5/L5B/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/17",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/5",
+        "canonical_head": "e6ca5393a816d40d318a508048f97b4e2143ac91",
+        "mirror_head": "94b7eb6c31cb24e9a82551733f5181087e6968b6",
+        "numbered_reductions": 3,
+        "hypotheses": 7,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 1,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5C",
@@ -71,8 +126,19 @@
       "pdf": "archive/research/ym-53b7d-h2-w-l5/L5C/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/18",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/6",
+        "canonical_head": "141bfa49d4b257308d720aed6b9bea57e12aa3b1",
+        "mirror_head": "43d383413e5b618f4e325c4e822d55bac5d43f7e",
+        "numbered_reductions": 4,
+        "hypotheses": 9,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5D",
@@ -83,8 +149,19 @@
       "pdf": "archive/research/ym-53b7d-h2-w-l5/L5D/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/19",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/7",
+        "canonical_head": "c1576e1e666a770819687f1a55b46768598d1fa2",
+        "mirror_head": "68e28bcefaeda823094f690e053becde09b2eebc",
+        "numbered_reductions": 4,
+        "hypotheses": 9,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5E",
@@ -95,8 +172,19 @@
       "pdf": "archive/research/ym-53b7d-h2-w-l5/L5E/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/21",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/9",
+        "canonical_head": "3b7af54dbbda86fa387ca374152b95850060bf8b",
+        "mirror_head": "bbaff45bc31baeda5c0e206e351d70212c741c3e",
+        "numbered_reductions": 3,
+        "hypotheses": 8,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5F",
@@ -107,8 +195,19 @@
       "pdf": "archive/research/ym-53b7d-h2-w-l5/L5F/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/20",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/8",
+        "canonical_head": "4fd69f47421b9735a8483a020bc6038858e19092",
+        "mirror_head": "49fdc02e73716c915156539f7f290e3346666958",
+        "numbered_reductions": 4,
+        "hypotheses": 10,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 3,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5C2",
@@ -119,8 +218,19 @@
       "pdf": "archive/research/ym-uniform-continuum-20261227/L5C2/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/24",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/10",
+        "canonical_head": "c2449523d52bb58e863a079a75ed2cc6258b337f",
+        "mirror_head": "51d620daa9224d8eaf2a4060eb82c1363e0727cc",
+        "numbered_reductions": 3,
+        "hypotheses": 7,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 1,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5D3",
@@ -131,8 +241,19 @@
       "pdf": "archive/research/ym-uniform-continuum-20261227/L5D3/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/22",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/11",
+        "canonical_head": "06c9d7faa067ccb66cca2097d02c3ce1196d4133",
+        "mirror_head": "0d1043aaa75e36a788ea8b5072d1979fd4f56f29",
+        "numbered_reductions": 3,
+        "hypotheses": 7,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 1,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5E3",
@@ -143,8 +264,19 @@
       "pdf": "archive/research/ym-uniform-continuum-20261227/L5E3/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/23",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/12",
+        "canonical_head": "89a80b2be49b5732141e9f5ab2e046f8da59d3cd",
+        "mirror_head": "c057a56a495207cc0202f864f6f4e200a6f517c7",
+        "numbered_reductions": 3,
+        "hypotheses": 9,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 3,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "YM-54",
@@ -155,8 +287,19 @@
       "pdf": "archive/research/ym-uniform-continuum-20261227/YM-54/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/25",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/14",
+        "canonical_head": "fca4799ec5c179f681fae81b8f8d819f7249fde6",
+        "mirror_head": "78fe5a73f932834c8f0d3027911df58be644ae70",
+        "numbered_reductions": 4,
+        "hypotheses": 10,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 3,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "YM-55",
@@ -167,8 +310,19 @@
       "pdf": "archive/research/ym-uniform-continuum-20261227/YM-55/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/27",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/13",
+        "canonical_head": "5632e7b18b29af071c5af654a093f67c8bb442af",
+        "mirror_head": "13b715aed46baaff17ee2a606b3956e6a0095c5f",
+        "numbered_reductions": 3,
+        "hypotheses": 8,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5D3-W",
@@ -179,8 +333,19 @@
       "pdf": "archive/research/ym-wilson-actual-20261227/L5D3-W/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/26",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/15",
+        "canonical_head": "fe2419528224f6c1b3de9148e9742d26752fa947",
+        "mirror_head": "73fdb2b07b087e1acd99f034ac49955aa6f55ab4",
+        "numbered_reductions": 4,
+        "hypotheses": 10,
+        "recorded_lean_checks": 5,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5E3-W",
@@ -191,8 +356,19 @@
       "pdf": "archive/research/ym-wilson-actual-20261227/L5E3-W/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/29",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/18",
+        "canonical_head": "19e7d3d637427aada63af5bed00ad68ee77179e2",
+        "mirror_head": "f4e6955f1a6aab20d0d264fa6dfae8fdb1ca4b5f",
+        "numbered_reductions": 4,
+        "hypotheses": 11,
+        "recorded_lean_checks": 5,
+        "audit_link_required": 0,
+        "open_obligations": 3,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "YM-54-W",
@@ -203,8 +379,19 @@
       "pdf": "archive/research/ym-wilson-actual-20261227/YM-54-W/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/30",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/16",
+        "canonical_head": "2a51b5044fca8ceaba25449ec471826a7945611c",
+        "mirror_head": "a44a1ce4cb7f9c8cf6eef73746dd6dd75ce5d7bb",
+        "numbered_reductions": 4,
+        "hypotheses": 11,
+        "recorded_lean_checks": 5,
+        "audit_link_required": 0,
+        "open_obligations": 3,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "YM-55-W",
@@ -215,8 +402,19 @@
       "pdf": "archive/research/ym-wilson-actual-20261227/YM-55-W/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/28",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/17",
+        "canonical_head": "57e040035a8769117672d357a3ae473b156fa6a9",
+        "mirror_head": "d0b02c6ffe33cf72538dc98179b3fb2bb842e897",
+        "numbered_reductions": 4,
+        "hypotheses": 11,
+        "recorded_lean_checks": 5,
+        "audit_link_required": 0,
+        "open_obligations": 3,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5D3-W2",
@@ -227,8 +425,19 @@
       "pdf": "archive/research/ym-wilson-w2-20261227/L5D3-W2/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/31",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/21",
+        "canonical_head": "bab8363d8d207497bd544f5d1af282f4c16293ad",
+        "mirror_head": "279a75c50c4c1e9511a65c2b35265cdd697346e1",
+        "numbered_reductions": 4,
+        "hypotheses": 8,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 1,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5E3-W2",
@@ -239,8 +448,19 @@
       "pdf": "archive/research/ym-wilson-w2-20261227/L5E3-W2/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/32",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/19",
+        "canonical_head": "4233043c555171720260dd649aa88dc35e28ad91",
+        "mirror_head": "ed137181e6fc8f6a632fac0f6db2ba237a4257b9",
+        "numbered_reductions": 4,
+        "hypotheses": 9,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "YM-54-W2",
@@ -251,8 +471,19 @@
       "pdf": "archive/research/ym-wilson-w2-20261227/YM-54-W2/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/33",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/20",
+        "canonical_head": "a1bbb12b03194bfb2501d8e160142aa7189bc32d",
+        "mirror_head": "34b865b7c3fde33af97824a27a0e1206f873bf17",
+        "numbered_reductions": 4,
+        "hypotheses": 9,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "YM-55-W2",
@@ -263,8 +494,19 @@
       "pdf": "archive/research/ym-wilson-w2-20261227/YM-55-W2/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/34",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/23",
+        "canonical_head": "c95f50e87925388cd75845890b7effd348f7c18d",
+        "mirror_head": "bdebb97ea65b1398e52aebbc739b106a95359932",
+        "numbered_reductions": 3,
+        "hypotheses": 8,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5D3-W3",
@@ -275,8 +517,19 @@
       "pdf": "archive/research/ym-wilson-w3-20261228/L5D3-W3/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/35",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/24",
+        "canonical_head": "2a6af230b3203124c75952daf279ff2c1e7f7022",
+        "mirror_head": "bebbec4b4b039af48e1199ed67fb4fa0bc8a31d6",
+        "numbered_reductions": 5,
+        "hypotheses": 9,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5E3-W3",
@@ -287,8 +540,19 @@
       "pdf": "archive/research/ym-wilson-w3-20261228/L5E3-W3/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/36",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/22",
+        "canonical_head": "8324aeac9edc1ceaa51c2e8e03bb2bc348ecb49e",
+        "mirror_head": "b0fec2108be90b8a8a289a8ce74af180bbfe56d4",
+        "numbered_reductions": 5,
+        "hypotheses": 9,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "YM-54-W3",
@@ -299,8 +563,19 @@
       "pdf": "archive/research/ym-wilson-w3-20261228/YM-54-W3/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/37",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/25",
+        "canonical_head": "e453596cc928008fd818fb55f04be6b2a88d315d",
+        "mirror_head": "97d314841bc04f8aabca35e707cfb56980694162",
+        "numbered_reductions": 5,
+        "hypotheses": 9,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "YM-55-W3",
@@ -311,8 +586,19 @@
       "pdf": "archive/research/ym-wilson-w3-20261228/YM-55-W3/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/38",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/27",
+        "canonical_head": "1f6e54381424835ab20d252014e3c0ee01b40fff",
+        "mirror_head": "550775980b9fccbd84e09677c563396e986931d2",
+        "numbered_reductions": 6,
+        "hypotheses": 10,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "interaction-rotation-curvature",
@@ -323,8 +609,19 @@
       "pdf": "archive/theory/interaction-rotation-curvature/IRC_Einstein_Yang_Mills_Research.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical analytical/conditional or theory paper; no new Lean verification claimed.",
-      "pr": null,
-      "packet_file_count": 9
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/39",
+      "packet_file_count": 9,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/26",
+        "canonical_head": "dcebcfc8b43a036a2ae40088272acf9870d4cde6",
+        "mirror_head": "08b9a7a2b235d43eb47ec74dcfbe5154e97d15c6",
+        "numbered_reductions": 20,
+        "hypotheses": 39,
+        "recorded_lean_checks": 0,
+        "audit_link_required": 20,
+        "open_obligations": 1,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "ym-gr-01",
@@ -335,8 +632,19 @@
       "pdf": "archive/theory/interaction-rotation-curvature/ym-gr-followup/ym-gr-01/YM_GR_01_Research.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical analytical/conditional or theory paper; no new Lean verification claimed.",
-      "pr": null,
-      "packet_file_count": 6
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/40",
+      "packet_file_count": 6,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/30",
+        "canonical_head": "99749aa20c826db68817a5802217893143b27da4",
+        "mirror_head": "c3eda07f21e81944ca2f0eeba32a0f16dd6f2267",
+        "numbered_reductions": 5,
+        "hypotheses": 9,
+        "recorded_lean_checks": 0,
+        "audit_link_required": 5,
+        "open_obligations": 1,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "ym-gr-04",
@@ -347,8 +655,19 @@
       "pdf": "archive/theory/interaction-rotation-curvature/ym-gr-followup/ym-gr-04/YM_GR_04_Research.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical analytical/conditional or theory paper; no new Lean verification claimed.",
-      "pr": null,
-      "packet_file_count": 6
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/42",
+      "packet_file_count": 6,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/28",
+        "canonical_head": "442a2967f872281ec112737e78ea756a8319fdd1",
+        "mirror_head": "f63b33523c4d85c9586cef9c5eec7348fba81fde",
+        "numbered_reductions": 6,
+        "hypotheses": 10,
+        "recorded_lean_checks": 0,
+        "audit_link_required": 5,
+        "open_obligations": 1,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "ym-gr-05",
@@ -359,8 +678,19 @@
       "pdf": "archive/theory/interaction-rotation-curvature/ym-gr-followup/ym-gr-05/YM_GR_05_Research.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical analytical/conditional or theory paper; no new Lean verification claimed.",
-      "pr": null,
-      "packet_file_count": 6
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/41",
+      "packet_file_count": 6,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/29",
+        "canonical_head": "22b4aa5aec52dd013777b49c97f7d8fa1974450a",
+        "mirror_head": "b2b8ea49db93344c83a1db3163bb30a3c0ac173a",
+        "numbered_reductions": 5,
+        "hypotheses": 9,
+        "recorded_lean_checks": 0,
+        "audit_link_required": 5,
+        "open_obligations": 1,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "ym-gr-06",
@@ -371,8 +701,19 @@
       "pdf": "archive/theory/interaction-rotation-curvature/ym-gr-followup/ym-gr-06/YM_GR_06_Research.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical analytical/conditional or theory paper; no new Lean verification claimed.",
-      "pr": null,
-      "packet_file_count": 6
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/43",
+      "packet_file_count": 6,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/33",
+        "canonical_head": "9b0bc3c4d98131ee9b17f335bc118260a5012de4",
+        "mirror_head": "b606f661f98f8bdec0fc7751709ad9f58c527cf8",
+        "numbered_reductions": 5,
+        "hypotheses": 9,
+        "recorded_lean_checks": 0,
+        "audit_link_required": 5,
+        "open_obligations": 1,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5D3-W4",
@@ -383,8 +724,19 @@
       "pdf": "research/ym-wilson-w4-20261228/L5D3-W4/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/4",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/31",
+        "canonical_head": "0779eded5809900cdb2c7b21d14a76ed435c6273",
+        "mirror_head": "82e3a9ba708dae9ceaa37932e4a21582c0115101",
+        "numbered_reductions": 4,
+        "hypotheses": 9,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "L5E3-W4",
@@ -395,8 +747,19 @@
       "pdf": "research/ym-wilson-w4-20261228/L5E3-W4/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/2",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/32",
+        "canonical_head": "db84426cd7f1cd690853f198647c54dbf1e91937",
+        "mirror_head": "45ce781f0929ca58d5c99aedc238140211a3550d",
+        "numbered_reductions": 4,
+        "hypotheses": 9,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "YM-54-W4",
@@ -407,8 +770,19 @@
       "pdf": "research/ym-wilson-w4-20261228/YM-54-W4/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/3",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/34",
+        "canonical_head": "102ba671b32bd00d02eb9e9f7fdd99e5ba944cb0",
+        "mirror_head": "24c39739e2becde9d29a84e2f7826aadb273e9c4",
+        "numbered_reductions": 4,
+        "hypotheses": 10,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 3,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "YM-55-W4",
@@ -419,8 +793,19 @@
       "pdf": "research/ym-wilson-w4-20261228/YM-55-W4/Research_Paper.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
-      "pr": null,
-      "packet_file_count": 13
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/1",
+      "packet_file_count": 13,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/36",
+        "canonical_head": "5932a6ad3cfd2cd445b4bea1c6c4a7214b407ddd",
+        "mirror_head": "164592c3de8d72e4b456de6f52e71c52ad625347",
+        "numbered_reductions": 5,
+        "hypotheses": 10,
+        "recorded_lean_checks": 4,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "W5-D1",
@@ -432,7 +817,18 @@
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/5",
-      "packet_file_count": 16
+      "packet_file_count": 16,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/35",
+        "canonical_head": "cd28fca5290fac9c6acf6ebf1261bc77f976c93c",
+        "mirror_head": "68210c0eb5dd5135adc1198741f829cc08d649c2",
+        "numbered_reductions": 2,
+        "hypotheses": 7,
+        "recorded_lean_checks": 3,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "W5-E1",
@@ -444,7 +840,18 @@
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/7",
-      "packet_file_count": 16
+      "packet_file_count": 16,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/39",
+        "canonical_head": "29523d956d1b2d18384179a1984a1191effcc67c",
+        "mirror_head": "27cc7a68e385e17d7eb1f1963a7b8399a212966e",
+        "numbered_reductions": 2,
+        "hypotheses": 7,
+        "recorded_lean_checks": 3,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "W5-54",
@@ -456,7 +863,18 @@
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/6",
-      "packet_file_count": 16
+      "packet_file_count": 16,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/37",
+        "canonical_head": "10b804d90cdc2b9a25a35091246d0d2a5532ba0a",
+        "mirror_head": "a92708e370d469389c12144dd747efbad449627a",
+        "numbered_reductions": 2,
+        "hypotheses": 7,
+        "recorded_lean_checks": 3,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "W5-55",
@@ -468,7 +886,18 @@
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/8",
-      "packet_file_count": 16
+      "packet_file_count": 16,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/38",
+        "canonical_head": "9a63bb1c5607a6c337fd1913e9b0a588ebe12499",
+        "mirror_head": "915b7993ac860e0090e6497e7ec6802fd07eed09",
+        "numbered_reductions": 3,
+        "hypotheses": 8,
+        "recorded_lean_checks": 3,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "W6-E1",
@@ -480,7 +909,18 @@
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/10",
-      "packet_file_count": 17
+      "packet_file_count": 17,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/42",
+        "canonical_head": "97758619b3a887a3f2b5d1441556b752ad440a93",
+        "mirror_head": "2ef2f8c0946bea34ed4a5d5d597df72fe7f39e01",
+        "numbered_reductions": 3,
+        "hypotheses": 9,
+        "recorded_lean_checks": 3,
+        "audit_link_required": 0,
+        "open_obligations": 3,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "W6-55",
@@ -492,7 +932,18 @@
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/9",
-      "packet_file_count": 17
+      "packet_file_count": 17,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/40",
+        "canonical_head": "2c3dcd8acf0d9f38f5d244a62fb61b0176289cac",
+        "mirror_head": "307110edb723278d58703b19d17e15fba66e862b",
+        "numbered_reductions": 3,
+        "hypotheses": 9,
+        "recorded_lean_checks": 3,
+        "audit_link_required": 0,
+        "open_obligations": 3,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "W6-D1",
@@ -504,7 +955,18 @@
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/11",
-      "packet_file_count": 17
+      "packet_file_count": 17,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/41",
+        "canonical_head": "083d496370c8fab35d3a7c856f5579c85e0f8ff5",
+        "mirror_head": "c1e06ce0ffc6e2a3b08dfc40aab0a6c106cc4579",
+        "numbered_reductions": 3,
+        "hypotheses": 9,
+        "recorded_lean_checks": 3,
+        "audit_link_required": 0,
+        "open_obligations": 3,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "W6-54",
@@ -516,7 +978,18 @@
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/12",
-      "packet_file_count": 17
+      "packet_file_count": 17,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/44",
+        "canonical_head": "95345eb12a46093c45cc85ef2cec0d73983a1a88",
+        "mirror_head": "adb4c8354fef8b31c0c650ca78344c2ee5ceb113",
+        "numbered_reductions": 3,
+        "hypotheses": 9,
+        "recorded_lean_checks": 3,
+        "audit_link_required": 0,
+        "open_obligations": 3,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "YM-MIDPOINT-OBSTRUCTION",
@@ -527,8 +1000,19 @@
       "pdf": "public/papers/wilson-midpoint-free-energy-obstruction/YM53B7dH2W_Wilson_Midpoint_Free_Energy.pdf",
       "source_repo": "ilakkmanoharan/SciLayer",
       "status": "Historical published preprint; mapping review required.",
-      "pr": null,
-      "packet_file_count": 9
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/45",
+      "packet_file_count": 9,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/45",
+        "canonical_head": "c8dd5090a0e385959261521daaaac94c2faee022",
+        "mirror_head": "1c867486bcc6fd6e78173c92ff75dc573e9cde39",
+        "numbered_reductions": 6,
+        "hypotheses": 11,
+        "recorded_lean_checks": 0,
+        "audit_link_required": 6,
+        "open_obligations": 1,
+        "review_status": "open non-draft, read-back verified"
+      }
     },
     {
       "id": "YM-CONDITIONAL-SPECTRAL",
@@ -539,8 +1023,19 @@
       "pdf": "public/papers/yang-mills-conditional-spectral-reductions/yang-mills-conditional-spectral-reductions.pdf",
       "source_repo": "ilakkmanoharan/SciLayer",
       "status": "Historical published preprint; mapping review required.",
-      "pr": null,
-      "packet_file_count": 3
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/44",
+      "packet_file_count": 3,
+      "historical_reconciliation": {
+        "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/43",
+        "canonical_head": "e25ef0cae17e9e0c7c44ccc3a2aa3afcf8294f23",
+        "mirror_head": "4c051ae43e21ea3ac38b3fc3a13f18d33e498cc5",
+        "numbered_reductions": 2,
+        "hypotheses": 6,
+        "recorded_lean_checks": 2,
+        "audit_link_required": 0,
+        "open_obligations": 2,
+        "review_status": "open non-draft, read-back verified"
+      }
     }
   ]
 }

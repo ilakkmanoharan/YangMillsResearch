@@ -13,3 +13,8 @@
 At SciLayer commit `6279cfd841b64e67dd49653ad71049cb7a694b25`, all 42 Yang–Mills-related PDF files discovered by path were matched to existing archive blobs, including W6. [Final W6 publication and verification receipts](../research/ym-wilson-w6-20261228/PUBLICATION_RECEIPTS_FINAL.md) supersede preliminary status and record four live papers and 12 restricted Lean declarations; actual continuum hypotheses remain open.
 
 The public mirror and private backup were imported from the same consolidated public archive. Only approved public artifacts were copied; original public PR links and historical contributor credit remain canonical.
+
+
+## Individual historical review batches (2026-12-28)
+
+The 45 cataloged manuscripts now each have an open, non-draft individually scoped review PR in all three dedicated repositories. See [exact live PR and paper links](HISTORICAL_BATCH_REGISTER.md) and per-hypothesis matrices. No additional physical hypothesis was proven by this archival reconciliation; 46 original Lean references require stronger exact audit linkage and candidate external PRs require identity verification. The original PDFs and DOI records are retained; no redundant deposits.
