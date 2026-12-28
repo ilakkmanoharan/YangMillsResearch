@@ -59,3 +59,7 @@ The original standalone manuscripts and PDFs remain canonical; the review supple
 - Existing SciLayer and DOI/preprint receipts remain in [the publication register](../PUBLICATION_REGISTER.md) and individual original packet receipts. No duplicate DOI or duplicate official H2 submission. Exact public paper bytes were preserved.
 - Historical YM-32/YM-33 merged parents and independently authored upstream H2 solutions are linked in their original paper; original author H2 checker records are separately retained. Both physical H1 statements remain open.
 - No new external publication acceptance, author-profile indexing, CI replay, or upstream approval is asserted in this reconciliation. External venue eligibility and source-specific historical PR matching remain distinct tasks.
+
+## Publication reconciliation
+
+[Individual venue and profile receipts](HISTORICAL_PUBLICATION_RECONCILIATION.md) · [JSON](HISTORICAL_PUBLICATION_RECONCILIATION.json).

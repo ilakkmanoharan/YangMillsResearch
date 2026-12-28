@@ -57,3 +57,7 @@ All four W4 live SciLayer preprints were individually added to and verified on t
 - **W6-55 — Covariant link deformation normalization and conditional rotation matching** · [PDF](https://github.com/ilakkmanoharan/YangMillsResearch/blob/e5a097e126fa7cd790e09ee2b2994dde9bb8afb4/research/ym-wilson-w6-20261228/W6-55/Research_Paper.pdf) · [PR](https://github.com/ilakkmanoharan/YangMillsResearch/pull/9) · [Lean 4.33.1 audit](https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52278093174) · [SciLayer live preprint](https://sci-layer.vercel.app/articles/ym-w6-rotation-matching) · [individual receipt](https://github.com/ilakkmanoharan/YangMillsResearch/blob/598b9069887c699d3007f6d3d06c4910bbc69c0b/research/ym-wilson-w6-20261228/W6-55/PUBLICATION_RECEIPTS.md). Actual Wilson continuum-uniform hypothesis OPEN.
 
 [Chapter 11](chapters/11.md) · [Complete public W6 register](research/ym-wilson-w6-20261228/PUBLICATION_RECEIPTS_FINAL.md).
+
+## Historical publication reconciliation, 2026-12-28
+
+[Individual manuscript and external venue receipts](registers/HISTORICAL_PUBLICATION_RECONCILIATION.md) · [Machine-readable receipts](registers/HISTORICAL_PUBLICATION_RECONCILIATION.json). Historical evidence and publication statuses are explicit; no new kernel or DOI claim.
