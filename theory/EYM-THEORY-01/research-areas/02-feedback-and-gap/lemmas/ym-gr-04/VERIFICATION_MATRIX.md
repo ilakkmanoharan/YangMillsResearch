@@ -11,10 +11,14 @@ Historical reconciliation dated 2026-12-28. No new kernel run is asserted. A res
 | [R3.H90](reductions/R3/hypotheses/R3.H90.md) | Analytical statement or conditional implication; not newly kernel-verified | — | — |
 | [R4.H90](reductions/R4/hypotheses/R4.H90.md) | Analytical statement or conditional implication; not newly kernel-verified | — | — |
 | [R80.H1](reductions/R80/hypotheses/R80.H1.md) | OPEN — not discharged | — | — |
-| [R90.H101](reductions/R90/hypotheses/R90.H101.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR04.weighted_step` | `e3bc21637ee2d8594902acf6a3ad42402846082a` |
-| [R90.H102](reductions/R90/hypotheses/R90.H102.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR04.dissipative_step` | `e3bc21637ee2d8594902acf6a3ad42402846082a` |
-| [R90.H103](reductions/R90/hypotheses/R90.H103.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR04.telescoping_energy` | `e3bc21637ee2d8594902acf6a3ad42402846082a` |
-| [R90.H104](reductions/R90/hypotheses/R90.H104.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR04.invariant_barrier` | `e3bc21637ee2d8594902acf6a3ad42402846082a` |
-| [R90.H105](reductions/R90/hypotheses/R90.H105.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR04.absorption_bound` | `e3bc21637ee2d8594902acf6a3ad42402846082a` |
+| [R90.H101](reductions/R90/hypotheses/R90.H101.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `YMGR04.weighted_step` | `e3bc21637ee2d8594902acf6a3ad42402846082a` |
+| [R90.H102](reductions/R90/hypotheses/R90.H102.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `YMGR04.dissipative_step` | `e3bc21637ee2d8594902acf6a3ad42402846082a` |
+| [R90.H103](reductions/R90/hypotheses/R90.H103.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `YMGR04.telescoping_energy` | `e3bc21637ee2d8594902acf6a3ad42402846082a` |
+| [R90.H104](reductions/R90/hypotheses/R90.H104.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `YMGR04.invariant_barrier` | `e3bc21637ee2d8594902acf6a3ad42402846082a` |
+| [R90.H105](reductions/R90/hypotheses/R90.H105.md) | HISTORICALLY KERNEL-CHECKED — exact restricted supporting declaration | `YMGR04.absorption_bound` | `e3bc21637ee2d8594902acf6a3ad42402846082a` |
 
  
+
+## Recovered historical audit linkage
+
+All 5 formerly weakly linked declarations now have exact checked-commit source hashes, independently computed SHA-256, original successful run/job identification, named timestamped axiom output and scope in their individual hypothesis files. [Machine-readable receipt](HISTORICAL_EXACT_AUDIT.json). No new kernel run and no physical claim discharged.

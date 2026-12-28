@@ -613,12 +613,12 @@
       "packet_file_count": 9,
       "historical_reconciliation": {
         "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/26",
-        "canonical_head": "dcebcfc8b43a036a2ae40088272acf9870d4cde6",
-        "mirror_head": "08b9a7a2b235d43eb47ec74dcfbe5154e97d15c6",
+        "canonical_head": "c01ed243d52362df7305da69dc781de49bbe9635",
+        "mirror_head": "a16ee32bd6bec6f4dab8d9f960eb81b395ede89b",
         "numbered_reductions": 20,
         "hypotheses": 39,
-        "recorded_lean_checks": 0,
-        "audit_link_required": 20,
+        "recorded_lean_checks": 20,
+        "audit_link_required": 0,
         "open_obligations": 1,
         "review_status": "open non-draft, read-back verified"
       }
@@ -636,12 +636,12 @@
       "packet_file_count": 6,
       "historical_reconciliation": {
         "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/30",
-        "canonical_head": "99749aa20c826db68817a5802217893143b27da4",
-        "mirror_head": "c3eda07f21e81944ca2f0eeba32a0f16dd6f2267",
+        "canonical_head": "17dbc7a535b37b7728bf314b57354962a945ad0c",
+        "mirror_head": "72a39b406070894642896cf78e9d81aebf75e224",
         "numbered_reductions": 5,
         "hypotheses": 9,
-        "recorded_lean_checks": 0,
-        "audit_link_required": 5,
+        "recorded_lean_checks": 5,
+        "audit_link_required": 0,
         "open_obligations": 1,
         "review_status": "open non-draft, read-back verified"
       }
@@ -659,12 +659,12 @@
       "packet_file_count": 6,
       "historical_reconciliation": {
         "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/28",
-        "canonical_head": "442a2967f872281ec112737e78ea756a8319fdd1",
-        "mirror_head": "f63b33523c4d85c9586cef9c5eec7348fba81fde",
+        "canonical_head": "67c453520d9285e8fde1e329e015825c5280ec81",
+        "mirror_head": "fff3c69945303e5a826aa1d87848535c1af3f4bd",
         "numbered_reductions": 6,
         "hypotheses": 10,
-        "recorded_lean_checks": 0,
-        "audit_link_required": 5,
+        "recorded_lean_checks": 5,
+        "audit_link_required": 0,
         "open_obligations": 1,
         "review_status": "open non-draft, read-back verified"
       }
@@ -682,12 +682,12 @@
       "packet_file_count": 6,
       "historical_reconciliation": {
         "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/29",
-        "canonical_head": "22b4aa5aec52dd013777b49c97f7d8fa1974450a",
-        "mirror_head": "b2b8ea49db93344c83a1db3163bb30a3c0ac173a",
+        "canonical_head": "9bcd907baef84d710f8928043afb4cdf61e2aee0",
+        "mirror_head": "e0106318a132f02a214d09b37d2135d145999e4c",
         "numbered_reductions": 5,
         "hypotheses": 9,
-        "recorded_lean_checks": 0,
-        "audit_link_required": 5,
+        "recorded_lean_checks": 5,
+        "audit_link_required": 0,
         "open_obligations": 1,
         "review_status": "open non-draft, read-back verified"
       }
@@ -705,12 +705,12 @@
       "packet_file_count": 6,
       "historical_reconciliation": {
         "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/33",
-        "canonical_head": "9b0bc3c4d98131ee9b17f335bc118260a5012de4",
-        "mirror_head": "b606f661f98f8bdec0fc7751709ad9f58c527cf8",
+        "canonical_head": "18d14b2711ec993fc33b696ecbbf085fd27749da",
+        "mirror_head": "dcd1edb27386e597f64f30ba6b96f5c740c27286",
         "numbered_reductions": 5,
         "hypotheses": 9,
-        "recorded_lean_checks": 0,
-        "audit_link_required": 5,
+        "recorded_lean_checks": 5,
+        "audit_link_required": 0,
         "open_obligations": 1,
         "review_status": "open non-draft, read-back verified"
       }
@@ -1004,12 +1004,12 @@
       "packet_file_count": 9,
       "historical_reconciliation": {
         "public_mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/45",
-        "canonical_head": "c8dd5090a0e385959261521daaaac94c2faee022",
-        "mirror_head": "1c867486bcc6fd6e78173c92ff75dc573e9cde39",
+        "canonical_head": "db3c2dfcef8a8c8053042edbd251d1dfdb9140b0",
+        "mirror_head": "4fe18a0246b3bd3abf33552da93968238e33ded9",
         "numbered_reductions": 6,
         "hypotheses": 11,
-        "recorded_lean_checks": 0,
-        "audit_link_required": 6,
+        "recorded_lean_checks": 6,
+        "audit_link_required": 0,
         "open_obligations": 1,
         "review_status": "open non-draft, read-back verified"
       }

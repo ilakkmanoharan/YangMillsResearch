@@ -6,3 +6,5 @@ Existing manuscript: [editable source](packet/manuscript.md) · [PDF](packet/YM5
 - [Individual Lean and open-obligation matrix](VERIFICATION_MATRIX.md)
 
 No new proof or new publication receipt claimed by this supplement. Existing paper and PDF are the focal publication; review acceptance and mathematical completeness are separate.
+
+**Subsequent exact audit recovery:** all 6 candidate supporting declarations have now been independently linked to successful historical Lean output; see [verification matrix](VERIFICATION_MATRIX.md). Original historical wording above preserved; this update supersedes the candidate status only. Open analytic and physical obligations remain open.
