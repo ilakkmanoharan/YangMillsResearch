@@ -1,11 +1,19 @@
-# W6-E1 — hypothesis verification register
+# W6-E1 — individually identified verification matrix
 
-Original status: Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.
+Existing manuscript: [editable source](packet/manuscript.md) · [PDF](packet/Research_Paper.pdf). Original published bytes retained; this is a reconciliation supplement, not a new or duplicate preprint. Original source commit `bfdc6b37bad21da17f97fd0f7b9d48e3a4977d37`, source repository `ilakkmanoharan/YangMillsResearch`.
 
-No reliable original per-hypothesis numbering was recovered from the archived register. Historical source remains intact. Do not fabricate a mapping: review precise manuscript statements and identify individual Lean declarations in a future lemma-level reconciliation.
+Historical reconciliation dated 2026-12-28. No new kernel run is asserted. A restricted arithmetic theorem is not a proof of a physical hypothesis; analytical arguments retain their exact assumptions. H90 is a manuscript formalization target; H101+ are exact companion declarations. H1, H2, etc. identify actual open hypotheses or exact historical H2 proofs. Existing receipt files remain authoritative.
 
+| Hypothesis / proof target | Status | Lean declaration | Source blob |
+|---|---|---|---|
+| [R1.H90](reductions/R1/hypotheses/R1.H90.md) | Analytical statement or conditional implication; not newly kernel-verified | — | — |
+| [R2.H90](reductions/R2/hypotheses/R2.H90.md) | Analytical statement or conditional implication; not newly kernel-verified | — | — |
+| [R3.H90](reductions/R3/hypotheses/R3.H90.md) | Analytical obstruction / scope limitation | — | — |
+| [R1.H1](reductions/R1/hypotheses/R1.H1.md) | OPEN — actual mathematical obligation | — | — |
+| [R2.H1](reductions/R2/hypotheses/R2.H1.md) | OPEN — actual mathematical obligation | — | — |
+| [R3.H1](reductions/R3/hypotheses/R3.H1.md) | OPEN — actual mathematical obligation | — | — |
+| [R2.H101](reductions/R2/hypotheses/R2.H101.md) | RECORDED HISTORICAL LEAN CHECK — restricted declaration only | `W6E1.absorb_budget` | `151448dfdc5e63bc886c7a330808d5aa67061269` |
+| [R1.H101](reductions/R1/hypotheses/R1.H101.md) | RECORDED HISTORICAL LEAN CHECK — restricted declaration only | `W6E1.weighted_first` | `151448dfdc5e63bc886c7a330808d5aa67061269` |
+| [R1.H102](reductions/R1/hypotheses/R1.H102.md) | RECORDED HISTORICAL LEAN CHECK — restricted declaration only | `W6E1.weighted_second` | `151448dfdc5e63bc886c7a330808d5aa67061269` |
 
-## Evidence
-- [Certificates.lean](packet/lean/Certificates.lean)
-- [Exact historical audit](packet/LEAN_AUDIT.md)
-No new Lean verification is claimed by archive reorganization.
+[Packet verification receipt](https://github.com/ilakkmanoharan/YangMillsResearch/blob/64ebfdae786d222891bf1a0c7b9e0f9fafce76c2/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/packet/LEAN_AUDIT.md). 

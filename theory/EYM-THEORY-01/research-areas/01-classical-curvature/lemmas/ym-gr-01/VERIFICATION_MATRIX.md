@@ -1,11 +1,19 @@
-# ym-gr-01 — hypothesis verification register
+# ym-gr-01 — individually identified verification matrix
 
-Original status: Historical analytical/conditional or theory paper; no new Lean verification claimed.
+Existing manuscript: [editable source](packet/manuscript.md) · [PDF](packet/YM_GR_01_Research.pdf). Original published bytes retained; this is a reconciliation supplement, not a new or duplicate preprint. Original source commit `535af49495b4c692719b422ac841f1da147c23d0`, source repository `ilakkmanoharan/YangMillsResearch`.
 
-No reliable original per-hypothesis numbering was recovered from the archived register. Historical source remains intact. Do not fabricate a mapping: review precise manuscript statements and identify individual Lean declarations in a future lemma-level reconciliation.
+Historical reconciliation dated 2026-12-28. No new kernel run is asserted. A restricted arithmetic theorem is not a proof of a physical hypothesis; analytical arguments retain their exact assumptions. H90 is a manuscript formalization target; H101+ are exact companion declarations. H1, H2, etc. identify actual open hypotheses or exact historical H2 proofs. Existing receipt files remain authoritative.
 
+| Hypothesis / proof target | Status | Lean declaration | Source blob |
+|---|---|---|---|
+| [R1.H90](reductions/R1/hypotheses/R1.H90.md) | Analytical statement or conditional implication; not newly kernel-verified | — | — |
+| [R2.H90](reductions/R2/hypotheses/R2.H90.md) | Analytical statement or conditional implication; not newly kernel-verified | — | — |
+| [R3.H90](reductions/R3/hypotheses/R3.H90.md) | Analytical statement or conditional implication; not newly kernel-verified | — | — |
+| [R80.H1](reductions/R80/hypotheses/R80.H1.md) | OPEN — not discharged | — | — |
+| [R90.H101](reductions/R90/hypotheses/R90.H101.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR01.prefix_nonnegative` | `e1d12061dab98c0e48fc7d9042df22dd80e960d2` |
+| [R90.H102](reductions/R90/hypotheses/R90.H102.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR01.prefix_comparison` | `e1d12061dab98c0e48fc7d9042df22dd80e960d2` |
+| [R90.H103](reductions/R90/hypotheses/R90.H103.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR01.prefix_add` | `e1d12061dab98c0e48fc7d9042df22dd80e960d2` |
+| [R90.H104](reductions/R90/hypotheses/R90.H104.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR01.two_sided_stress_budget` | `e1d12061dab98c0e48fc7d9042df22dd80e960d2` |
+| [R90.H105](reductions/R90/hypotheses/R90.H105.md) | CANDIDATE / AUDIT LINK REQUIRED — distinct from full analytic proof | `YMGR01.integrated_error` | `e1d12061dab98c0e48fc7d9042df22dd80e960d2` |
 
-## Evidence
-- [StressEnergy.lean](packet/StressEnergy.lean)
-- No individual audit located.
-No new Lean verification is claimed by archive reorganization.
+ 

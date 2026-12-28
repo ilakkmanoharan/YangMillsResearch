@@ -1,32 +1,17 @@
-# W5-D1 — hypothesis verification register
+# W5-D1 — individually identified verification matrix
 
-Original status: Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.
+Existing manuscript: [editable source](packet/manuscript.md) · [PDF](packet/Research_Paper.pdf). Original published bytes retained; this is a reconciliation supplement, not a new or duplicate preprint. Original source commit `6eeba3e6b6be2b327c8ffc31a9fb8a9f3e9b6a9a`, source repository `ilakkmanoharan/YangMillsResearch`.
 
-## R1.H1
+Historical reconciliation dated 2026-12-28. No new kernel run is asserted. A restricted arithmetic theorem is not a proof of a physical hypothesis; analytical arguments retain their exact assumptions. H90 is a manuscript formalization target; H101+ are exact companion declarations. H1, H2, etc. identify actual open hypotheses or exact historical H2 proofs. Existing receipt files remain authoritative.
 
-- Original statement: R1.H1 OPEN: uniform conditional inverse moment budgets for actual weak-coupling Wilson separators.
-- Scope: original hypothesis; open unless the cited source explicitly establishes it.
-- Lean declaration: no verified declaration for the full hypothesis identified in this archival pass.
-- Dependency: [original reductions](packet/REDUCTIONS.md) and [paper](packet/Research_Paper.pdf)
-- Evidence: [original Lean audit](packet/LEAN_AUDIT.md) (restricted declarations only).
-- Next action: supply exact formal statement and named theorem; prove all actual analytic/uniform assumptions, run pinned kernel/axiom audit and record the result.
+| Hypothesis / proof target | Status | Lean declaration | Source blob |
+|---|---|---|---|
+| [R1.H90](reductions/R1/hypotheses/R1.H90.md) | Analytical statement or conditional implication; not newly kernel-verified | — | — |
+| [R2.H90](reductions/R2/hypotheses/R2.H90.md) | Analytical statement or conditional implication; not newly kernel-verified | — | — |
+| [R1.H1](reductions/R1/hypotheses/R1.H1.md) | OPEN — actual mathematical obligation | — | — |
+| [R2.H1](reductions/R2/hypotheses/R2.H1.md) | OPEN — actual mathematical obligation | — | — |
+| [R1.H101](reductions/R1/hypotheses/R1.H101.md) | RECORDED HISTORICAL LEAN CHECK — restricted declaration only | `YMW5.D1.mul_budget` | `8ed5ecb3e93e8e5a3e792d1fd40a12952b01d2c3` |
+| [R1.H102](reductions/R1/hypotheses/R1.H102.md) | RECORDED HISTORICAL LEAN CHECK — restricted declaration only | `YMW5.D1.tail_budget` | `8ed5ecb3e93e8e5a3e792d1fd40a12952b01d2c3` |
+| [R2.H101](reductions/R2/hypotheses/R2.H101.md) | RECORDED HISTORICAL LEAN CHECK — restricted declaration only | `YMW5.D1.loss_budget` | `8ed5ecb3e93e8e5a3e792d1fd40a12952b01d2c3` |
 
-## R2.H1
-
-- Original statement: R2.H1 OPEN: common terminal marginal domination on the charged sector.
-- Scope: original hypothesis; open unless the cited source explicitly establishes it.
-- Lean declaration: no verified declaration for the full hypothesis identified in this archival pass.
-- Dependency: [original reductions](packet/REDUCTIONS.md) and [paper](packet/Research_Paper.pdf)
-- Evidence: [original Lean audit](packet/LEAN_AUDIT.md) (restricted declarations only).
-- Next action: supply exact formal statement and named theorem; prove all actual analytic/uniform assumptions, run pinned kernel/axiom audit and record the result.
-
-## Restricted supporting declarations
-
-- R1.F1 → `mul_budget.`, finite multiplicative budget, . Scope limited to the original finite certificate. See original audit for axioms, timestamps, source commit and tests.
-- R1.F2 → `tail_budget.`, finite natural-valued counting Markov bound, . Scope limited to the original finite certificate. See original audit for axioms, timestamps, source commit and tests.
-- R2.F1 → `loss_budget.`, finite energy loss accounting, . Scope limited to the original finite certificate. See original audit for axioms, timestamps, source commit and tests.
-
-## Evidence
-- [Certificates.lean](packet/lean/Certificates.lean)
-- [Exact historical audit](packet/LEAN_AUDIT.md)
-No new Lean verification is claimed by archive reorganization.
+[Packet verification receipt](https://github.com/ilakkmanoharan/YangMillsResearch/blob/64ebfdae786d222891bf1a0c7b9e0f9fafce76c2/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W5-D1/packet/LEAN_AUDIT.md). 
