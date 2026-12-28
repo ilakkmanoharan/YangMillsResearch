@@ -949,5 +949,43 @@
     "recorded_historic_checks": 2,
     "individual_audit_link_required": 0,
     "open_obligations": 2
+  },
+  {
+    "id": "YM-53B4B",
+    "title": "Quadratic Interscale Leakage and Uniform Conditional-Channel Contraction",
+    "area": "03-neutral-sector",
+    "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/ec981e82177778e2415a39949d5a70d22451173d/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/YM-53B4B/packet/Research_Paper.pdf",
+    "canonical_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/46",
+    "mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/46",
+    "scilayer": "https://sci-layer.vercel.app/articles/ym-historical-quadratic-leakage",
+    "scilayer_status": "source committed; Vercel deployment success",
+    "scilayer_source_commit": "cc74d4a83592b7b84d0b17172ad2374873c357d8",
+    "orcid_status": "no new individual receipt yet",
+    "scholar_status": "no new individual receipt yet",
+    "zenodo_status": "no new record confirmed",
+    "alphaXiv_status": "no new record confirmed",
+    "historical_lean_refs": 2,
+    "recorded_historic_checks": 2,
+    "individual_audit_link_required": 0,
+    "open_obligations": 2
+  },
+  {
+    "id": "YM-53B6F",
+    "title": "Action-Budget Partitions and Coarse-Transfer Gap Comparison",
+    "area": "04-spectral-assembly",
+    "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/21db019164885f3e51498f3c81cd70d8818ae5c9/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-53B6F/packet/Research_Paper.pdf",
+    "canonical_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/47",
+    "mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/47",
+    "scilayer": "https://sci-layer.vercel.app/articles/ym-historical-action-budget-gap",
+    "scilayer_status": "source committed; Vercel deployment success",
+    "scilayer_source_commit": "cc74d4a83592b7b84d0b17172ad2374873c357d8",
+    "orcid_status": "no new individual receipt yet",
+    "scholar_status": "no new individual receipt yet",
+    "zenodo_status": "no new record confirmed",
+    "alphaXiv_status": "no new record confirmed",
+    "historical_lean_refs": 4,
+    "recorded_historic_checks": 4,
+    "individual_audit_link_required": 0,
+    "open_obligations": 1
   }
 ]
