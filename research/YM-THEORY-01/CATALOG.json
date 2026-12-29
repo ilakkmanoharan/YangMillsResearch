@@ -123,6 +123,54 @@
                 "YM-MIDPOINT-OBSTRUCTION (fixed-coupling rectangular estimates, conditional)"
               ],
               "next_action": "derive or refute localized entropy budget for isotropic running-coupling Wilson separators including final residual; distinct physical regime, W6-E1 remains open"
+            },
+            {
+              "id": "W6-D1.R3.H4",
+              "status": "conditional analytic; exact scalar candidates unexecuted, no axiom audit",
+              "statement": "Fixed-environment normalized SU(2) heat-bath KL radial/angular decomposition; conditional common-history endpoint budget. Actual Wilson twist representation and uniform angular/radial control remain open.",
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/59",
+              "component_prs": [
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/57",
+                  "head": "b29d1804179b743c69e4cfb906df84d1bbfad171"
+                },
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/58",
+                  "head": "79ba9ff84375c123a84c120a362a8e45f8a78bcd"
+                }
+              ],
+              "exact_head": "09c4f265b1cd0e391b1b63d4c9133612962df466",
+              "source_blob": "fbb79f5bf54c07dbc364fdb1a0c7cf67595abb72",
+              "source_sha256": "2457c29f5daec299115a607d2b7721ef5401d07ebb3e3a69c16cd1d9cde004ab",
+              "verification_scope": "6 Python tests; 12 quadrature radii, 1152 deterministic synthetic triples and 7161 rational scalar cases. No lattice ensemble; Lean not run.",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/09c4f265b1cd0e391b1b63d4c9133612962df466/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/evidence/CHECKER_STATUS.md",
+              "public_archives": [
+                {
+                  "repo": "ilakkmanoharan/YangMillsMassGapLab",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/52",
+                  "head": "6401b30c48aa7dc2dc509ff90a10034adf56924d",
+                  "canonical_blobs_matched": 19
+                },
+                {
+                  "repo": "ilakkmanoharan/ilak-conjectures",
+                  "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/98",
+                  "head": "4acb1946adefad28b53bbcd8dc25daafbd0ad9ef",
+                  "canonical_blobs_matched": 19
+                },
+                {
+                  "repo": "ilakkmanoharan/lemmalib",
+                  "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/101",
+                  "head": "77207d7e1e6b823071ec37fef9686a8a2726b1bd",
+                  "canonical_blobs_matched": 19
+                }
+              ],
+              "official_status": "Exact registered matching target not demonstrated; no accepted exact check or official receipt.",
+              "dependencies": [
+                "fixed normalized Haar single-link laws",
+                "common-history representation and endpoint pushforward (open physically)",
+                "prior W6-D1 finite cutoff"
+              ],
+              "next_action": "Derive actual staple directional/radial budgets from Wilson twist couplings, controlling initial/residual and same-history terms uniformly in cutoff and volume; run exact pinned scalar helpers only in trusted included runner."
             }
           ]
         }
