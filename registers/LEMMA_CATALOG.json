@@ -1174,6 +1174,29 @@
         }
       ],
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/75"
+    },
+    {
+      "id": "W6-D1.R3.H9",
+      "title": "A sharp cube-frustration obstruction for signed SU(2) Wilson actions",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H9/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H9/pdf/manuscript.pdf",
+      "source_ref": "b1ba9110fc83df81a279340c4ef53d0fa390da75",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "analytic finite-lattice sharp isolated-cube bound and global obstruction; scalar candidates unexecuted, no kernel/axiom verdict; physical endpoint and continuum mass gap open",
+      "packet_file_count": 23,
+      "source_ref_scope": "immutable packet commit",
+      "component_prs": [
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/77",
+          "head": "a51fc6a3d014c998620950816dfcbb9ebd4c1c2b"
+        },
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/78",
+          "head": "e1bb54d7424f5f9406e9853fa6494d7863d11ea2"
+        }
+      ],
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/79"
     }
   ]
 }
