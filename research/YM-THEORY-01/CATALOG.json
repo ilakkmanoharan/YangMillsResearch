@@ -237,7 +237,9 @@
               "dependencies": [
                 "W6-D1.R3.H6 #66 exact predecessor a313ac7b7446760cc87985be64a12f8e42257f5f"
               ],
-              "next_action": "Identify actual physical endpoints as common finite-field pushforwards (or account for extra variables), construct useful measurable prefix-dependent hidden-future couplings, prove uniform summed staple costs, execute exact Lean checks on included trusted runner."
+              "next_action": "Identify actual physical endpoints as common finite-field pushforwards (or account for extra variables), construct useful measurable prefix-dependent hidden-future couplings, prove uniform summed staple costs, execute exact Lean checks on included trusted runner.",
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/72",
+              "registration_head_at_pr_creation": "1977c52e7d7cb85511299227ed67f7942dfe5b22"
             }
           ]
         }
