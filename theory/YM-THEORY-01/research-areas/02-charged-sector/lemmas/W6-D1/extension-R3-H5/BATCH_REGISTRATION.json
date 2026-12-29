@@ -1,0 +1,51 @@
+{
+  "lemma_id": "W6-D1.R3.H5",
+  "predecessor": {
+    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/59",
+    "head": "4d648f8c0160aafdf5334d936f164ef54fc89ed2",
+    "branch": "batch/w6-d1.r3.h4"
+  },
+  "components": [
+    {
+      "id": "W6-D1.R3.H5.R1",
+      "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/60",
+      "number": 60,
+      "head": "afb4f9136b8d118921e19eb6009a23d7a6d66c7e",
+      "branch": "research/w6-d1.r3.h5.r1",
+      "base": "batch/w6-d1.r3.h4",
+      "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/afb4f9136b8d118921e19eb6009a23d7a6d66c7e/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/pdf/reduction-local.pdf",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/afb4f9136b8d118921e19eb6009a23d7a6d66c7e/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/reduction-local.md"
+    },
+    {
+      "id": "W6-D1.R3.H5.R1.H1",
+      "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/61",
+      "number": 61,
+      "head": "efb3593ee5c63ad51152eb9d61046d5468d5505b",
+      "branch": "research/w6-d1.r3.h5.r1.h1",
+      "base": "research/w6-d1.r3.h5.r1",
+      "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/efb3593ee5c63ad51152eb9d61046d5468d5505b/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/pdf/curvature.pdf",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/efb3593ee5c63ad51152eb9d61046d5468d5505b/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/curvature.md"
+    },
+    {
+      "id": "W6-D1.R3.H5.R2",
+      "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/62",
+      "number": 62,
+      "head": "f03ad95d07952ae6d0bedbd9ba562554e75b9782",
+      "branch": "research/w6-d1.r3.h5.r2",
+      "base": "research/w6-d1.r3.h5.r1.h1",
+      "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f03ad95d07952ae6d0bedbd9ba562554e75b9782/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/pdf/reduction-staple.pdf",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f03ad95d07952ae6d0bedbd9ba562554e75b9782/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/reduction-staple.md"
+    },
+    {
+      "id": "W6-D1.R3.H5.R2.H1",
+      "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/63",
+      "number": 63,
+      "head": "0caaf602dc8bb871e8497d4caf63c8373b27ea83",
+      "branch": "research/w6-d1.r3.h5.r2.h1",
+      "base": "research/w6-d1.r3.h5.r2",
+      "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/0caaf602dc8bb871e8497d4caf63c8373b27ea83/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/pdf/history.pdf",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/0caaf602dc8bb871e8497d4caf63c8373b27ea83/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/history.md"
+    }
+  ],
+  "scope": "Analytic local/conditional path; scalar Lean candidates unexecuted. Review only; integrate once. No official submission or publication."
+}
