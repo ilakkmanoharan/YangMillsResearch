@@ -291,48 +291,68 @@
               "id": "W6-D1.R3.H9",
               "status": "analytic finite-lattice sharp isolated-cube bound and global obstruction; scalar candidates unexecuted, no kernel/axiom verdict; physical endpoint and continuum mass gap open",
               "statement": "Odd signed cube sum deficits >=6-3 sqrt(3), sharp on an isolated cube; total U_sigma >= (6-3 sqrt(3))N_odd/4 on a nondegenerate 4D lattice.",
-              "source_commit": "b1ba9110fc83df81a279340c4ef53d0fa390da75",
+              "source_commit": "0d1aa3cf02decf0b5563d48bc4e41a6767afb67d",
               "source_blob": "fa05151e46ca80603dc71c8db3eb4cae7df1289f",
               "component_prs": [
                 {
                   "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/77",
-                  "head": "a51fc6a3d014c998620950816dfcbb9ebd4c1c2b"
+                  "head": "cffc314a27b885bff079ad57a1f2d5e68c3ecc34"
                 },
                 {
                   "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/78",
-                  "head": "e1bb54d7424f5f9406e9853fa6494d7863d11ea2"
+                  "head": "d7d243934e4d040940e0289055b34454f4d8346a"
                 }
               ],
               "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/79",
-              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/b1ba9110fc83df81a279340c4ef53d0fa390da75/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H9/pdf/manuscript.pdf",
-              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/b1ba9110fc83df81a279340c4ef53d0fa390da75/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H9/evidence/CHECKER_STATUS.md",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/0d1aa3cf02decf0b5563d48bc4e41a6767afb67d/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H9/pdf/manuscript.pdf",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/0d1aa3cf02decf0b5563d48bc4e41a6767afb67d/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H9/evidence/CHECKER_STATUS.md",
               "verification_scope": "250 quaternion cubes, 8000 odd-sign checks, 32 sharpness constructions, 4096 parity checks synthetic; both scalar declarations unexecuted; no axiom verdict",
-              "public_archives": [
-                {
-                  "repo": "ilakkmanoharan/lemmalib",
-                  "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/107",
-                  "head": "3db42d641e479426da2ed04a602235430f51cd12",
-                  "canonical_blobs_matched": 23
-                },
-                {
-                  "repo": "ilakkmanoharan/ilak-conjectures",
-                  "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/104",
-                  "head": "154c88c377c3f92c244763655424f139a0020e64",
-                  "canonical_blobs_matched": 23
-                },
-                {
-                  "repo": "ilakkmanoharan/LemmaPilot-evidence",
-                  "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/81",
-                  "head": "41c24a251f9413c603b91393b37338f53bda1c01",
-                  "canonical_blobs_matched": 23
-                }
-              ],
+              "public_archives": [],
               "official_status": "no exact registered eligible target or official receipt",
               "dependencies": [
                 "W6-D1.R3.H8 #75",
                 "W6-D1.R3.H6 #66"
               ],
-              "next_action": "Classify actual physical sign fields as coboundary, closed global twist or local odd defects; obtain sparse-defect/weak-coupling common endpoint estimates. Full formalization and trusted checker remain open."
+              "next_action": "Classify actual physical sign fields as coboundary, closed global twist or local odd defects; obtain sparse-defect/weak-coupling common endpoint estimates. Full formalization and trusted checker remain open.",
+              "previous_packet_receipts": [
+                {
+                  "source_commit": "b1ba9110fc83df81a279340c4ef53d0fa390da75",
+                  "component_prs": [
+                    {
+                      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/77",
+                      "head": "a51fc6a3d014c998620950816dfcbb9ebd4c1c2b"
+                    },
+                    {
+                      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/78",
+                      "head": "e1bb54d7424f5f9406e9853fa6494d7863d11ea2"
+                    }
+                  ],
+                  "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/b1ba9110fc83df81a279340c4ef53d0fa390da75/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H9/pdf/manuscript.pdf",
+                  "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/b1ba9110fc83df81a279340c4ef53d0fa390da75/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H9/evidence/CHECKER_STATUS.md",
+                  "public_archives": [
+                    {
+                      "repo": "ilakkmanoharan/lemmalib",
+                      "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/107",
+                      "head": "3db42d641e479426da2ed04a602235430f51cd12",
+                      "canonical_blobs_matched": 23
+                    },
+                    {
+                      "repo": "ilakkmanoharan/ilak-conjectures",
+                      "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/104",
+                      "head": "154c88c377c3f92c244763655424f139a0020e64",
+                      "canonical_blobs_matched": 23
+                    },
+                    {
+                      "repo": "ilakkmanoharan/LemmaPilot-evidence",
+                      "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/81",
+                      "head": "41c24a251f9413c603b91393b37338f53bda1c01",
+                      "canonical_blobs_matched": 23
+                    }
+                  ]
+                }
+              ],
+              "archive_reconciliation": "Reconcile prior archive branches against revised 23-file packet; prior receipts preserved above; no new external delivery.",
+              "revision_note": "R1 standalone exact original experiment and evidence reproduced byte-identically; no new kernel verdict."
             }
           ]
         }
