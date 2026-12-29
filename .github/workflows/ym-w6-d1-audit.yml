@@ -1,0 +1,31 @@
+name: W6-D1 discrete certificate audit
+on:
+  push:
+    branches: ['research/ym-w6-d1-20261228']
+  pull_request:
+    paths: ['research/ym-wilson-w6-20261228/W6-D1/**']
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean
+        run: |
+          curl --fail --location --silent --show-error https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" toolchain install leanprover/lean4:v4.33.1
+      - name: Verify source, axioms, checksums and tests
+        working-directory: research/ym-wilson-w6-20261228/W6-D1
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum -c SHA256SUMS
+          elan run leanprover/lean4:v4.33.1 lean --version
+          elan run leanprover/lean4:v4.33.1 lean lean/Certificates.lean 2>&1 | tee /tmp/lean.log
+          if grep -Eq 'sorryAx|Lean.ofReduceBool|error:|declaration uses .sorry.' /tmp/lean.log; then exit 1; fi
+          if grep -E 'depends on axioms:' /tmp/lean.log | grep -Ev 'depends on axioms: \[\]|depends on axioms: \[(propext|Classical.choice|Quot.sound)(, (propext|Classical.choice|Quot.sound))*\]' ; then exit 1; fi
+          python3 -m unittest discover -s tests -v

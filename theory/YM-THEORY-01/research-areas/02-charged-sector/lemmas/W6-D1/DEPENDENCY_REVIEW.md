@@ -1,0 +1,5 @@
+# W6-D1 reviewer clarification — 2026-12-29
+
+This supplement preserves original manuscript/PDF bytes. [Verification matrix](VERIFICATION_MATRIX.md) maps actual open hypotheses, analytical reductions and the three restricted historical Nat declarations separately. The old manuscript sentence ‘Combine with the independent neutral contraction theorem in W6-E1’ is to be read **conditionally only**, not as established or as an implication from entropy alone.
+
+W6-E1 source: [review PR #10](https://github.com/ilakkmanoharan/YangMillsResearch/pull/10), exact historical head `97758619b3a887a3f2b5d1441556b752ad440a93`; [canonical active catalog](https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/research/YM-THEORY-01/CATALOG.json). The independent actual neutral contraction obligation is the uniform physical innovation Gram row bound sup_a max_i(d_i + sum_{j != i} c_ij) <= 1-kappa with kappa>0. It is OPEN. The W6-D1 entropy/overlap criterion does not discharge it, nor does it prove actual uniform Wilson entropy. No combined coercivity or continuum mass gap asserted.
