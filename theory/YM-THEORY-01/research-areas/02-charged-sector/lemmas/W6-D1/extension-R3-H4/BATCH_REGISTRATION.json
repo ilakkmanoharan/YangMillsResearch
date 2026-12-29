@@ -1,20 +1,22 @@
 {
   "schema": "lemmapilot.lemma-batch.registration.v2",
   "lemma_id": "W6-D1.R3.H4",
-  "status": "conditional; no kernel",
+  "status": "conditional; no kernel; canonical scientific claim IDs mapped to workflow graph",
   "parent_source_commit": "9f2ef3286a5bb6686bbd188d9f5922d590983431",
   "component_prs": [
     {
       "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/57",
-      "head": "b29d1804179b743c69e4cfb906df84d1bbfad171",
+      "head": "d51ba0a06511755ee747b9a4e2477bdeeb829266",
       "base": "main"
     },
     {
       "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/58",
-      "head": "79ba9ff84375c123a84c120a362a8e45f8a78bcd",
+      "head": "218f47c7e9f7a7f91f47b92035817833d5d6e62d",
       "base": "research/w6-d1.r3.h4.r1"
     }
   ],
   "proof_candidate_sha256": "2457c29f5daec299115a607d2b7721ef5401d07ebb3e3a69c16cd1d9cde004ab",
-  "publication": "one scholarly record; no official receipt"
+  "publication": "one scholarly record; no official receipt",
+  "scientific_identity_map": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/IDENTITIES.json",
+  "identity_repair_previous_head": "09c4f265b1cd0e391b1b63d4c9133612962df466"
 }
