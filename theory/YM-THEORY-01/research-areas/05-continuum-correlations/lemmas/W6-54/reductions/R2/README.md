@@ -25,3 +25,5 @@ For sufficiently small a, $La\le1/2$ and fixed t>0, $\lambda^{\lceil t/a\rceil}\
 - [R2.H101](hypotheses/R2.H101.md)
 - [R2.H102](hypotheses/R2.H102.md)
 - [R2.H103](hypotheses/R2.H103.md)
+
+- [R2.H2 (conditional sharp refinement; Lean unexecuted)](hypotheses/R2.H2.md)
