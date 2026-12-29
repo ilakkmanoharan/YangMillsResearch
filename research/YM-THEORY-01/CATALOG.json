@@ -51,7 +51,7 @@
               ]
             }
           ],
-          "next_action": "derive or refute localized entropy budget for isotropic running-coupling Wilson separators including final residual; distinct physical regime, W6-E1 remains open",
+          "next_action": "Resolve physical endpoint representation and running-coupling block influence; strong-coupling H8 finite screening alone cannot control continuum scaling.",
           "official_submission_status": "no new exact eligible official target established",
           "publication_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/packet/PUBLICATION_RECEIPTS.md",
           "extensions": [
@@ -240,6 +240,52 @@
               "next_action": "Identify actual physical endpoints as common finite-field pushforwards (or account for extra variables), construct useful measurable prefix-dependent hidden-future couplings, prove uniform summed staple costs, execute exact Lean checks on included trusted runner.",
               "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/72",
               "registration_head_at_pr_creation": "1977c52e7d7cb85511299227ed67f7942dfe5b22"
+            },
+            {
+              "id": "W6-D1.R3.H8",
+              "status": "conditional analytic finite-volume signed Wilson strong-coupling screening; scalar candidates unexecuted, no axiom verdict; physical endpoint, running-coupling scaling and continuum mass gap open",
+              "statement": "For common finite signed nondegenerate SU(2) fields at 0 <= beta < 1/18, D(P_A||Q_A) <= 12 beta sum_A d_i, full and interaction-distance bounds in manuscript.",
+              "source_commit": "d1344843554f2af70da893e43e2d9a75b833382f",
+              "source_blob": "5e9b64cb1175977416f82bbd0dffd9c488940f9d",
+              "component_prs": [
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/73",
+                  "head": "b48ed789059ad57fc03c34d0db4c975bd922438e"
+                },
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/74",
+                  "head": "1d9e802dd18db7bab6adaec9e3f8b906b50ff324"
+                }
+              ],
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/75",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d1344843554f2af70da893e43e2d9a75b833382f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H8/pdf/manuscript.pdf",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d1344843554f2af70da893e43e2d9a75b833382f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H8/evidence/CHECKER_STATUS.md",
+              "verification_scope": "4800 finite binary-analogue floating-point inequalities; no kernel/axiom verdict for unexecuted two scalar Lean candidates",
+              "public_archives": [
+                {
+                  "repo": "ilakkmanoharan/lemmalib",
+                  "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/105",
+                  "head": "69f26cf0f713c9f9a73e6f4cd3f6f6e818291510",
+                  "canonical_blobs_matched": 21
+                },
+                {
+                  "repo": "ilakkmanoharan/ilak-conjectures",
+                  "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/102",
+                  "head": "a8be7d1accd97a0d48955e02aee87fe0a8f7c1cb",
+                  "canonical_blobs_matched": 21
+                },
+                {
+                  "repo": "ilakkmanoharan/LemmaPilot-evidence",
+                  "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/79",
+                  "head": "f5b14299985f5b9ff049214d17677c87b1cfd7f7",
+                  "canonical_blobs_matched": 21
+                }
+              ],
+              "official_status": "no exact registered eligible target or official receipt",
+              "dependencies": [
+                "W6-D1.R3.H7 #72"
+              ],
+              "next_action": "Establish physical common endpoint and block/coarse influence in running-coupling regime; exact trusted Lean checks and review before integration."
             }
           ]
         }
