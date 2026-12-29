@@ -14,3 +14,5 @@ At finite cutoff Haar integration by parts for a smooth cylinder F and smooth li
 
 - [R3.H90](hypotheses/R3.H90.md)
 - [R3.H1](hypotheses/R3.H1.md)
+
+- [R3.H2 — post-reconstruction local one-field density (conditional analytic proof; Lean candidates unexecuted)](hypotheses/R3.H2.md)
