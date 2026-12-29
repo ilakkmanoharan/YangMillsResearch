@@ -1100,6 +1100,19 @@
       "source_ref_scope": "immutable corrected packet, not a self-referential registry commit",
       "identity_map": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/IDENTITIES.json",
       "paper_id_scope": "MANIFEST paper.id values are historical artifact labels; chain R1.H1-review-v0.1 maps to scientific R2.H1; local is R1.H1."
+    },
+    {
+      "id": "W6-D1.R3.H5",
+      "title": "Curvature-controlled staple disagreement in finite SU(2) Wilson histories",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/pdf/manuscript.pdf",
+      "source_ref": "63841374e4057fa6c78a8fc4c8ff6027b8525adf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "analytic local/conditional finite path; three scoped Lean candidates unexecuted; six synthetic tests pass; physical hypotheses open",
+      "packet_file_count": 23,
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/64",
+      "source_ref_scope": "immutable packet, not self-referential registry commit"
     }
   ]
 }

@@ -10,42 +10,69 @@
       "id": "W6-D1.R3.H5.R1",
       "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/60",
       "number": 60,
-      "head": "afb4f9136b8d118921e19eb6009a23d7a6d66c7e",
+      "head": "fd5fd78a284c842ce59a044389dd8e988255bc7e",
       "branch": "research/w6-d1.r3.h5.r1",
       "base": "batch/w6-d1.r3.h4",
       "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/afb4f9136b8d118921e19eb6009a23d7a6d66c7e/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/pdf/reduction-local.pdf",
-      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/afb4f9136b8d118921e19eb6009a23d7a6d66c7e/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/reduction-local.md"
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/afb4f9136b8d118921e19eb6009a23d7a6d66c7e/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/reduction-local.md",
+      "originalHead": "afb4f9136b8d118921e19eb6009a23d7a6d66c7e",
+      "matrix": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/fd5fd78a284c842ce59a044389dd8e988255bc7e/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/R1-VERIFICATION_MATRIX.md"
     },
     {
       "id": "W6-D1.R3.H5.R1.H1",
       "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/61",
       "number": 61,
-      "head": "efb3593ee5c63ad51152eb9d61046d5468d5505b",
+      "head": "fcf5b03acec7223e9e4accc3cd5ab4f116b9ea8b",
       "branch": "research/w6-d1.r3.h5.r1.h1",
       "base": "research/w6-d1.r3.h5.r1",
       "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/efb3593ee5c63ad51152eb9d61046d5468d5505b/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/pdf/curvature.pdf",
-      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/efb3593ee5c63ad51152eb9d61046d5468d5505b/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/curvature.md"
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/efb3593ee5c63ad51152eb9d61046d5468d5505b/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/curvature.md",
+      "originalHead": "efb3593ee5c63ad51152eb9d61046d5468d5505b",
+      "matrix": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/fcf5b03acec7223e9e4accc3cd5ab4f116b9ea8b/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/R1.H1-VERIFICATION_MATRIX.md"
     },
     {
       "id": "W6-D1.R3.H5.R2",
       "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/62",
       "number": 62,
-      "head": "f03ad95d07952ae6d0bedbd9ba562554e75b9782",
+      "head": "33d370123c27703147167fad2352bf9796788631",
       "branch": "research/w6-d1.r3.h5.r2",
       "base": "research/w6-d1.r3.h5.r1.h1",
       "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f03ad95d07952ae6d0bedbd9ba562554e75b9782/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/pdf/reduction-staple.pdf",
-      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f03ad95d07952ae6d0bedbd9ba562554e75b9782/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/reduction-staple.md"
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f03ad95d07952ae6d0bedbd9ba562554e75b9782/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/reduction-staple.md",
+      "originalHead": "f03ad95d07952ae6d0bedbd9ba562554e75b9782",
+      "matrix": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/33d370123c27703147167fad2352bf9796788631/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/R2-VERIFICATION_MATRIX.md"
     },
     {
       "id": "W6-D1.R3.H5.R2.H1",
       "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/63",
       "number": 63,
-      "head": "0caaf602dc8bb871e8497d4caf63c8373b27ea83",
+      "head": "e220e2b5cf0095e47951f2fd07f4119642c1c02f",
       "branch": "research/w6-d1.r3.h5.r2.h1",
       "base": "research/w6-d1.r3.h5.r2",
       "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/0caaf602dc8bb871e8497d4caf63c8373b27ea83/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/pdf/history.pdf",
-      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/0caaf602dc8bb871e8497d4caf63c8373b27ea83/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/history.md"
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/0caaf602dc8bb871e8497d4caf63c8373b27ea83/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/history.md",
+      "originalHead": "0caaf602dc8bb871e8497d4caf63c8373b27ea83",
+      "matrix": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/e220e2b5cf0095e47951f2fd07f4119642c1c02f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/companion/R2.H1-VERIFICATION_MATRIX.md"
     }
   ],
-  "scope": "Analytic local/conditional path; scalar Lean candidates unexecuted. Review only; integrate once. No official submission or publication."
+  "scope": "Analytic local/conditional path; scalar Lean candidates unexecuted. Review only; integrate once. No official submission or publication.",
+  "previous_component_heads": [
+    {
+      "id": "W6-D1.R3.H5.R1",
+      "head": "afb4f9136b8d118921e19eb6009a23d7a6d66c7e"
+    },
+    {
+      "id": "W6-D1.R3.H5.R1.H1",
+      "head": "efb3593ee5c63ad51152eb9d61046d5468d5505b"
+    },
+    {
+      "id": "W6-D1.R3.H5.R2",
+      "head": "f03ad95d07952ae6d0bedbd9ba562554e75b9782"
+    },
+    {
+      "id": "W6-D1.R3.H5.R2.H1",
+      "head": "0caaf602dc8bb871e8497d4caf63c8373b27ea83"
+    }
+  ],
+  "component_evidence_scope": "New component matrices register exact hypotheses; original paper/PDF bytes and original packet SHA256SUMS preserved; no new formal verification."
 }
