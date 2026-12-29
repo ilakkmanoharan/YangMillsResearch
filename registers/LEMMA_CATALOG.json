@@ -1151,6 +1151,29 @@
         }
       ],
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/72"
+    },
+    {
+      "id": "W6-D1.R3.H8",
+      "title": "Localized relative entropy for finite signed Wilson fields at strong coupling",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H8/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H8/pdf/manuscript.pdf",
+      "source_ref": "d1344843554f2af70da893e43e2d9a75b833382f",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "conditional analytic finite-volume signed Wilson strong-coupling screening; scalar candidates unexecuted, no axiom verdict; physical endpoint, running-coupling scaling and continuum mass gap open",
+      "packet_file_count": 21,
+      "source_ref_scope": "immutable packet commit",
+      "component_prs": [
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/73",
+          "head": "b48ed789059ad57fc03c34d0db4c975bd922438e"
+        },
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/74",
+          "head": "1d9e802dd18db7bab6adaec9e3f8b906b50ff324"
+        }
+      ],
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/75"
     }
   ]
 }
