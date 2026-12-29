@@ -16,7 +16,7 @@
           "id": "W6-D1",
           "title": "Uniform conditional likelihood budgets",
           "priority": 1,
-          "status": "open",
+          "status": "open — restricted analytic obstruction and verified scalar support; continuum-uniform Wilson estimates OPEN",
           "statement": "sup_a sum_j k_{g,j}(a) < infinity",
           "dependencies": [],
           "source": {
@@ -51,9 +51,80 @@
               ]
             }
           ],
-          "next_action": "Derive actual Wilson separator conditional inverse-moment bounds including final residual gauge information, uniform in spacing and volume.",
-          "official_submission_status": "not_assessed_for_new_exact_target",
-          "publication_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/packet/PUBLICATION_RECEIPTS.md"
+          "next_action": "derive or refute localized entropy budget for isotropic running-coupling Wilson separators including final residual; distinct physical regime, W6-E1 remains open",
+          "official_submission_status": "no new exact eligible official target established",
+          "publication_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/packet/PUBLICATION_RECEIPTS.md",
+          "extensions": [
+            {
+              "id": "W6-D1.R2.H3",
+              "status": "analytic sharp two-law entropy inequality; conditional rectangular Wilson obstruction; five scalar declarations kernel verified",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/pdf/manuscript.pdf",
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/50",
+              "component_prs": [
+                "https://github.com/ilakkmanoharan/YangMillsResearch/pull/48",
+                "https://github.com/ilakkmanoharan/YangMillsResearch/pull/49"
+              ],
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/evidence/CHECKER_RECEIPT.md",
+              "exact_checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52483923412/job/162365076131",
+              "exact_head": "eba5789d4cadfbc47e4a7adecaddbbfe77d8a194",
+              "source_blob": "01127ee3ea2ac395641ca102e8e2aa0fc5204208",
+              "source_sha256": "07aa6ffdfeb34ae0dc11406ed35cd400330d4cf0280ddec4cf973a216eb65a23",
+              "toolchain": "Lean 4.19.0, Mathlib v4.19.0 c44e0c8ee63ca166450922a373c7409c5d26b00b",
+              "axioms": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "declarations": [
+                "likelihood_product",
+                "quadratic_monotone",
+                "event_overlap",
+                "error_product",
+                "binary_sharp_product"
+              ],
+              "verification_scope": "scalar real algebra only; no measure/Jensen/Wilson kernel proof",
+              "tested_utc": "2026-12-29T08:43:40Z",
+              "synthetic": {
+                "law_pairs": 159333,
+                "event_cases": 1274664,
+                "binary_cases": 2600
+              },
+              "public_archives": [
+                {
+                  "repo": "ilakkmanoharan/YangMillsResearch",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/50",
+                  "head": "eba5789d4cadfbc47e4a7adecaddbbfe77d8a194",
+                  "receipt_branch_head": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4"
+                },
+                {
+                  "repo": "ilakkmanoharan/ilak-conjectures",
+                  "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/93",
+                  "head": "c569d000124fdec257414748ef594cf9b1b0124c"
+                },
+                {
+                  "repo": "ilakkmanoharan/LemmaPilot-evidence",
+                  "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/70",
+                  "head": "f1bd8c0cb096b12e6a4244d940b4d51a2883e2a4"
+                },
+                {
+                  "repo": "ilakkmanoharan/YangMillsMassGapLab",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/48",
+                  "head": "0eb05d30ed65b93888165a648b81fefdedc4af19"
+                },
+                {
+                  "repo": "ilakkmanoharan/lemmalib",
+                  "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/96",
+                  "head": "d0c2530a85ca084262ed7867fd9b8ec0166a46bb"
+                }
+              ],
+              "official_status": "not eligible exact target demonstrated; no official receipt; classical inequality",
+              "dependencies": [
+                "W6-D1",
+                "YM-MIDPOINT-OBSTRUCTION (fixed-coupling rectangular estimates, conditional)"
+              ],
+              "next_action": "derive or refute localized entropy budget for isotropic running-coupling Wilson separators including final residual; distinct physical regime, W6-E1 remains open"
+            }
+          ]
         }
       ]
     },
