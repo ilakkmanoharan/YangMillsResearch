@@ -171,9 +171,56 @@
               ]
             }
           ],
-          "next_action": "Construct actual physical innovation projections and bound cross-block influence in a uniform weighted norm.",
+          "next_action": "Construct actual physical innovation projections, uniform operator Gram bounds and common overlap; confirm H4 scalar candidate in trusted pinned Lean only when budget permits; actual Wilson and continuum open.",
           "official_submission_status": "not_assessed_for_new_exact_target",
-          "publication_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/packet/PUBLICATION_RECEIPTS.md"
+          "publication_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/packet/PUBLICATION_RECEIPTS.md",
+          "extensions": [
+            {
+              "id": "W6-E1.R2.H4",
+              "status": "conditional analytic refinement and abstract sharpness; Lean candidate not run",
+              "statement": "eta >= alpha*kappa/(1+kappa+2*sqrt(kappa*(1-alpha))) under the two budgets and 0<alpha<1; alpha=1 gives eta>=1. Sharp only for abstract scalar assumptions.",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/3d3ca0b83117b3c9a5d0bd25d59715405ce1e420/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/pdf/manuscript.pdf",
+              "companion": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/3d3ca0b83117b3c9a5d0bd25d59715405ce1e420/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/companion/proof.pdf",
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/52",
+              "component_prs": [
+                "https://github.com/ilakkmanoharan/YangMillsResearch/pull/51"
+              ],
+              "exact_head": "3d3ca0b83117b3c9a5d0bd25d59715405ce1e420",
+              "source_blob": "84e716283cad2966e557cd8896dcdf3de3e6ba49",
+              "source_sha256": "415974d5aebbf2a624bafed015becd52d43319874e66c01c2a000621c7e08b6e",
+              "verification_scope": "5 local Python exact rational tests passed; not a Lean check. Analytic proof and two-atom sharpness only; actual Wilson uniform estimates and continuum remain open.",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/3d3ca0b83117b3c9a5d0bd25d59715405ce1e420/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/evidence/CHECKER_STATUS.md",
+              "public_archives": [
+                {
+                  "repo": "ilakkmanoharan/YangMillsMassGapLab",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/49",
+                  "head": "88551db36905aa0c3c3abb9723603c3e495a7157"
+                },
+                {
+                  "repo": "ilakkmanoharan/ilak-conjectures",
+                  "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/94",
+                  "head": "3afba1342e7f9245a42947572ece5049ea6ddcd6"
+                },
+                {
+                  "repo": "ilakkmanoharan/lemmalib",
+                  "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/97",
+                  "head": "9568b38af2c1462ee49a620fe9caeb03893767dd"
+                },
+                {
+                  "repo": "ilakkmanoharan/LemmaPilot-evidence",
+                  "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/71",
+                  "head": "dd0af6e7c2e3f925be8183b564bc42793a63970a"
+                }
+              ],
+              "official_status": "No registered exact eligible official target demonstrated; no official attempt or receipt.",
+              "dependencies": [
+                "W6-E1.R2 (open actual predecessor #10)",
+                "W6-D1 uniform common overlap",
+                "W6-E1.R1 neutral loss"
+              ],
+              "next_action": "Prove actual uniform Wilson overlap / Gram assumptions; inspect exact registered targets; run trusted pinned Lean on scoped source only when budget permits."
+            }
+          ]
         }
       ]
     },
