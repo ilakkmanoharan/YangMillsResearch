@@ -1,0 +1,45 @@
+{
+  "schema": "lemmapilot.delivery-receipt.v1",
+  "batch_id": "W6-D1.R3.H5",
+  "canonical_packet_sha": "63841374e4057fa6c78a8fc4c8ff6027b8525adf",
+  "canonical_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/64",
+  "public_archives": [
+    {
+      "repo": "ilakkmanoharan/YangMillsMassGapLab",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/53",
+      "head": "5869603993e9a144b8f9cc7daa3ed7c72016b639",
+      "packet_blobs_verified": 23
+    },
+    {
+      "repo": "ilakkmanoharan/lemmalib",
+      "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/102",
+      "head": "03acc06d26d8470a8b00a26d1261d1431cdc6f4c",
+      "packet_blobs_verified": 23
+    },
+    {
+      "repo": "ilakkmanoharan/ilak-conjectures",
+      "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/99",
+      "head": "eea1db414599ae3c241adf31c97f3f9baef8b031",
+      "packet_blobs_verified": 23
+    },
+    {
+      "repo": "ilakkmanoharan/LemmaPilot-evidence",
+      "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/76",
+      "head": "71047f95d7b79fccd46266a0f23c3a2d8d95647c",
+      "packet_blobs_verified": 23
+    }
+  ],
+  "private_archives": "preserved separately in private repositories; not listed here",
+  "official_upstream": {
+    "status": "no eligible exact registered target demonstrated; no receipt"
+  },
+  "external_venues": {
+    "status": "no external preprint/DOI receipt; evaluate eligibility and deduplicate first"
+  },
+  "verification": {
+    "python_tests": "six passed",
+    "formal_kernel": "unexecuted",
+    "axiom_verdict": "unobserved",
+    "status": "partial/conditional; not a continuum mass-gap proof"
+  }
+}

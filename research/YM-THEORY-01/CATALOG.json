@@ -144,6 +144,48 @@
               "identity_map": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/adee922f7946cb226aa8aaf93bcc2d66c7ea3da4/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/IDENTITIES.json",
               "official_status": "no exact target demonstrated; no receipt",
               "next_action": "Establish actual common-history Wilson representation and uniform angular/radial budgets; run candidates only when trusted included runner available; current review and dependencies pending"
+            },
+            {
+              "id": "W6-D1.R3.H5",
+              "status": "analytic local/conditional finite path; three scoped Lean candidates unexecuted; six synthetic tests pass; physical hypotheses open",
+              "statement": "Sharp Haar SU(2) curvature envelope and conditional good/bad common-history staple entropy budget.",
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/64",
+              "component_prs": [
+                {
+                  "id": "W6-D1.R3.H5.R1",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/60",
+                  "head": "afb4f9136b8d118921e19eb6009a23d7a6d66c7e"
+                },
+                {
+                  "id": "W6-D1.R3.H5.R1.H1",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/61",
+                  "head": "efb3593ee5c63ad51152eb9d61046d5468d5505b"
+                },
+                {
+                  "id": "W6-D1.R3.H5.R2",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/62",
+                  "head": "f03ad95d07952ae6d0bedbd9ba562554e75b9782"
+                },
+                {
+                  "id": "W6-D1.R3.H5.R2.H1",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/63",
+                  "head": "0caaf602dc8bb871e8497d4caf63c8373b27ea83"
+                }
+              ],
+              "exact_head": "63841374e4057fa6c78a8fc4c8ff6027b8525adf",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/63841374e4057fa6c78a8fc4c8ff6027b8525adf/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/pdf/manuscript.pdf",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/63841374e4057fa6c78a8fc4c8ff6027b8525adf/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H5/evidence/CHECKER_STATUS.md",
+              "verification_scope": "6 synthetic Python tests; all packet SHA256SUMS matched; kernel and axiom verdicts unavailable",
+              "candidate_pin": {
+                "lean": "v4.19.0",
+                "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+                "executed": false
+              },
+              "dependencies": [
+                "W6-D1.R3.H4 #59"
+              ],
+              "official_status": "No verified exact registered target/receipt.",
+              "next_action": "Derive a uniform actual Wilson common-history representation and local energy/low-staple and perturbation bounds, including residual gauge control."
             }
           ]
         }
