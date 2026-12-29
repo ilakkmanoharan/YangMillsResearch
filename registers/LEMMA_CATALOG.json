@@ -1181,7 +1181,7 @@
       "area": "02-charged-sector",
       "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H9/",
       "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H9/pdf/manuscript.pdf",
-      "source_ref": "b1ba9110fc83df81a279340c4ef53d0fa390da75",
+      "source_ref": "0d1aa3cf02decf0b5563d48bc4e41a6767afb67d",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "analytic finite-lattice sharp isolated-cube bound and global obstruction; scalar candidates unexecuted, no kernel/axiom verdict; physical endpoint and continuum mass gap open",
       "packet_file_count": 23,
@@ -1189,14 +1189,30 @@
       "component_prs": [
         {
           "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/77",
-          "head": "a51fc6a3d014c998620950816dfcbb9ebd4c1c2b"
+          "head": "cffc314a27b885bff079ad57a1f2d5e68c3ecc34"
         },
         {
           "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/78",
-          "head": "e1bb54d7424f5f9406e9853fa6494d7863d11ea2"
+          "head": "d7d243934e4d040940e0289055b34454f4d8346a"
         }
       ],
-      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/79"
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/79",
+      "previous_packet_receipts": [
+        {
+          "source_ref": "b1ba9110fc83df81a279340c4ef53d0fa390da75",
+          "component_prs": [
+            {
+              "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/77",
+              "head": "a51fc6a3d014c998620950816dfcbb9ebd4c1c2b"
+            },
+            {
+              "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/78",
+              "head": "e1bb54d7424f5f9406e9853fa6494d7863d11ea2"
+            }
+          ]
+        }
+      ],
+      "revision_note": "Component reproducibility repair; exact source/PDF/scientific claims unchanged."
     },
     {
       "id": "W6-D1.R3.H10",
