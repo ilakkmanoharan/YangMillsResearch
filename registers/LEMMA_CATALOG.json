@@ -1078,6 +1078,17 @@
         "open_obligations": 1,
         "review_status": "open non-draft, read-back verified"
       }
+    },
+    {
+      "id": "W6-D1.R3.H4",
+      "title": "A directional staple budget for finite SU(2) Wilson heat-bath histories",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/pdf/manuscript.pdf",
+      "source_ref": "9f2ef3286a5bb6686bbd188d9f5922d590983431",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "conditional analytic; synthetic only; unexecuted scalar Lean candidates; physics open",
+      "packet_file_count": 19
     }
   ]
 }

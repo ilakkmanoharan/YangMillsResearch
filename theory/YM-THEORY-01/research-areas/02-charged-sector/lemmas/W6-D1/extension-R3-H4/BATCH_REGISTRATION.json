@@ -1,0 +1,20 @@
+{
+  "schema": "lemmapilot.lemma-batch.registration.v2",
+  "lemma_id": "W6-D1.R3.H4",
+  "status": "conditional; no kernel",
+  "parent_source_commit": "9f2ef3286a5bb6686bbd188d9f5922d590983431",
+  "component_prs": [
+    {
+      "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/57",
+      "head": "b29d1804179b743c69e4cfb906df84d1bbfad171",
+      "base": "main"
+    },
+    {
+      "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/58",
+      "head": "79ba9ff84375c123a84c120a362a8e45f8a78bcd",
+      "base": "research/w6-d1.r3.h4.r1"
+    }
+  ],
+  "proof_candidate_sha256": "2457c29f5daec299115a607d2b7721ef5401d07ebb3e3a69c16cd1d9cde004ab",
+  "publication": "one scholarly record; no official receipt"
+}
