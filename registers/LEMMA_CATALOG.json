@@ -1220,7 +1220,7 @@
       "area": "02-charged-sector",
       "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H10/",
       "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H10/pdf/manuscript.pdf",
-      "source_ref": "a3464ecc237d3406afec5b88f86a38f1058b045f",
+      "source_ref": "4a2ecdb9b22264d332ec74e4b771daa3f99244cb",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "finite analytic closed-relative-sign quotient minimum and Wilson likelihood bounds; scalar Lean candidates unexecuted; no kernel/axiom verdict or continuum gap claim",
       "packet_file_count": 23,
@@ -1228,14 +1228,17 @@
       "component_prs": [
         {
           "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/81",
-          "head": "f1916ce863afc171f19cd704d82a0fc442651989"
+          "head": "bcabcbd19971ac34261684f3169405d8a205bc1c"
         },
         {
           "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/82",
-          "head": "b633a8e577a1a094c5c402f59ef4827ed61a7bfd"
+          "head": "28eb9c0dcd31e665133999939175934053760b2a"
         }
       ],
-      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/83"
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/83",
+      "previous_packet_refs": [
+        "a3464ecc237d3406afec5b88f86a38f1058b045f"
+      ]
     }
   ]
 }
