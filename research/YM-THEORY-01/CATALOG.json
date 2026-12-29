@@ -1,0 +1,213 @@
+{
+  "schema": "lemmapilot.topic.catalog.v1",
+  "theory_id": "YM-THEORY-01",
+  "theory": "Yang–Mills existence and mass gap",
+  "as_of": "2026-12-29",
+  "priority": 1,
+  "coverage": "Seeded from existing W6 archive and historical audit links; entire historical catalog is registers/LEMMA_CATALOG.json. No new kernel check or external receipt asserted. Actual continuum existence and gap OPEN.",
+  "source_archive": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/CATALOG.md",
+  "historical_register": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/registers/LEMMA_CATALOG.json",
+  "areas": [
+    {
+      "id": "02-charged-sector",
+      "research_question": "Uniform conditional likelihood budgets",
+      "lemmas": [
+        {
+          "id": "W6-D1",
+          "title": "Uniform conditional likelihood budgets",
+          "priority": 1,
+          "status": "open",
+          "statement": "sup_a sum_j k_{g,j}(a) < infinity",
+          "dependencies": [],
+          "source": {
+            "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1",
+            "blob_sha": "e05dc76597756395a82c33b81973e0dd104e2fdb"
+          },
+          "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/packet/Research_Paper.pdf",
+          "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/11",
+          "historical_checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52277719505",
+          "historical_evidence_scope": "Restricted Nat support declarations only; read exact original audit before promotion.",
+          "reductions": [
+            {
+              "id": "W6-D1.R1",
+              "status": "open",
+              "hypotheses": [
+                {
+                  "id": "W6-D1.R1.H1",
+                  "statement": "sup_a sum_j k_{g,j}(a) < infinity",
+                  "status": "open",
+                  "next_action": "Derive actual Wilson separator conditional inverse-moment bounds including final residual gauge information, uniform in spacing and volume."
+                },
+                {
+                  "id": "W6-D1.R1.H2",
+                  "statement": "Identify precisely how existing discrete support declarations relate to actual Wilson estimates; no implication assumed.",
+                  "status": "open",
+                  "historical_declarations": [
+                    "prod_cap",
+                    "selected_product_cap",
+                    "two_stage_budget"
+                  ]
+                }
+              ]
+            }
+          ],
+          "next_action": "Derive actual Wilson separator conditional inverse-moment bounds including final residual gauge information, uniform in spacing and volume.",
+          "official_submission_status": "not_assessed_for_new_exact_target",
+          "publication_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/packet/PUBLICATION_RECEIPTS.md"
+        }
+      ]
+    },
+    {
+      "id": "03-neutral-sector",
+      "research_question": "Uniform innovation Gram contraction",
+      "lemmas": [
+        {
+          "id": "W6-E1",
+          "title": "Uniform innovation Gram contraction",
+          "priority": 2,
+          "status": "open",
+          "statement": "sup_a max_i (d_i + sum_{j != i} c_ij) <= 1-kappa, kappa>0",
+          "dependencies": [],
+          "source": {
+            "path": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1",
+            "blob_sha": "151448dfdc5e63bc886c7a330808d5aa67061269"
+          },
+          "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/packet/Research_Paper.pdf",
+          "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/10",
+          "historical_checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52277718758",
+          "historical_evidence_scope": "Restricted Nat support declarations only; read exact original audit before promotion.",
+          "reductions": [
+            {
+              "id": "W6-E1.R1",
+              "status": "open",
+              "hypotheses": [
+                {
+                  "id": "W6-E1.R1.H1",
+                  "statement": "sup_a max_i (d_i + sum_{j != i} c_ij) <= 1-kappa, kappa>0",
+                  "status": "open",
+                  "next_action": "Construct actual physical innovation projections and bound cross-block influence in a uniform weighted norm."
+                },
+                {
+                  "id": "W6-E1.R1.H2",
+                  "statement": "Identify precisely how existing discrete support declarations relate to actual Wilson estimates; no implication assumed.",
+                  "status": "open",
+                  "historical_declarations": [
+                    "absorb_budget",
+                    "weighted_first",
+                    "weighted_second"
+                  ]
+                }
+              ]
+            }
+          ],
+          "next_action": "Construct actual physical innovation projections and bound cross-block influence in a uniform weighted norm.",
+          "official_submission_status": "not_assessed_for_new_exact_target",
+          "publication_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/packet/PUBLICATION_RECEIPTS.md"
+        }
+      ]
+    },
+    {
+      "id": "05-continuum-correlations",
+      "research_question": "Nonvanishing local spectral witness",
+      "lemmas": [
+        {
+          "id": "W6-54",
+          "title": "Nonvanishing local spectral witness",
+          "priority": 3,
+          "status": "open",
+          "statement": "inf_a mu_a([0,L*a]) >= rho > 0",
+          "dependencies": [],
+          "source": {
+            "path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54",
+            "blob_sha": "9afded784510b915237f8cdc85e659616d241603"
+          },
+          "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/packet/Research_Paper.pdf",
+          "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/12",
+          "historical_checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52278042031",
+          "historical_evidence_scope": "Restricted Nat support declarations only; read exact original audit before promotion.",
+          "reductions": [
+            {
+              "id": "W6-54.R1",
+              "status": "open",
+              "hypotheses": [
+                {
+                  "id": "W6-54.R1.H1",
+                  "statement": "inf_a mu_a([0,L*a]) >= rho > 0",
+                  "status": "open",
+                  "next_action": "Construct a renormalized centered local observable and prove uniform variance and finite physical-energy moment; derive spectral mass via the spectral theorem."
+                },
+                {
+                  "id": "W6-54.R1.H2",
+                  "statement": "Identify precisely how existing discrete support declarations relate to actual Wilson estimates; no implication assumed.",
+                  "status": "open",
+                  "historical_declarations": [
+                    "high_energy_budget",
+                    "low_mass_budget",
+                    "probe_remainder"
+                  ]
+                }
+              ]
+            }
+          ],
+          "next_action": "Construct a renormalized centered local observable and prove uniform variance and finite physical-energy moment; derive spectral mass via the spectral theorem.",
+          "official_submission_status": "not_assessed_for_new_exact_target",
+          "publication_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/packet/PUBLICATION_RECEIPTS.md"
+        }
+      ]
+    },
+    {
+      "id": "06-relativistic-reconstruction",
+      "research_question": "Rotation matching and continuum reconstruction",
+      "lemmas": [
+        {
+          "id": "W6-55",
+          "title": "Rotation matching and continuum reconstruction",
+          "priority": 4,
+          "status": "open",
+          "statement": "Show covariant deformation and uniform rotational matching in the continuum scaling window.",
+          "dependencies": [],
+          "source": {
+            "path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55",
+            "blob_sha": "125cfe58814b782d0bbba1c4804c14c49d970542"
+          },
+          "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/packet/Research_Paper.pdf",
+          "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/9",
+          "historical_checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52278093174",
+          "historical_evidence_scope": "Restricted Nat support declarations only; read exact original audit before promotion.",
+          "reductions": [
+            {
+              "id": "W6-55.R1",
+              "status": "open",
+              "hypotheses": [
+                {
+                  "id": "W6-55.R1.H1",
+                  "statement": "Show covariant deformation and uniform rotational matching in the continuum scaling window.",
+                  "status": "open",
+                  "next_action": "Establish actual Wilson deformation errors in physical units and uniform accumulation; do not equate Euclidean rotation with OS reconstruction."
+                },
+                {
+                  "id": "W6-55.R1.H2",
+                  "statement": "Identify precisely how existing discrete support declarations relate to actual Wilson estimates; no implication assumed.",
+                  "status": "open",
+                  "historical_declarations": [
+                    "accumulation",
+                    "scaled_accumulation",
+                    "two_link_error"
+                  ]
+                }
+              ]
+            }
+          ],
+          "next_action": "Establish actual Wilson deformation errors in physical units and uniform accumulation; do not equate Euclidean rotation with OS reconstruction.",
+          "official_submission_status": "not_assessed_for_new_exact_target",
+          "publication_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/packet/PUBLICATION_RECEIPTS.md"
+        }
+      ]
+    }
+  ],
+  "scheduler": {
+    "mode": "central hourly cloud worker",
+    "policy": "P0 exact verified eligible missing receipts first; research cycles Yang–Mills first, Collatz second, then all other topics fairly; do not wait for blocked atoms.",
+    "backup": "passive file-matched replication; full mirror status separately verified"
+  }
+}
