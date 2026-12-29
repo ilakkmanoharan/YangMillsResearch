@@ -304,9 +304,12 @@
                 {
                   "repo": "ilakkmanoharan/YangMillsMassGapLab",
                   "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/50",
-                  "head": "7bbae55c35c1d6800055a0ff4355065a94681d78",
+                  "head": "417f19008f0ff54c578b1e521e19e0084d4b7a7b",
                   "packet_blobs_matched": 11,
-                  "registration_blobs_matched": 3
+                  "registration_blobs_matched": 3,
+                  "original_archive_head": "7bbae55c35c1d6800055a0ff4355065a94681d78",
+                  "registration_review_reply": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/50#discussion_r5084902513",
+                  "registration_status": "Both archival registers updated; 14 canonical file mappings verified; fresh review/checks pending."
                 },
                 {
                   "repo": "ilakkmanoharan/ilak-conjectures",
