@@ -1100,6 +1100,19 @@
       "source_ref_scope": "immutable corrected packet, not a self-referential registry commit",
       "identity_map": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/IDENTITIES.json",
       "paper_id_scope": "MANIFEST paper.id values are historical artifact labels; chain R1.H1-review-v0.1 maps to scientific R2.H1; local is R1.H1."
+    },
+    {
+      "id": "W6-D1.R3.H6",
+      "title": "Relative-radius control and an adaptive Wilson staple entropy budget",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/pdf/manuscript.pdf",
+      "source_ref": "d81be61a998669d2a17f6edf57ac0ec9711d0cc3",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "conditional analytic; local radial bound and path implication; scalar Lean candidates unexecuted, axiom verdict unobserved; actual Wilson/continuum obligations open",
+      "packet_file_count": 18,
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/66",
+      "source_ref_scope": "immutable packet commit (not self-referential register commit)"
     }
   ]
 }

@@ -144,6 +144,51 @@
               "identity_map": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/adee922f7946cb226aa8aaf93bcc2d66c7ea3da4/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/IDENTITIES.json",
               "official_status": "no exact target demonstrated; no receipt",
               "next_action": "Establish actual common-history Wilson representation and uniform angular/radial budgets; run candidates only when trusted included runner available; current review and dependencies pending"
+            },
+            {
+              "id": "W6-D1.R3.H6",
+              "status": "conditional analytic; local radial bound and path implication; scalar Lean candidates unexecuted, axiom verdict unobserved; actual Wilson/continuum obligations open",
+              "statement": "For fixed-environment normalized SU(2) Haar conditional, radial curvature <= min(1,15/(4r^2)); adaptive relative-radius Bregman gate with conditional common-history path bound. Physical Wilson representation and uniform residual/angle/radial budgets remain open.",
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/66",
+              "component_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/65",
+              "exact_packet_head": "d81be61a998669d2a17f6edf57ac0ec9711d0cc3",
+              "component_head": "a411cac9a836db9cf4f12b8fc2651a675873af01",
+              "source_blob": "e9a3d46e6fb499cb3394240d5b18e165e3c43e1a",
+              "verification_scope": "3 synthetic quadrature tests passed; 15 radii, 225 pairs; scalar Lean candidates NOT RUN; no kernel/axiom verdict.",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d81be61a998669d2a17f6edf57ac0ec9711d0cc3/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/evidence/CHECKER_STATUS.md",
+              "public_archives": [
+                {
+                  "repo": "ilakkmanoharan/YangMillsMassGapLab",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/54",
+                  "head": "640e877c05ae6d37bcbcf3033d2a89e8cdeeb807",
+                  "canonical_blobs_matched": 18
+                },
+                {
+                  "repo": "ilakkmanoharan/lemmalib",
+                  "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/103",
+                  "head": "7a64fc88d85552cdc9c08cefca0cdc04ae4d6834",
+                  "canonical_blobs_matched": 18
+                },
+                {
+                  "repo": "ilakkmanoharan/ilak-conjectures",
+                  "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/100",
+                  "head": "71f39efade9a61fad405baea58624eb24a066605",
+                  "canonical_blobs_matched": 18
+                },
+                {
+                  "repo": "ilakkmanoharan/LemmaPilot-evidence",
+                  "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/77",
+                  "head": "21c688e19871bada188d6b0ab0cfcf23e28ea2e7",
+                  "canonical_blobs_matched": 18
+                }
+              ],
+              "official_status": "No registered exact accepted proof target demonstrated; no official submission or DOI",
+              "dependencies": [
+                "W6-D1.R3.H4 #59",
+                "W6-D1.R3.H5 #64",
+                "Common physical endpoint representation (open)"
+              ],
+              "next_action": "Verify exact candidate scalar lemmas on pinned toolchain without overage; bound physical low-radius frequency and relative staple variation, angular costs and residual gauge information; continue neutral W6-E1 independently."
             }
           ]
         }
