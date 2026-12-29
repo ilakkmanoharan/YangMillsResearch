@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29T21:37:00Z",
   "status": "archive reconciliation; not fresh proof verification",
   "papers": [
     {
@@ -1288,6 +1288,30 @@
           "canonical_blobs_matched": 23
         }
       ]
+    },
+    {
+      "id": "W6-D1.R3.H12",
+      "title": "Quotient and forest mixed histories in finite signed SU(2) Wilson comparisons",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H12/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H12/pdf/manuscript.pdf",
+      "source_ref": "850569f58c7d7051b2d680b83744e843f3da4d51",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "finite analytic fixed quotient/forest mixed Wilson history and transport bounds; scoped Lean candidates unexecuted; no kernel/axiom verdict, adaptive history/charged endpoint and continuum remain open",
+      "packet_file_count": 23,
+      "source_ref_scope": "immutable canonical packet",
+      "component_prs": [
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/87",
+          "head": "b9ee8d95686e3e06838c0d1cf7262979698870da"
+        },
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/88",
+          "head": "621d6d8b58aaffd8e9af1bb61a8b89df4c5492f6"
+        }
+      ],
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/89",
+      "public_archives": []
     }
   ]
 }
