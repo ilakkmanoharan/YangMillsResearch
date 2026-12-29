@@ -200,6 +200,44 @@
                   "head": "f114c774959039ce62eaa2200a02174174af5c96"
                 }
               ]
+            },
+            {
+              "id": "W6-D1.R3.H7",
+              "status": "conditional analytic finite-volume comparison; full kernel proofs open; scalar candidates unexecuted and axioms unobserved; actual physical endpoint and uniform coupling costs open",
+              "statement": "Exact finite Wilson Gibbs KL bound by sum of expected actual full-complement staple KL under couplings of distinct hidden-complement conditional laws at each common prefix; data processing for any common endpoint map.",
+              "source_commit": "b030dd2d38296500841520d1f7d3b18580fb705f",
+              "source_blob": "95403e75cc5b798f1e4daf0ccef53a4cc1d98593",
+              "source_sha256": "e0c5ab96b932e3f74f26042e837a7c36481c4dd20a01059b78bb0f79e4dde7a4",
+              "component_prs": [
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/68",
+                  "head": "eb926cd749e153e6768f519cb4d1216c50666050"
+                },
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/69",
+                  "head": "f97fafc94947158f4ff1b81be76826a6426a4311"
+                },
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/70",
+                  "head": "921ff34ca771276118340c845ef7a35b60b2e328"
+                },
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/71",
+                  "head": "d6a1b234a2c5175505fd2582f11468c929805f8e"
+                }
+              ],
+              "verification_scope": "180 synthetic categorical table pairs, 1860 prefix cases; 2 unexecuted scoped scalar Lean candidates; no kernel/axiom result",
+              "candidate_pin": {
+                "lean": "v4.19.0",
+                "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+                "executed": false
+              },
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/b030dd2d38296500841520d1f7d3b18580fb705f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H7/evidence/CHECKER_STATUS.md",
+              "official_status": "no registered target or checked official receipt",
+              "dependencies": [
+                "W6-D1.R3.H6 #66 exact predecessor a313ac7b7446760cc87985be64a12f8e42257f5f"
+              ],
+              "next_action": "Identify actual physical endpoints as common finite-field pushforwards (or account for extra variables), construct useful measurable prefix-dependent hidden-future couplings, prove uniform summed staple costs, execute exact Lean checks on included trusted runner."
             }
           ]
         }

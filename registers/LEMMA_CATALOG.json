@@ -1120,6 +1120,37 @@
           "status": "initial source; review repair supplementary components added; original preserved"
         }
       ]
+    },
+    {
+      "id": "W6-D1.R3.H7",
+      "title": "Coupled hidden-complement disintegrations for finite Wilson entropy",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H7/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H7/pdf/manuscript.pdf",
+      "source_ref": "b030dd2d38296500841520d1f7d3b18580fb705f",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "conditional analytic finite-volume comparison; full kernel proofs open; scalar candidates unexecuted and axioms unobserved; actual physical endpoint and uniform coupling costs open",
+      "packet_file_count": 29,
+      "source_ref_scope": "immutable packet commit (not self-referential registration commit)",
+      "component_prs": [
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/68",
+          "head": "eb926cd749e153e6768f519cb4d1216c50666050"
+        },
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/69",
+          "head": "f97fafc94947158f4ff1b81be76826a6426a4311"
+        },
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/70",
+          "head": "921ff34ca771276118340c845ef7a35b60b2e328"
+        },
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/71",
+          "head": "d6a1b234a2c5175505fd2582f11468c929805f8e"
+        }
+      ],
+      "parent_pr_status": "registration pending PR creation"
     }
   ]
 }
