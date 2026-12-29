@@ -15,5 +15,6 @@ Historical reconciliation dated 2026-12-28. No new kernel run is asserted. A res
 | [R2.H101](reductions/R2/hypotheses/R2.H101.md) | RECORDED HISTORICAL LEAN CHECK — restricted declaration only | `W654.high_energy_budget` | `9afded784510b915237f8cdc85e659616d241603` |
 | [R2.H102](reductions/R2/hypotheses/R2.H102.md) | RECORDED HISTORICAL LEAN CHECK — restricted declaration only | `W654.low_mass_budget` | `9afded784510b915237f8cdc85e659616d241603` |
 | [R2.H103](reductions/R2/hypotheses/R2.H103.md) | RECORDED HISTORICAL LEAN CHECK — restricted declaration only | `W654.probe_remainder` | `9afded784510b915237f8cdc85e659616d241603` |
+| [R2.H2](reductions/R2/hypotheses/R2.H2.md) | CONDITIONAL analytical spectral bound; scalar Lean candidate NOT RUN, axioms unobserved | `W654R2H2.sharpProbeInversion`, `W654R2H2.equalityPair` | `8a99ab8361f07e16b19c2cede84b628b21cade5d` |
 
 [Packet verification receipt](https://github.com/ilakkmanoharan/YangMillsResearch/blob/64ebfdae786d222891bf1a0c7b9e0f9fafce76c2/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/packet/LEAN_AUDIT.md). 
