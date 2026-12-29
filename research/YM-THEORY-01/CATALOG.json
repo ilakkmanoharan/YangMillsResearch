@@ -409,6 +409,59 @@
               "previous_packet_refs": [
                 "a3464ecc237d3406afec5b88f86a38f1058b045f"
               ]
+            },
+            {
+              "id": "W6-D1.R3.H11",
+              "status": "finite analytic fixed-reveal cycle obstruction and sharp restoration/conditional Wilson likelihood bounds; scoped Lean candidates unexecuted; no full kernel/axiom verdict or physical/continuum proof",
+              "statement": "Fixed revealed links permit transport to chosen t iff unrestricted parity on revealed binary cycles agrees with one winding character. d0<=dR<=d0+6q_star, sharp; matched fixed-value conditional Wilson likelihood bounds.",
+              "source_commit": "58475f19de48bfc16b532e8cac466047e123e055",
+              "source_blob": "aa5ef8bc028ea1f066ebb2c1c6e1117242c301df",
+              "component_prs": [
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/84",
+                  "head": "06d2ed53664974956b69fe2f5bad0c6b45d9c8db"
+                },
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/85",
+                  "head": "02eec7485e67be3ab4e64ce3f4e642beccaffb69"
+                }
+              ],
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/86",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/58475f19de48bfc16b532e8cac466047e123e055/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H11/pdf/manuscript.pdf",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/58475f19de48bfc16b532e8cac466047e123e055/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H11/evidence/CHECKER_STATUS.md",
+              "verification_scope": "240 finite graph-vs-linear cases, 60 forest witnesses, 240 support bounds, 9 sharp cases; exact synthetic only; two Lean scalar candidates unexecuted and axioms unobserved",
+              "official_status": "no exact eligible registered proof or official receipt",
+              "dependencies": [
+                "W6-D1.R3.H10 #83",
+                "W6-D1.R3.H9 #79"
+              ],
+              "next_action": "Study actual Wilson common-history reveal sets and local correction cost: characterize physical winding-cycle obstruction and hidden admissible center transforms, uniform weak-coupling scaling remains open.",
+              "public_archives": [
+                {
+                  "repo": "ilakkmanoharan/LemmaPilot-evidence",
+                  "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/84",
+                  "head": "3fc18e8792d094a767062b1103cd6f0e9c98699e",
+                  "canonical_blobs_matched": 23
+                },
+                {
+                  "repo": "ilakkmanoharan/ilak-conjectures",
+                  "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/107",
+                  "head": "6a0e9d6c6b21d5758e33d36b43f23bd96f5a1d15",
+                  "canonical_blobs_matched": 23
+                },
+                {
+                  "repo": "ilakkmanoharan/lemmalib",
+                  "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/111",
+                  "head": "56d9b0da3f30baf360db875e7cf690a938f0934b",
+                  "canonical_blobs_matched": 23
+                },
+                {
+                  "repo": "ilakkmanoharan/YangMillsMassGapLab",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/61",
+                  "head": "aaa1db7a00306d4c67660704fd57e9d2531059b9",
+                  "canonical_blobs_matched": 23
+                }
+              ]
             }
           ]
         }

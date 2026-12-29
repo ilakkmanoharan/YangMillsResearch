@@ -1239,6 +1239,55 @@
       "previous_packet_refs": [
         "a3464ecc237d3406afec5b88f86a38f1058b045f"
       ]
+    },
+    {
+      "id": "W6-D1.R3.H11",
+      "title": "Center-sign transport with fixed revealed links on periodic Wilson lattices",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H11/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H11/pdf/manuscript.pdf",
+      "source_ref": "58475f19de48bfc16b532e8cac466047e123e055",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "finite analytic fixed-reveal cycle obstruction and sharp restoration/conditional Wilson likelihood bounds; scoped Lean candidates unexecuted; no full kernel/axiom verdict or physical/continuum proof",
+      "packet_file_count": 23,
+      "source_ref_scope": "immutable canonical packet",
+      "component_prs": [
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/84",
+          "head": "06d2ed53664974956b69fe2f5bad0c6b45d9c8db"
+        },
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/85",
+          "head": "02eec7485e67be3ab4e64ce3f4e642beccaffb69"
+        }
+      ],
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/86",
+      "public_archives": [
+        {
+          "repo": "ilakkmanoharan/LemmaPilot-evidence",
+          "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/84",
+          "head": "3fc18e8792d094a767062b1103cd6f0e9c98699e",
+          "canonical_blobs_matched": 23
+        },
+        {
+          "repo": "ilakkmanoharan/ilak-conjectures",
+          "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/107",
+          "head": "6a0e9d6c6b21d5758e33d36b43f23bd96f5a1d15",
+          "canonical_blobs_matched": 23
+        },
+        {
+          "repo": "ilakkmanoharan/lemmalib",
+          "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/111",
+          "head": "56d9b0da3f30baf360db875e7cf690a938f0934b",
+          "canonical_blobs_matched": 23
+        },
+        {
+          "repo": "ilakkmanoharan/YangMillsMassGapLab",
+          "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/61",
+          "head": "aaa1db7a00306d4c67660704fd57e9d2531059b9",
+          "canonical_blobs_matched": 23
+        }
+      ]
     }
   ]
 }
