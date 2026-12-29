@@ -1107,12 +1107,19 @@
       "area": "02-charged-sector",
       "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/",
       "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/pdf/manuscript.pdf",
-      "source_ref": "d81be61a998669d2a17f6edf57ac0ec9711d0cc3",
+      "source_ref": "f6c8d581e3f35a2c07400b09640f77a59f56477f",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "conditional analytic; local radial bound and path implication; scalar Lean candidates unexecuted, axiom verdict unobserved; actual Wilson/continuum obligations open",
-      "packet_file_count": 18,
+      "packet_file_count": 24,
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/66",
-      "source_ref_scope": "immutable packet commit (not self-referential register commit)"
+      "source_ref_scope": "immutable packet commit (not self-referential register commit)",
+      "revision_history": [
+        {
+          "source_ref": "d81be61a998669d2a17f6edf57ac0ec9711d0cc3",
+          "packet_file_count": 18,
+          "status": "initial source; review repair supplementary components added; original preserved"
+        }
+      ]
     }
   ]
 }
