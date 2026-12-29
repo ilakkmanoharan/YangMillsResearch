@@ -1197,6 +1197,29 @@
         }
       ],
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/79"
+    },
+    {
+      "id": "W6-D1.R3.H10",
+      "title": "Exact center-sign transport distance on periodic Wilson lattices",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H10/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H10/pdf/manuscript.pdf",
+      "source_ref": "a3464ecc237d3406afec5b88f86a38f1058b045f",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "finite analytic closed-relative-sign quotient minimum and Wilson likelihood bounds; scalar Lean candidates unexecuted; no kernel/axiom verdict or continuum gap claim",
+      "packet_file_count": 23,
+      "source_ref_scope": "immutable packet commit",
+      "component_prs": [
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/81",
+          "head": "f1916ce863afc171f19cd704d82a0fc442651989"
+        },
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/82",
+          "head": "b633a8e577a1a094c5c402f59ef4827ed61a7bfd"
+        }
+      ],
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/83"
     }
   ]
 }

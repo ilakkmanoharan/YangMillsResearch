@@ -51,7 +51,7 @@
               ]
             }
           ],
-          "next_action": "Classify actual physical sign fields as coboundary, closed global twist or local odd defects; obtain sparse-defect/weak-coupling common endpoint estimates. Full formalization and trusted checker remain open.",
+          "next_action": "Study constrained center-sign transport with an already revealed/fixed subset of links; unequal sparse cube syndromes and actual physical weak-coupling local history budgets remain open. Formalize full finite cochain argument and run scoped pinned checker when available.",
           "official_submission_status": "no new exact eligible official target established",
           "publication_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/packet/PUBLICATION_RECEIPTS.md",
           "extensions": [
@@ -333,6 +333,59 @@
                 "W6-D1.R3.H6 #66"
               ],
               "next_action": "Classify actual physical sign fields as coboundary, closed global twist or local odd defects; obtain sparse-defect/weak-coupling common endpoint estimates. Full formalization and trusted checker remain open."
+            },
+            {
+              "id": "W6-D1.R3.H10",
+              "status": "finite analytic closed-relative-sign quotient minimum and Wilson likelihood bounds; scalar Lean candidates unexecuted; no kernel/axiom verdict or continuum gap claim",
+              "statement": "On a rectangular periodic four-torus, equal cube syndromes imply relative sign field closed; the minimum residual plaquette support over edge signs is the sum of transverse plane counts for nonzero relative fluxes. Transported finite Gibbs log-partition difference <= 2 beta d, KL <= min(4 beta d,2 beta^2 d^2), TV <= tanh(beta d).",
+              "source_commit": "a3464ecc237d3406afec5b88f86a38f1058b045f",
+              "source_blob": "9c7675fcd3e8f8c09fc0c096340dfef0405075d6",
+              "component_prs": [
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/81",
+                  "head": "f1916ce863afc171f19cd704d82a0fc442651989"
+                },
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/82",
+                  "head": "b633a8e577a1a094c5c402f59ef4827ed61a7bfd"
+                }
+              ],
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/83",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/a3464ecc237d3406afec5b88f86a38f1058b045f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H10/pdf/manuscript.pdf",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/a3464ecc237d3406afec5b88f86a38f1058b045f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H10/evidence/CHECKER_STATUS.md",
+              "verification_scope": "4 finite GF(2) complexes, 138 flux masks, 1104 sampled center transports; exact synthetic only; two Lean scalar candidates unexecuted, no axiom verdict",
+              "public_archives": [
+                {
+                  "repo": "ilakkmanoharan/YangMillsMassGapLab",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/60",
+                  "head": "e4b1c5eb53bc9caae51674867fa2f62ad163ab8c",
+                  "canonical_blobs_matched": 23
+                },
+                {
+                  "repo": "ilakkmanoharan/lemmalib",
+                  "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/110",
+                  "head": "430dbc9b62131b299a183ffe5937257118b09000",
+                  "canonical_blobs_matched": 23
+                },
+                {
+                  "repo": "ilakkmanoharan/ilak-conjectures",
+                  "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/106",
+                  "head": "3dc88007c62f6ffb294a01a34f6b62c47962de54",
+                  "canonical_blobs_matched": 23
+                },
+                {
+                  "repo": "ilakkmanoharan/LemmaPilot-evidence",
+                  "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/83",
+                  "head": "3acfd03b01fccc0ad4e609865e398ff68cb354a7",
+                  "canonical_blobs_matched": 23
+                }
+              ],
+              "official_status": "no exact registered eligible target or receipt",
+              "dependencies": [
+                "W6-D1.R3.H9 #79",
+                "W6-D1.R3.H8 #75"
+              ],
+              "next_action": "Study constrained center-sign transport with an already revealed/fixed subset of links; unequal sparse cube syndromes and actual physical weak-coupling local history budgets remain open. Formalize full finite cochain argument and run scoped pinned checker when available."
             }
           ]
         }
