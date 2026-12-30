@@ -4,7 +4,7 @@ A common-transport defect criterion and opposed-staple obstruction
 
 Ilakkuvaselvi Manoharan | Independent Researcher, Naperville, Illinois, USA | ORCID 0009-0008-8073-5416
 
-30 December 2026 | v0.1 | ChatGPT-assisted derivation, computation and drafting; no independent scientific review recorded.
+30 December 2026 | v0.2 (review documentation repair) | ChatGPT-assisted derivation, computation and drafting; no independent scientific review recorded.
 
 # Conjecture
 
@@ -17,6 +17,18 @@ YM-THEORY-01; 02-charged-sector; W6-D1 / W6-E1; W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.
 # Abstract
 
 We establish an anchor-based quantitative geometric criterion for conditional Wilson link overlap and construct finite periodic configurations whose gauge-invariant relative staple loops oppose each other. The missing surviving-pair law is isolated; an unrestricted pointwise alignment assertion is false.
+
+# Literature background
+
+Wilson [1] supplies the gauge-invariant compact-link plaquette action used here; Creutz [2] studies finite SU(2) lattice gauge fields computationally. Kennedy and Pendleton [3] give a sampling method for the SU(2) heat-bath distribution. Those works motivate the actual finite conditional law and local update, not the present survival-conditioned pair estimate. The paper uses the common-cap lower bound developed in predecessor #149 and the conditional occupation perspective of #146. We separate pointwise quaternion geometry from the open measure-theoretic input: a deterministic bound on a link field does not itself establish alignment of two actual surviving paths.
+
+# Numbered research questions
+
+RQ1. How does the gauge-invariant anchored relative-loop defect control the radius and normalized axis of the actual Wilson conditional field, pointwise in a frozen configuration?
+
+RQ2. Under a common measurable anchor transport, what explicit survival-conditioned defect moment would yield a positive probability of a favorable cap-overlap event?
+
+RQ3. Does the proposed uniformly small chord hold at arbitrary finite Wilson boundaries? Construct a compatible counterexample and determine the positive marginal cylinder cost, without confusing marginal support with simultaneous coupled survival.
 
 # Focal lemma
 
@@ -46,6 +58,21 @@ Run python3 experiments/check.py from packet root. The exact integer-sign constr
 
 Independent scientific reviewer acceptance, actual survival-adapted defect control, full neutral transfer matching, volume-uniform hazard, and continuum results remain open.
 
+# Future objectives
+
+F1. Construct a measurable, gauge-compatible common anchor transport for the actual surviving two-history law. Specify its domain, exceptional histories and conditioning; failure to construct it leaves the reduction conditional.
+
+F2. Prove or refute a uniform bound for the conditional mean of D₁+D₂ at scale 1/(βm) under that law. In particular compare rare local opposed-staple cylinders with the survival bias; marginal positivity alone proves neither a joint lower bound nor failure of the desired expectation.
+
+F3. If F1/F2 hold, quantify accumulated favorable-event hazard along an admissible schedule and relate it to neutral quotient contraction. Independently formalize the finite quaternion norm inequalities and exact sign construction under a pinned compatible Lean toolchain; no proof claim until observed kernel/axiom results. Continuum mass gap remains separate.
+
 # References
 
 Shared link cap and density: https://github.com/ilakkmanoharan/YangMillsResearch/pull/149 (original derivation a03a14589918309861c532f106911cc55cc19e0d; current predecessor f252cc6bd07c5e6282ae5cfaf9a072532b3a8f25). Local occupation reduction: https://github.com/ilakkmanoharan/YangMillsResearch/pull/146. The results below are derived directly from the finite Wilson action; no claim of independent literature priority.
+
+[1] K. G. Wilson, Confinement of quarks, Physical Review D 10 (1974), 2445–2459. https://doi.org/10.1103/PhysRevD.10.2445
+
+[2] M. Creutz, Monte Carlo study of quantized SU(2) gauge theory, Physical Review D 21 (1980), 2308–2315. https://doi.org/10.1103/PhysRevD.21.2308
+
+[3] A. D. Kennedy and B. J. Pendleton, Improved heatbath method for Monte Carlo calculations in lattice gauge theories, Physics Letters B 156 (1985), 393–399. https://doi.org/10.1016/0370-2693(85)91632-6
+

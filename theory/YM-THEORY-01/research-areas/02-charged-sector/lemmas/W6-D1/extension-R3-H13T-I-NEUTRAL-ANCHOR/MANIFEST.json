@@ -10,11 +10,11 @@
     "id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.paper",
     "source": {
       "path": "manuscript.md",
-      "sha256": "20bba177fb4e39a3ba026e16155d88b267fcee57401b3a1520130201c01632d6"
+      "sha256": "9f5ac9236012a9d3539ec87f1e9da740b73265959f0a102f664e55ebe76934db"
     },
     "pdf": {
       "path": "pdf/manuscript.pdf",
-      "sha256": "f9c24108a1522294c6a0fe9e550788b039e296c455f67349eccc194ae1b99c4f"
+      "sha256": "35ea076b86e71808413739c9450244e4b1e8e3977263dcb04879d7d66d238aa2"
     },
     "reviewed": true,
     "context": {
@@ -42,11 +42,11 @@
         "id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01.paper",
         "source": {
           "path": "papers/r01.md",
-          "sha256": "5924ff551ca3417f23049dd0b85f8d9e2290637a1ee1321962c08018dd339655"
+          "sha256": "ea48b5c326c75e9d0801bf076b0869f9980a9f28844cc996c8a0c0885ae94680"
         },
         "pdf": {
           "path": "pdf/r01.pdf",
-          "sha256": "3c214e12948b833b2ade629e1b659bdede03e353b806ead6907ff30ab21007dd"
+          "sha256": "7cdc770c7c2ebdd5aa60e3de1e0f95e2a07d103d5f6eea3a80b9bc3d1d7d0cee"
         },
         "reviewed": true,
         "context": {
@@ -76,11 +76,11 @@
         "id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01.H01.paper",
         "source": {
           "path": "papers/r01.h01.md",
-          "sha256": "fd6b49cfac2170775cdb895c0dead68647acbde6b07e63d6cbf5b61af9b699f9"
+          "sha256": "8047edc564ed954139054405750d2f7fa4a792874f1595f867422b9ba45dc57d"
         },
         "pdf": {
           "path": "pdf/r01.h01.pdf",
-          "sha256": "5ab5f96047de9bee34844be83ca4078d0ca17bffe61a618fb0571747d73e8c4f"
+          "sha256": "a070a51dcd3c3b45218375e0717edafdd99602a4e3953826a0341ed4546e5ad4"
         },
         "reviewed": true,
         "context": {
