@@ -7132,6 +7132,33 @@
       "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/render.sh",
       "blob_sha": "6a0e7a3c10e65d2c8d4bb79bce050c5014717837",
       "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R2",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/companion/wilson-budget-VERIFICATION.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4c3178b22e30bf7e3347e9f66fb2785bf3bd8a3f",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/companion/wilson-budget-VERIFICATION.md",
+      "blob_sha": "70acee9fe61eccd8616e75c44851b1da15c06ad5",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R2",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/companion/wilson-budget.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4c3178b22e30bf7e3347e9f66fb2785bf3bd8a3f",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/companion/wilson-budget.md",
+      "blob_sha": "056ffa1dfd7684a8fe4db1220ece4058d65cae24",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R2",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/wilson-budget.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4c3178b22e30bf7e3347e9f66fb2785bf3bd8a3f",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/wilson-budget.pdf",
+      "blob_sha": "bac00c55a60319ddc997e3dc526bb5b18463e07f",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
     }
   ],
   "historical_source_files": [

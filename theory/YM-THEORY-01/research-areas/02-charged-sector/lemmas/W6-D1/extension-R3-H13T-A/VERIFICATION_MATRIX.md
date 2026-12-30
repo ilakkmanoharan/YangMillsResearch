@@ -1,7 +1,9 @@
-# Verification matrix — R1 component scope
-- H1 (R1): conditional finite temporal Haar projection, derived in companion/block-averaging.md; exact H13T dependency at a48bed67a810ac62bc3e7af4a0d0f06347f5e005.
-- H2 (R1): deterministic disjoint fixed-start score orthogonality, common endpoint projection and harmonic variance bound; same artifact; exact rational synthetic checks as separately recorded.
-- H3 (R1): projected variance is not an upper bound on unprojected variance; same artifact.
-- H4, H5, H6 (R2): PENDING DEPENDENCY; R2 companion and proof artifact are not included at this R1 component head. The synthetic test contains examples of downstream estimates but does not establish them as analytic results here. Review in PR #94 and integrate only with #95.
-- Scalar Lean candidate file formal/BlockBudget.lean, unexecuted, no kernel/axiom verdict. No full Haar/Markov theorem formalized.
-- Physical running-coupling and fine filtration: OPEN.
+# Verification matrix — integrated R1/R2 scope, conditional finite analytic only
+- H1 (R1): exact finite temporal Haar projection; assumptions inherited from H13T a48bed67a810ac62bc3e7af4a0d0f06347f5e005; proof companion/block-averaging.md.
+- H2 (R1): fixed-start conditional orthogonality, common endpoint projection, disjoint weighted bound; same companion, H1 dependency. Synthetic rational row projection, mixed moments and weight checks.
+- H3 (R1): projected variance does not upper-bound raw variance; same companion.
+- H4 (R2): finite Wilson temporal weight and reversible minorization bounds; proof companion/wilson-budget.md, dependency R1.H1–H3. Synthetic finite matrix check, not SU(2) sampling or continuum estimate.
+- H5 (R2): exact coarse conditional inverse-moment implication for 0 < p <= 1; same R2 companion, H4 dependency; p=1 synthetic check.
+- H6 (R2): exact abstract two-state obstruction; same companion, rational regression. Not a Wilson counterexample.
+- Named Lean helpers in formal/BlockBudget.lean: scoped scalar candidates ONLY, unexecuted, no kernel/axiom verdict. See evidence/CHECKER_STATUS.md for precise scope.
+- Actual physical running-coupling, raw-score variance and prescribed fine filtration: OPEN.
