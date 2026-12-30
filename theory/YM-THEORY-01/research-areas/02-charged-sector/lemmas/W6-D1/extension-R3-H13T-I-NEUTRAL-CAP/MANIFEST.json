@@ -1,0 +1,150 @@
+{
+  "schema": "lemmapilot.lemma-batch.v3",
+  "lemma_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+  "theory_id": "YM-THEORY-01",
+  "area_id": "02-charged-sector",
+  "question_id": "W6-D1",
+  "classification": "public-safe",
+  "parent_status": "conditional",
+  "parent_paper": {
+    "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.paper",
+    "source": {
+      "path": "manuscript.md",
+      "sha256": "dc98529e63410ba3d0cd73debd5fd556955654faf26b1ab64e7817749b70f19f"
+    },
+    "pdf": {
+      "path": "pdf/manuscript.pdf",
+      "sha256": "1809e3368e6c18caf17fc265924f669accb2328b2d459905688d337f4572b2e5"
+    },
+    "reviewed": true,
+    "context": {
+      "kind": "parent",
+      "theory_id": "YM-THEORY-01",
+      "area_id": "02-charged-sector",
+      "question_id": "W6-D1",
+      "lemma_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+      "component_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+      "reduction_id": null,
+      "hypothesis_id": null,
+      "proof_id": null,
+      "status": "conditional"
+    },
+    "review_scope": "Prepared and locally reviewed for paper completeness; no independent scientific or GitHub approval implied."
+  },
+  "components": [
+    {
+      "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+      "kind": "reduction",
+      "parent_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+      "status": "conditional",
+      "statement": "Exact common link submeasure from SU(2) Haar cap under comparable aligned conditional fields.",
+      "depends_on": [],
+      "paper": {
+        "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.paper",
+        "source": {
+          "path": "papers/r01.md",
+          "sha256": "2689bfd8d8a38204edcb16d9efbae85696f22d6d3b9997d2ff59fcf0a2b4096e"
+        },
+        "pdf": {
+          "path": "pdf/r01.pdf",
+          "sha256": "00cba5344ba9e3288ad3e321803b4450348c5901a2b056283186b11d384970a2"
+        },
+        "reviewed": true,
+        "context": {
+          "kind": "reduction",
+          "theory_id": "YM-THEORY-01",
+          "area_id": "02-charged-sector",
+          "question_id": "W6-D1",
+          "lemma_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+          "component_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+          "reduction_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+          "hypothesis_id": null,
+          "proof_id": null,
+          "status": "conditional"
+        },
+        "review_scope": "Prepared and locally reviewed for paper completeness; no independent scientific or GitHub approval implied."
+      },
+      "contextual_predecessor": {
+        "id": "W6-D1.R3.H13T-I-LOCAL-OCCUPATION.R02.H01",
+        "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/146",
+        "head": "944a56b021ce7c7811638a52d70febfa2610bebb"
+      }
+    },
+    {
+      "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.H01",
+      "kind": "hypothesis",
+      "parent_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+      "status": "conditional",
+      "statement": "Actual neutral sweep hazard if conditional pair geometry and full neutral quotient matching hold; separated axes obstruct uniform local overlap.",
+      "depends_on": [
+        "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01"
+      ],
+      "paper": {
+        "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.H01.paper",
+        "source": {
+          "path": "papers/r01.h01.md",
+          "sha256": "77e0b35029a48cb8f2e47335df0f4297d96211a0fd4e96798f80cd44e8e7110a"
+        },
+        "pdf": {
+          "path": "pdf/r01.h01.pdf",
+          "sha256": "d361f968108ef6a4984973f9334afea5957a282fcd67b2d5326b0ac63079a1dd"
+        },
+        "reviewed": true,
+        "context": {
+          "kind": "hypothesis",
+          "theory_id": "YM-THEORY-01",
+          "area_id": "02-charged-sector",
+          "question_id": "W6-D1",
+          "lemma_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+          "component_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.H01",
+          "reduction_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+          "hypothesis_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.H01",
+          "proof_id": null,
+          "status": "conditional"
+        },
+        "review_scope": "Prepared and locally reviewed for paper completeness; no independent scientific or GitHub approval implied."
+      },
+      "external_dependencies": [
+        {
+          "id": "W6-D1.R3.H13T-I-LOCAL-OCCUPATION.R02.H01",
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/146",
+          "head": "944a56b021ce7c7811638a52d70febfa2610bebb",
+          "role": "Conditional neutral occupation/coalescence criterion, not charged winding result"
+        }
+      ]
+    }
+  ],
+  "integrated_component_prs": [
+    {
+      "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/147",
+      "head": "cd4fcf01af8ee4473fdb4a1789768b5bbdfbc6c9",
+      "source_ref": "24e277bce0d7f8a160d2561cc008ecddb9c6a9da"
+    },
+    {
+      "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.H01",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/148",
+      "head": "fa80cd76232832a0961d1cb17fad15e5c731549f",
+      "source_ref": "7ae99df38a4bb85af1742d131491b2b05e3d7511"
+    }
+  ],
+  "integration_source_commit": "0658906f782007bef9cdb8481092006797d0c058",
+  "publication_receipts": [
+    "receipts/parent.json",
+    "receipts/r01.json",
+    "receipts/r01.h01.json"
+  ],
+  "evidence": {
+    "scope": "synthetic only; original execution metadata unavailable; new reproducibility run",
+    "path": "evidence/quadrature-rerun.json",
+    "sha256": "c69bdaae814680dcfa89f8489dae8a8352300066f7620a7e631bfba421c3767b"
+  },
+  "external_dependencies": [
+    {
+      "id": "W6-D1.R3.H13T-I-LOCAL-OCCUPATION.R02.H01",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/146",
+      "head": "944a56b021ce7c7811638a52d70febfa2610bebb"
+    }
+  ],
+  "quality_preflight": "experiments/validate_packet.py"
+}

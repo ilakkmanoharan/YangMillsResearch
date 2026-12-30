@@ -1,0 +1,20 @@
+Local packet preflight; performed 2026-12-30T13:21:53Z.
+Existing structural gate was run locally. It checks shape/hash/tree and explicitly is not semantic or remote approval.
+Corrected manifest: shape gate passed; R01.H01 is an open obligation.
+Packet command: python experiments/validate_packet.py
+PASS: paper sections, source/PDF hashes, exact rerun provenance, dependency pins, per-paper receipts, integration mappings, packet checksums; no proof/remote review verdict
+Mutation regression command: python experiments/test_validate_packet.py
+test_complete_packet (__main__.PacketTests.test_complete_packet) ... ok
+test_empty_dependencies (__main__.PacketTests.test_empty_dependencies) ... ok
+test_missing_component_registration (__main__.PacketTests.test_missing_component_registration) ... ok
+test_missing_execution_artifact (__main__.PacketTests.test_missing_execution_artifact) ... ok
+test_missing_execution_source (__main__.PacketTests.test_missing_execution_source) ... ok
+test_missing_per_paper_receipt (__main__.PacketTests.test_missing_per_paper_receipt) ... ok
+test_missing_pinned_predecessor (__main__.PacketTests.test_missing_pinned_predecessor) ... ok
+test_missing_review_mappings (__main__.PacketTests.test_missing_review_mappings) ... ok
+test_missing_standalone_sections (__main__.PacketTests.test_missing_standalone_sections) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.103s
+
+OK

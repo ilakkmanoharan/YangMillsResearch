@@ -1525,6 +1525,102 @@
         }
       ],
       "packet_file_count": 27
+    },
+    {
+      "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+      "title": "Explicit common-cap submeasure of two SU(2) Wilson link conditionals",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "24e277bce0d7f8a160d2561cc008ecddb9c6a9da",
+      "source": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/papers/r01.md",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/pdf/r01.pdf",
+      "status": "Conditional finite analytic reduction; synthetic quadrature only; no Lean kernel or axiom verdict; actual neutral transfer matching and full mass gap open",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/147",
+      "dependencies": [],
+      "contextual_predecessor": {
+        "id": "W6-D1.R3.H13T-I-LOCAL-OCCUPATION.R02.H01",
+        "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/146",
+        "head": "944a56b021ce7c7811638a52d70febfa2610bebb"
+      },
+      "evidence": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/24e277bce0d7f8a160d2561cc008ecddb9c6a9da/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/evidence/quadrature-rerun.json",
+      "receipt": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/receipts/r01.json",
+      "review_status": "P1 repair prepared; new-head review and CI pending; no publication receipt",
+      "historical_review_head": "b807c4e6f7a68b574874a6f0f60bf76149b19bf9",
+      "next_action": "Formalize Haar cap and prove actual favorable-pair geometry/full quotient matching; do not submit unverified proof."
+    },
+    {
+      "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.H01",
+      "title": "Conditional sweep hazard and separated-staple obstruction",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "7ae99df38a4bb85af1742d131491b2b05e3d7511",
+      "source": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/papers/r01.h01.md",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/pdf/r01.h01.pdf",
+      "status": "Conditional sweep hypothesis; finite analytic obstruction, actual neutral realization and cutoff-uniform hazard open; no Lean kernel or axiom verdict",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/148",
+      "dependencies": [
+        "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+        "W6-D1.R3.H13T-I-LOCAL-OCCUPATION.R02.H01"
+      ],
+      "pinned_dependencies": [
+        {
+          "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/147",
+          "head": "cd4fcf01af8ee4473fdb4a1789768b5bbdfbc6c9"
+        },
+        {
+          "id": "W6-D1.R3.H13T-I-LOCAL-OCCUPATION.R02.H01",
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/146",
+          "head": "944a56b021ce7c7811638a52d70febfa2610bebb"
+        }
+      ],
+      "evidence": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/24e277bce0d7f8a160d2561cc008ecddb9c6a9da/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/evidence/quadrature-rerun.json",
+      "receipt": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/receipts/r01.h01.json",
+      "review_status": "P1 repair prepared; fresh current-head review and CI pending",
+      "historical_review_head": "e84d21d6852ee08af555c0069659d6430b57fa2e",
+      "next_action": "Derive measurable favorable-pair histories and full quotient matching with cutoff-uniform accumulated hazard; no formal proof or submission."
+    },
+    {
+      "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+      "title": "A common Haar cap for boundary-dependent neutral Wilson link overlap",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "0658906f782007bef9cdb8481092006797d0c058",
+      "source": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/manuscript.md",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/pdf/manuscript.pdf",
+      "status": "Conditional finite analytic, 218 reproduced synthetic quadrature checks; no kernel/axiom verdict or actual uniform neutral contraction",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/149",
+      "dependencies": [
+        "W6-D1.R3.H13T-I-LOCAL-OCCUPATION.R02.H01"
+      ],
+      "pinned_dependencies": [
+        {
+          "id": "W6-D1.R3.H13T-I-LOCAL-OCCUPATION.R02.H01",
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/146",
+          "head": "944a56b021ce7c7811638a52d70febfa2610bebb"
+        }
+      ],
+      "component_prs": [
+        {
+          "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/147",
+          "head": "cd4fcf01af8ee4473fdb4a1789768b5bbdfbc6c9",
+          "source_ref": "24e277bce0d7f8a160d2561cc008ecddb9c6a9da"
+        },
+        {
+          "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.H01",
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/148",
+          "head": "fa80cd76232832a0961d1cb17fad15e5c731549f",
+          "source_ref": "7ae99df38a4bb85af1742d131491b2b05e3d7511"
+        }
+      ],
+      "evidence": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/24e277bce0d7f8a160d2561cc008ecddb9c6a9da/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/evidence/quadrature-rerun.json",
+      "receipt": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/receipts/parent.json",
+      "review_status": "Repaired integration source; fresh review and CI/security pending; predecessor not merged",
+      "next_action": "Actual transfer realization, pair geometry, full quotient matching, uniform accumulated hazard, formalize proofs; no eligible proof delivery."
     }
   ]
 }

@@ -1,0 +1,6 @@
+{
+  "checks": 218,
+  "min_ratio": 1.1550472101518183,
+  "passed": true,
+  "scope": "synthetic radial quadrature only; neither physical histories nor kernel verification"
+}
