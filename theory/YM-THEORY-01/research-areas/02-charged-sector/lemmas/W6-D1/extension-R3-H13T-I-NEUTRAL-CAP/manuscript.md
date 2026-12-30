@@ -4,7 +4,21 @@ A common Haar cap for boundary-dependent neutral Wilson link overlap
 
 Ilakkuvaselvi Manoharan | Independent Researcher, Naperville, Illinois, USA | ORCID 0009-0008-8073-5416
 
-30 December 2026 | v0.1 | ChatGPT-assisted derivation, computation and drafting; no independent scientific review recorded.
+30 December 2026 | v0.2 | ChatGPT-assisted derivation, computation and drafting; no independent scientific review recorded.
+
+# Abstract
+
+We derive an explicit shared Haar-cap mass for comparable aligned SU(2) Wilson one-link conditional densities, then give a conditional sweep hazard and an obstruction for separated field axes. Full neutral state matching and cutoff-uniform accumulated hazard require additional physical hypotheses. This is a finite analytic research packet with synthetic quadrature only, not an independently reviewed or kernel-verified continuum proof.
+
+# Background and literature
+
+The direct one-link Wilson action calculation uses normalized Haar probability on SU(2). The earlier local-occupation packet (#146) provides a conditional neutral coalescence criterion, and #129 provides stationary neutral contraction background; exact pins appear below. R01 and R01.H01 separate the cap estimate from the sweep assumptions and obstruction.
+
+# Research questions
+
+1. Can comparable aligned conditional fields yield an explicit common Haar submeasure with exact marginals?
+2. When can repeated actual conditional updates transfer local overlap to a full neutral-state coalescence hazard?
+3. Which separated-axis configurations and volume-dependent sweep products obstruct a cutoff-uniform bound?
 
 # Conjecture
 
@@ -36,13 +50,21 @@ Separated-field obstruction: when r,s≥1 and axis chord d>0, every u is at dist
 
 The next mathematical obligation is a measurable pair-history construction in a common gauge frame that controls directional chord at scale 1/√R, radial comparability or a replacement overlap estimate, and full neutral quotient coalescence without multiplying a vanishing volume-size product. It cannot be replaced with the charged winding overlap. No cutoff-uniform neutral contraction, Wilson transfer reconstruction, or continuum mass gap is established.
 
+# Formalization
+
+No Lean kernel check or axiom verdict for this analytic result. A complete formalization of the Haar measure, normalizer bounds and measurable coupling remains an open obligation; no proof component is asserted.
+
 # Verification
 
-Run python experiments/check.py from the packet root (SciPy required). See evidence/check.json for deterministic quadrature checks; no Gibbs sampling, exact kernel proof, or axiom verdict.
+Run python experiments/check.py from the packet root (SciPy required). See evidence/check.json for the original aggregate and evidence/quadrature-rerun.json plus evidence/quadrature-rerun.stdout.json and evidence/quadrature-rerun.stderr.txt for the separately timestamped reproducibility run bound to the exact experiment source; no Gibbs sampling, exact kernel proof, or axiom verdict.
 
 # Limitations
 
 The exact finite SU(2) cap derivation is analytic; full measure-theoretic statement not formalized. Pair histories, neutral quotient and uniform physical estimates remain open. No official target or publication receipt claimed.
+
+# Future objectives
+
+Establish measurable pair-history geometry in a common frame and prove exact full neutral quotient matching with cutoff-uniform accumulated hazard; formalize the restricted cap and conditional sweep claims using a pinned Lean environment when available.
 
 # References
 

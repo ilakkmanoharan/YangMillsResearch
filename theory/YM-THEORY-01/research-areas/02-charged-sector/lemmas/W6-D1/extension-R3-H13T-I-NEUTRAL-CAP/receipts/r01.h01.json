@@ -1,0 +1,40 @@
+{
+  "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.H01",
+  "paper_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.H01.paper",
+  "paper": {
+    "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7ae99df38a4bb85af1742d131491b2b05e3d7511/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/papers/r01.h01.md",
+    "pdf": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7ae99df38a4bb85af1742d131491b2b05e3d7511/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/pdf/r01.h01.pdf",
+    "source_sha256": "77e0b35029a48cb8f2e47335df0f4297d96211a0fd4e96798f80cd44e8e7110a",
+    "pdf_sha256": "d361f968108ef6a4984973f9334afea5957a282fcd67b2d5326b0ac63079a1dd"
+  },
+  "component_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/148",
+  "source_commit": "7ae99df38a4bb85af1742d131491b2b05e3d7511",
+  "former_review_head": "e84d21d6852ee08af555c0069659d6430b57fa2e",
+  "review_status": "Repair prepared; fresh review and CI/security pending",
+  "verification": {
+    "scope": "Conditional analytic sweep bound and separated-axis obstruction; 218 synthetic quadrature checks support local envelope only; no Lean kernel or axiom verdict",
+    "execution_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/24e277bce0d7f8a160d2561cc008ecddb9c6a9da/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/evidence/quadrature-rerun.json"
+  },
+  "dependencies": [
+    {
+      "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/147",
+      "head": "cd4fcf01af8ee4473fdb4a1789768b5bbdfbc6c9"
+    },
+    {
+      "id": "W6-D1.R3.H13T-I-LOCAL-OCCUPATION.R02.H01",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/146",
+      "head": "944a56b021ce7c7811638a52d70febfa2610bebb"
+    }
+  ],
+  "publication": {
+    "status": "not submitted",
+    "doi": null,
+    "reason": "No verified Lean declaration or exact registered target; no external venue receipt"
+  },
+  "blockers": [
+    "Fresh review and CI/security/branch gates",
+    "Actual neutral realization, full quotient matching, uniform accumulated hazard and formalization"
+  ],
+  "next_action": "Derive measurable favorable-pair histories and full quotient matching with cutoff-uniform accumulated hazard; no formal proof or submission."
+}
