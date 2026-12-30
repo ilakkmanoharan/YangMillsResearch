@@ -1,0 +1,23 @@
+{
+  "pr": 56,
+  "pr_head_tested": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+  "source": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/lean/LocalDensity.lean",
+  "source_blob": "f64d90242003a41e0f063addf31d22c6b9742f11",
+  "audit_blob_readback": "f64d90242003a41e0f063addf31d22c6b9742f11",
+  "source_blob_match": true,
+  "declarations": [
+    "W655R3H2.futureTimeChoice",
+    "W655R3H2.propagateRectangle"
+  ],
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audit_commit": "615d7db9ebe42196ae5640d40f56d63df4f6bfda",
+  "run_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920",
+  "job_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865019",
+  "verdict": "success",
+  "axiom_policy": "workflow enforced allowlist propext, Classical.choice, Quot.sound and rejected sorryAx; direct job log download unavailable",
+  "full_statement_match": false,
+  "scope": "only listed scalar/conditional declarations, not full physical or measure-theoretic hypotheses",
+  "official_submission": null,
+  "publication_receipt": null
+}
