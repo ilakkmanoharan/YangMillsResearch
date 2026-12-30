@@ -13,30 +13,30 @@
     {
       "number": 122,
       "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/122",
-      "head": "a168eec7da00de573350747f86734c0cbc950ebc",
+      "head": "f97672f36338df2600d63cbb10f10e518e022bd7",
       "branch": "batch/w6-d1.r3.h13t-i-r01",
       "base": "batch/w6-d1.r3.h13t-h",
-      "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/a168eec7da00de573350747f86734c0cbc950ebc/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/companion/center-fixed.md",
-      "pdf": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/a168eec7da00de573350747f86734c0cbc950ebc/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/pdf/center-fixed.pdf",
+      "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f97672f36338df2600d63cbb10f10e518e022bd7/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/companion/center-fixed.md",
+      "pdf": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f97672f36338df2600d63cbb10f10e518e022bd7/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/pdf/center-fixed.pdf",
       "draft": false
     },
     {
       "number": 123,
       "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/123",
-      "head": "e5243f8bf6d29b3bd8577cabd46470cd9f093ae0",
+      "head": "5230b4657b1ac758d80f9379f3058f4ba51d6131",
       "branch": "batch/w6-d1.r3.h13t-i-r02",
       "base": "batch/w6-d1.r3.h13t-i-r01",
-      "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/e5243f8bf6d29b3bd8577cabd46470cd9f093ae0/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/companion/occupation.md",
-      "pdf": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/e5243f8bf6d29b3bd8577cabd46470cd9f093ae0/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/pdf/occupation.pdf",
+      "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/5230b4657b1ac758d80f9379f3058f4ba51d6131/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/companion/occupation.md",
+      "pdf": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/5230b4657b1ac758d80f9379f3058f4ba51d6131/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/pdf/occupation.pdf",
       "draft": false
     },
     {
-      "head": "9b198b28ad3da9c7bff4493260be556f84471089",
+      "head": "7c85ab690433f04276942b20ddfa71c7fbf9d154",
       "branch": "batch/w6-d1.r3.h13t-i-p01",
       "number": 125,
       "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/125",
-      "pdf": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/9b198b28ad3da9c7bff4493260be556f84471089/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/pdf/PROOF-ADDENDUM.pdf",
-      "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/9b198b28ad3da9c7bff4493260be556f84471089/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/evidence/KERNEL_RECEIPT-v0.2.json"
+      "pdf": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7c85ab690433f04276942b20ddfa71c7fbf9d154/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/pdf/PROOF-ADDENDUM.pdf",
+      "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7c85ab690433f04276942b20ddfa71c7fbf9d154/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/evidence/KERNEL_RECEIPT-v0.2.json"
     }
   ],
   "checker": {
@@ -47,7 +47,7 @@
     "checker_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52702911203/job/163106379051",
     "head_sha": "806a306dd612f1a64f161005c0227fc345ad533f",
     "canonical_packet_head": "09915c54b2a5802bd68c030896d2d5858eb7cb18",
-    "source_blob_sha": "011ea4c4c4e10fb963c68c45457a7f9d105e6576f",
+    "source_blob_sha": "011ea4c4c4e10fb963c68c45457a7f9d105e6576",
     "source_sha256": "324ab73cb4d17eb93b25c8225eef962c54418436f23763dc55b31625bd472c99",
     "toolchain": "Lean 4.19.0",
     "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
@@ -76,5 +76,5 @@
     ]
   },
   "scope": "Partial finite analytic; scoped Lean helper proofs checked; physical occupation open",
-  "original_packet": "Immutable v0.1; v0.2 addendum supersedes unchecked scalar candidate status only"
+  "original_packet": "Immutable v0.1 preserved; source-id typo corrected, R01 artifact pointer and paper renderings updated, scoped checker result only."
 }

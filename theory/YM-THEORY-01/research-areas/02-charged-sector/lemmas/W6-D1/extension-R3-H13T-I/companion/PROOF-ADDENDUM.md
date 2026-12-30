@@ -6,7 +6,7 @@ Ilakkuvaselvi Manoharan (research direction; substantially AI-assisted derivatio
 
 **Proof.** Multiplying b ≤ r by a ≥ 0 gives ab ≤ ar. Multiplying a ≤ r by r ≥ 0 gives ar ≤ r². For the second statement (q−p)(1−u) ≥ 0 by nonnegative factors, which rearranges to the result.
 
-**Exact formal verification.** Both WilsonMidpoint.two_edge_good and WilsonMidpoint.conditional_mixture passed Lean 4.19.0 and Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b, job 163106379051, run 52702911203, checker head 806a306dd612f1a64f161005c0227fc345ad533f. Source SHA256 324ab73cb4d17eb93b25c8225eef962c54418436f23763dc55b31625bd472c99. Approved axioms: propext, Classical.choice, Quot.sound. Exact source hash and toolchain checked. Original H13T-I packet source blob 011ea4c4c4e10fb963c68c45457a7f9d105e6576f. No axiom, sorry or admit accepted. Actual check was on the audit branch with matching source and pin, not the entire parent PR head.
+**Exact formal verification.** Both WilsonMidpoint.two_edge_good and WilsonMidpoint.conditional_mixture passed Lean 4.19.0 and Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b, job 163106379051, run 52702911203, checker head 806a306dd612f1a64f161005c0227fc345ad533f. Source SHA256 324ab73cb4d17eb93b25c8225eef962c54418436f23763dc55b31625bd472c99. Approved axioms: propext, Classical.choice, Quot.sound. Exact source hash and toolchain checked. Original H13T-I packet source blob 011ea4c4c4e10fb963c68c45457a7f9d105e6576. No axiom, sorry or admit accepted. Actual check was on the audit branch with matching source and pin, not the entire parent PR head.
 
 **Evidence:** https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52702911203/job/163106379051
 
