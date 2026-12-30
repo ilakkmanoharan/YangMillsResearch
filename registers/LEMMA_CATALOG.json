@@ -1312,6 +1312,23 @@
       ],
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/89",
       "public_archives": []
+    },
+    {
+      "id": "W6-D1.R3.H13T.R1",
+      "title": "Exact stationary Wilson endpoint lift on a ground-state slab",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/pdf/transfer-lift.pdf",
+      "source_ref": "90af70d84534cd17efff2ea67b5daf92b8173bcc",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "finite analytic component; complete formalization and trusted kernel/axiom verdict OPEN",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/90",
+      "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/92",
+      "dependencies": [
+        "W6-D1",
+        "W6-D1.R3.H12 #89"
+      ],
+      "review_only": true
     }
   ]
 }
