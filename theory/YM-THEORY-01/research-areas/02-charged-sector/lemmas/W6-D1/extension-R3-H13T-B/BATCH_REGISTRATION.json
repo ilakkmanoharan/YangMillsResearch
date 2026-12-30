@@ -1,0 +1,23 @@
+{
+  "id": "W6-D1.R3.H13T-B",
+  "predecessor": {
+    "pr": 95,
+    "head": "1c1326ac7609de862a168b519f5aa7e5a01b4aab"
+  },
+  "components": [
+    {
+      "id": "W6-D1.R3.H13T-B.R1",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/96",
+      "commit": "2fa39a1f32b9a83810710f7a159549284df51d61",
+      "review_only": true
+    },
+    {
+      "id": "W6-D1.R3.H13T-B.R2",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/97",
+      "commit": "1cc7acbcbe8cbfb2092cb97335027e205f54ffa8",
+      "review_only": true
+    }
+  ],
+  "status": "conditional analytic; synthetic checks; scoped Lean unexecuted; not official submission",
+  "integration": "parent only; do not merge component separately"
+}
