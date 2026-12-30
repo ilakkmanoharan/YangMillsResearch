@@ -1,0 +1,20 @@
+{
+  "schema": "lemmapilot.paper-evidence-revision.v1",
+  "version": "0.2",
+  "date": "2026-12-29",
+  "canonical_paper_identity": "same as original version 0.1; no duplicate DOI or new paper",
+  "source": {
+    "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/manuscript-v0.2.md",
+    "sha256": "0f6331a97ee7f87fd08ebba9a64d355f8559199ee1512a338754195b54a9ca0a"
+  },
+  "pdf_addendum": {
+    "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/pdf/verification-addendum-v0.2.pdf",
+    "sha256": "471d9b80b6711e957d43fcd1cac9f756eef7378071a39dc0e0640e12acdfbaf3",
+    "git_blob": "cfa6aecafdda7a565c712c9b450131d20c539a8f",
+    "render_review": "single page rendered and visually checked"
+  },
+  "original_pdf": "unchanged; full revised LaTeX PDF renderer unavailable",
+  "kernel_receipt": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/evidence/KERNEL_RECEIPT_2026-12-29.json",
+  "external_publication_status": "not submitted; author/independent review and venue-specific eligibility not established",
+  "scope": "exact eight supporting declarations across all W6; individual count in receipt; not full physical hypotheses"
+}
