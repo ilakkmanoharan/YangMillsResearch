@@ -1417,7 +1417,33 @@
       "dependencies": [
         "W6-D1.R3.H13T #92"
       ],
-      "review_only": true
+      "review_only": true,
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/94"
+    },
+    {
+      "id": "W6-D1.R3.H13T-A",
+      "title": "Conditional temporal-block likelihood estimates for finite Wilson transfer chains",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/manuscript.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "efc2824d3f7d32d15d2307cf965e453f3835e895",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open",
+      "dependencies": [
+        "W6-D1.R3.H13T #92"
+      ],
+      "review_only": false,
+      "component_prs": [
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/93",
+          "head": "d6029845c5e7e898e1a6d58c9e7fc7a1a53f92f7"
+        },
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/94",
+          "head": "df860e551b862d629c0e940f2dd330efd3991a21"
+        }
+      ],
+      "packet_file_count": 22
     }
   ]
 }

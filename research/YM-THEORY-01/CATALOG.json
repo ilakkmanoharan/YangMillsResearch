@@ -592,6 +592,17 @@
                 "W6-D1.R3.H13T #92"
               ],
               "next_action": "Verify scoped Lean helpers; derive physically uniform row bound and actual common-history budget."
+            },
+            {
+              "id": "W6-D1.R3.H13T-A",
+              "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open",
+              "statement": "Conditional temporal-block likelihood estimates for finite Wilson transfer chains",
+              "source_commit": "efc2824d3f7d32d15d2307cf965e453f3835e895",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/efc2824d3f7d32d15d2307cf965e453f3835e895/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/manuscript.pdf",
+              "dependencies": [
+                "W6-D1.R3.H13T #92"
+              ],
+              "next_action": "Verify scoped Lean helpers; derive physically uniform row bound and actual common-history budget."
             }
           ]
         }

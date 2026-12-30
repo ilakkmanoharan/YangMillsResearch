@@ -7159,6 +7159,60 @@
       "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/wilson-budget.pdf",
       "blob_sha": "bac00c55a60319ddc997e3dc526bb5b18463e07f",
       "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/BATCH_REGISTRATION.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "efc2824d3f7d32d15d2307cf965e453f3835e895",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/BATCH_REGISTRATION.json",
+      "blob_sha": "6c7bd489f2acadedd04a16d4e7f881d95a830a30",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/MANIFEST.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "efc2824d3f7d32d15d2307cf965e453f3835e895",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/MANIFEST.json",
+      "blob_sha": "46dcb73afa9a10133d7e8d44f03bd8dbd09f08cb",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/PUBLICATION_RECEIPTS.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "efc2824d3f7d32d15d2307cf965e453f3835e895",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/PUBLICATION_RECEIPTS.md",
+      "blob_sha": "26b554b8f7b71f4a51dc5e97c3fb1b8b2d150005",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/SHA256SUMS",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "efc2824d3f7d32d15d2307cf965e453f3835e895",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/SHA256SUMS",
+      "blob_sha": "4d8aed88f86e4bcb846c9acee64dc338ab1fb16d",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/manuscript.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "efc2824d3f7d32d15d2307cf965e453f3835e895",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/manuscript.md",
+      "blob_sha": "f0b5923af20adef24bf40c6a94febab1a479e747",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/manuscript.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "efc2824d3f7d32d15d2307cf965e453f3835e895",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/manuscript.pdf",
+      "blob_sha": "b7acd1a8eb9df204f77145004a0ff5613a9ee425",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
     }
   ],
   "historical_source_files": [
