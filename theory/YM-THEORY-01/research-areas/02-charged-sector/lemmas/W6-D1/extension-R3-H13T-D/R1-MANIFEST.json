@@ -1,0 +1,26 @@
+{
+  "id": "W6-D1.R3.H13T-D.R1",
+  "kind": "reduction",
+  "paper": {
+    "source": "companion/common-mass.md",
+    "source_sha256": "358741cc9d0bd3abad0d9a648e3f823b3260eacfc43b1a167094261f3d29c15d",
+    "pdf": "pdf/common-mass.pdf",
+    "pdf_sha256": "7c822316365eb88f38d17bb7167fc927e3cbd734fc1f3c9306a606f65989e56d",
+    "pdf_visual_check": "pass; independent scientific review pending"
+  },
+  "predecessor": {
+    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/101",
+    "head": "23bd11d3273d3aa164cc2d58efa62e78361142b2"
+  },
+  "hypotheses": [
+    {
+      "id": "R1.H1",
+      "status": "analytic; full Lean unformalized"
+    },
+    {
+      "id": "R1.H2",
+      "status": "analytic; scalar shared_mass_ratio verified and full statement unformalized"
+    }
+  ],
+  "evidence": "evidence/KERNEL_RECEIPT.json"
+}
