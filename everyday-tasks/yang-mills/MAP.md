@@ -1,13 +1,15 @@
-# Yang–Mills task map — revision 3
+# Yang–Mills task map — revision 5
 100 = highest. Blocked/waiting are OPEN, not proofs.
 
 ## Next eligible
-- task1.1 (100) Local log-oscillation of the integrated Wilson row likelihood
 - task2 (99) H13T-A exact Lean replay and scope repair
+- task1.1.1 (98) Joint-volume free energy of the central-boundary temporal spin twist
 - task3 (98) Physical fine filtration including residual gauge information
+- task1.1.2 (97) Replace extreme row range by physically weighted likelihood-tail control
 - task4 (97) Construct physical innovation Gram spaces
 - task5 (96) Renormalized centered local physical observable
 - task6 (95) Uniform Wilson rotation matching
+- task1.1.3 (94) Formalize finite antiperiodic shift and Haar free-energy comparison
 - task7 (94) Raw H13T cut-score variance divided by block count
 - task1.3 (92) Audit scalar log-oscillation and block scaling against prior Lean proofs
 - task10 (91) Spectral polarization and timelike pushforward
@@ -17,7 +19,10 @@
 ## Whole recursive objective tree
 
     task1 [100, waiting_children] Physical running-coupling localized row estimate | children=task1.1,task1.2,task1.3 | deps=- | schedule={'at': '2026-12-29T21:11:35-06:00', 'kind': 'awaiting prerequisites'} | batch=https://github.com/ilakkmanoharan/YangMillsResearch/pull/95
-      task1.1 [100, ready] Local log-oscillation of the integrated Wilson row likelihood | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+      task1.1 [100, waiting_children] Local log-oscillation of the integrated Wilson row likelihood | children=task1.1.1,task1.1.2,task1.1.3 | deps=- | schedule={'kind': 'awaiting prerequisites', 'at': '2026-12-30T03:48:30Z'} | batch=https://github.com/ilakkmanoharan/YangMillsResearch/pull/101
+        task1.1.1 [98, ready] Joint-volume free energy of the central-boundary temporal spin twist | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+        task1.1.2 [97, ready] Replace extreme row range by physically weighted likelihood-tail control | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+        task1.1.3 [94, ready] Formalize finite antiperiodic shift and Haar free-energy comparison | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
       task1.2 [96, ready] Optimize temporal block scale using genuinely local estimates | children=- | deps=task1.1 | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
       task1.3 [92, ready] Audit scalar log-oscillation and block scaling against prior Lean proofs | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
     task2 [99, ready] H13T-A exact Lean replay and scope repair | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-

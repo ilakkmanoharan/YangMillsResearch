@@ -10,7 +10,7 @@ Parent: root
 
 Dependencies: none
 
-Scheduled: {'kind': 'awaiting prerequisites', 'at': '2026-12-29T21:11:35-06:00'}
+Scheduled: {'at': '2026-12-29T21:11:35-06:00', 'kind': 'awaiting prerequisites'}
 
 ## Theory
 
