@@ -1,0 +1,75 @@
+{
+  "id": "W6-D1.R3.H13T-G",
+  "date": "2026-12-30",
+  "canonical_packet": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+  "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/115",
+  "component_prs": [
+    {
+      "id": "W6-D1.R3.H13T-G.R1",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/112",
+      "head": "09fbceb3378441381059775f67a8a85e79692566",
+      "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d76b4989572256e3845626d5e70391a7225419ee/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/posterior-moments.pdf"
+    },
+    {
+      "id": "W6-D1.R3.H13T-G.R2",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/113",
+      "head": "38cfa570c246ef2043f4fccc69cd5089d7111d21",
+      "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d22d9cf502b4654127589ecee875f67254e9f466/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/defect-interpolation.pdf"
+    },
+    {
+      "id": "W6-D1.R3.H13T-G.R3",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/114",
+      "head": "3d939d200bad810041bcf50851be536d4ba21711",
+      "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/c5fc158134ef97147ae1089873d8240505b3397c/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/circle-wilson.pdf"
+    }
+  ],
+  "paper_pdf": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/8f09d6dcd19099afd3658d1e959e98af66ab19bd/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/manuscript.pdf",
+  "scilayer": {
+    "article": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-g-posterior-concentration",
+    "pdf": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-g-posterior-concentration/Research_Paper.pdf",
+    "commit": "00cb5fd92e158bca09f9d18f815b24ddb645760f",
+    "metadata_commit": "eff00935905af7334b20390b44f64434ba2f2bae",
+    "status": "published preprint; live page and two-page PDF opened and read back",
+    "pdf_git_blob": "ad4acc8a1fd0d143559a1c71328e719344369382"
+  },
+  "public_archives": [
+    {
+      "repository": "ilakkmanoharan/YangMillsMassGapLab",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/64",
+      "head": "b4a7ff48e421bb457031dea3902db4afc91a4c8e",
+      "canonical_blobs_matched": 27,
+      "dependency_gap": "H13T-F not yet identified in this archive; exact G packet only, dependency canonical"
+    },
+    {
+      "repository": "ilakkmanoharan/ilak-conjectures",
+      "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/111",
+      "head": "a5794e45a9406cee2b67dc01326823fc4fd34fee",
+      "canonical_blobs_matched": 27,
+      "dependency_gap": "H13T-F not yet identified in this archive; exact G packet only, dependency canonical"
+    },
+    {
+      "repository": "ilakkmanoharan/lemmalib",
+      "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/117",
+      "head": "f30bc95071ca0ab99302f80636fa8019c6b09160",
+      "canonical_blobs_matched": 27,
+      "dependency_gap": null
+    },
+    {
+      "repository": "ilakkmanoharan/LemmaPilot-evidence",
+      "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/87",
+      "head": "e5399da8c072a81cd66f0f54bb42d409ff59efc0",
+      "canonical_blobs_matched": 27,
+      "dependency_gap": "H13T-F not yet identified in this archive; exact G packet only, dependency canonical"
+    }
+  ],
+  "verified": "six exact scoped declarations, standard axioms only",
+  "kernel_job": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028",
+  "other_venues": {
+    "Zenodo": "not deposited in this run; no DOI verified",
+    "alphaXiv": "not submitted in this run; no receipt verified",
+    "ORCID": "no new record verified",
+    "GoogleScholar": "no new record verified",
+    "official": "no new exact registered eligible checker-accepted target established; central PR Watch sole official writer"
+  },
+  "scope": "actual lower-dimensional 1+1D uniform Wilson criterion; interacting four-dimensional target, fine conditional budget, full measure/Haar formalization and continuum mass gap OPEN"
+}

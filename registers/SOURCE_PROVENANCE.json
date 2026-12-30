@@ -7213,6 +7213,249 @@
       "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/manuscript.pdf",
       "blob_sha": "b7acd1a8eb9df204f77145004a0ff5613a9ee425",
       "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/HYPOTHESES.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/HYPOTHESES.md",
+      "blob_sha": "a3359aaf10f4a6a124659b6e810008ef4f806c37",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/VERIFICATION_MATRIX.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/VERIFICATION_MATRIX.md",
+      "blob_sha": "d349e64be08c56d1ff3de090a4e1abd1fca41323",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/posterior-moments-VERIFICATION.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/posterior-moments-VERIFICATION.md",
+      "blob_sha": "b11fd12fda92dade74896639c927c94008413642",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/posterior-moments.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/posterior-moments.md",
+      "blob_sha": "36a157ef64155593764589a731f44e2c7f7a20de",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/evidence/CHECKER_STATUS.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/evidence/CHECKER_STATUS.md",
+      "blob_sha": "c49fb9cbc243c9fee7b93ee2ec2194c343fb4b19",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/evidence/KERNEL_RECEIPT.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/evidence/KERNEL_RECEIPT.json",
+      "blob_sha": "6dd2dc2fed2ba7f75b425c8457525e95db0ad685",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/evidence/check.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/evidence/check.json",
+      "blob_sha": "5b62d8111789c4248f6e851f5d90197e86b6e19a",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/experiments/check.py",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/experiments/check.py",
+      "blob_sha": "187e9e825fe878b040b971a567ac68291fecb64f",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/formal/PosteriorBudget.lean",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/formal/PosteriorBudget.lean",
+      "blob_sha": "28e03e7552ee427178c2af3ebaf4b01b26a880db",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/lakefile.toml",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/lakefile.toml",
+      "blob_sha": "d9e8c6511c48e0996917190fc1708c438922b7ac",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/lean-toolchain",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/lean-toolchain",
+      "blob_sha": "7aca1d8a939cc24c413eddd793671cdce7070b74",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/posterior-moments.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/posterior-moments.pdf",
+      "blob_sha": "5cf8321fa34e577086e0f6f1358eede064eef5be",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/render.py",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/render.py",
+      "blob_sha": "743f9af9e609da4d09b16930d74f5558d20f28b3",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/render.sh",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/render.sh",
+      "blob_sha": "6a0e7a3c10e65d2c8d4bb79bce050c5014717837",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R2",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/defect-interpolation-VERIFICATION.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d22d9cf502b4654127589ecee875f67254e9f466",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/defect-interpolation-VERIFICATION.md",
+      "blob_sha": "b11fd12fda92dade74896639c927c94008413642",
+      "status": "finite actual Wilson half-defect bridge identity and projected covariance criterion; scalar contrast accepted; physical covariance bound OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R2",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/defect-interpolation.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d22d9cf502b4654127589ecee875f67254e9f466",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/defect-interpolation.md",
+      "blob_sha": "04e77688988055515d196f01e756562253503b0b",
+      "status": "finite actual Wilson half-defect bridge identity and projected covariance criterion; scalar contrast accepted; physical covariance bound OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R2",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/defect-interpolation.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d22d9cf502b4654127589ecee875f67254e9f466",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/defect-interpolation.pdf",
+      "blob_sha": "21065c886119375401e8f08dbb413d329609d10c",
+      "status": "finite actual Wilson half-defect bridge identity and projected covariance criterion; scalar contrast accepted; physical covariance bound OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/circle-wilson-VERIFICATION.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "c5fc158134ef97147ae1089873d8240505b3397c",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/circle-wilson-VERIFICATION.md",
+      "blob_sha": "b11fd12fda92dade74896639c927c94008413642",
+      "status": "analytic genuine 1+1D SU(2) circle uniform weak-coupling criterion; numerical reduced-model diagnostics; full Haar/Bessel proof not Lean checked, interacting 3+1D OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/circle-wilson.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "c5fc158134ef97147ae1089873d8240505b3397c",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/circle-wilson.md",
+      "blob_sha": "4558c71acecac123e0598df4284a230aa92053c1",
+      "status": "analytic genuine 1+1D SU(2) circle uniform weak-coupling criterion; numerical reduced-model diagnostics; full Haar/Bessel proof not Lean checked, interacting 3+1D OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/circle-wilson.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "c5fc158134ef97147ae1089873d8240505b3397c",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/circle-wilson.pdf",
+      "blob_sha": "1a932c4fc76ab11da3ddde53038a29665e0fe62e",
+      "status": "analytic genuine 1+1D SU(2) circle uniform weak-coupling criterion; numerical reduced-model diagnostics; full Haar/Bessel proof not Lean checked, interacting 3+1D OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/BATCH_REGISTRATION.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/BATCH_REGISTRATION.json",
+      "blob_sha": "4cf9903788b708296753270406065112e6ed7194",
+      "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/MANIFEST.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/MANIFEST.json",
+      "blob_sha": "261662dcc357f0bc2bcce2cadeb68d115325859e",
+      "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/PUBLICATION_RECEIPTS.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/PUBLICATION_RECEIPTS.md",
+      "blob_sha": "88328e118b09c634f3d42fbca1f24f8afe1aca0a",
+      "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/README.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/README.md",
+      "blob_sha": "b060685a9aecaec2c8b67440a7861693ac9b248d",
+      "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/SHA256SUMS",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/SHA256SUMS",
+      "blob_sha": "4c02b77f8daab7477c6c2aa9f39aa4a971648933",
+      "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/manuscript.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/manuscript.md",
+      "blob_sha": "c9a3fdfac7e22b898ec387b457c2e5de7c25d259",
+      "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/manuscript.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/manuscript.pdf",
+      "blob_sha": "ad4acc8a1fd0d143559a1c71328e719344369382",
+      "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open"
     }
   ],
   "historical_source_files": [
