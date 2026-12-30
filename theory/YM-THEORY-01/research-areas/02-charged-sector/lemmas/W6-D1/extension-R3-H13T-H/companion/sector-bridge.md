@@ -32,3 +32,5 @@ I. Manoharan, finite Wilson transfer #92, https://github.com/ilakkmanoharan/Yang
 
 
 Related distinct preceding batch: H13T-G, https://github.com/ilakkmanoharan/YangMillsResearch/pull/115; current R1/R2 bridge route does not rely on the circle theorem.
+
+Review component: https://github.com/ilakkmanoharan/YangMillsResearch/pull/116 . Integrate once via the H13T-H parent (see its BATCH_REGISTRATION.json).
