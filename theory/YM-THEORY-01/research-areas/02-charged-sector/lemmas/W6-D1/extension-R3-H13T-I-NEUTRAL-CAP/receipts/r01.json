@@ -1,0 +1,34 @@
+{
+  "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+  "paper_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.paper",
+  "paper": {
+    "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/24e277bce0d7f8a160d2561cc008ecddb9c6a9da/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/papers/r01.md",
+    "pdf": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/24e277bce0d7f8a160d2561cc008ecddb9c6a9da/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/pdf/r01.pdf",
+    "source_sha256": "2689bfd8d8a38204edcb16d9efbae85696f22d6d3b9997d2ff59fcf0a2b4096e",
+    "pdf_sha256": "00cba5344ba9e3288ad3e321803b4450348c5901a2b056283186b11d384970a2"
+  },
+  "component_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/147",
+  "source_commit": "24e277bce0d7f8a160d2561cc008ecddb9c6a9da",
+  "former_review_head": "b807c4e6f7a68b574874a6f0f60bf76149b19bf9",
+  "review_status": "Repair prepared; fresh review and CI/security pending",
+  "verification": {
+    "scope": "218 synthetic quadrature checks rerun; no Lean kernel or axiom verdict",
+    "execution_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/24e277bce0d7f8a160d2561cc008ecddb9c6a9da/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/evidence/quadrature-rerun.json"
+  },
+  "dependencies": [],
+  "contextual_predecessor": {
+    "id": "W6-D1.R3.H13T-I-LOCAL-OCCUPATION.R02.H01",
+    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/146",
+    "head": "944a56b021ce7c7811638a52d70febfa2610bebb"
+  },
+  "publication": {
+    "status": "not submitted",
+    "doi": null,
+    "reason": "No verified Lean declaration or exact registered target; no external venue receipt"
+  },
+  "blockers": [
+    "Fresh review and CI/security/branch gates",
+    "Actual neutral transfer matching, full physical hazard, and formalization"
+  ],
+  "next_action": "Formalize Haar cap and prove actual favorable-pair geometry/full quotient matching; do not submit unverified proof."
+}
