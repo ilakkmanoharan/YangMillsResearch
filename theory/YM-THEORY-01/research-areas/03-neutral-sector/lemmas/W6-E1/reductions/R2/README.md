@@ -29,3 +29,4 @@ Squaring and using $v\le\eta/\kappa$ proves $\alpha(1-\eta/\kappa)\le\eta(1+1/\s
 - [R2.H90](hypotheses/R2.H90.md)
 - [R2.H1](hypotheses/R2.H1.md)
 - [R2.H101](hypotheses/R2.H101.md)
+- [R2.H4](hypotheses/R2.H4.md) — conditional sharper two-budget bound, abstract sharpness; restricted scalar Lean candidate not run.
