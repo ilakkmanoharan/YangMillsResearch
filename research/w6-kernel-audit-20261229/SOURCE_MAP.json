@@ -1,0 +1,34 @@
+[
+  {
+    "pr": 52,
+    "head": "6615b7f4a1d24df3a1d1b1c839ad3c0c35994689",
+    "source": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/lean/ChargedBudget.lean",
+    "source_blob": "84e716283cad2966e557cd8896dcdf3de3e6ba49",
+    "audit_path": "research/w6-kernel-audit-20261229/v419/ChargedBudget.lean",
+    "scope": "scalar or abstract conditional support only"
+  },
+  {
+    "pr": 54,
+    "head": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+    "source": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/lean/SharpProbe.lean",
+    "source_blob": "8a99ab8361f07e16b19c2cede84b628b21cade5d",
+    "audit_path": "research/w6-kernel-audit-20261229/v419/SharpProbe.lean",
+    "scope": "scalar or abstract conditional support only"
+  },
+  {
+    "pr": 56,
+    "head": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+    "source": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/lean/LocalDensity.lean",
+    "source_blob": "f64d90242003a41e0f063addf31d22c6b9742f11",
+    "audit_path": "research/w6-kernel-audit-20261229/v433/LocalDensity.lean",
+    "scope": "scalar or abstract conditional support only"
+  },
+  {
+    "pr": 59,
+    "head": "4d648f8c0160aafdf5334d936f164ef54fc89ed2",
+    "source": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/formal/StapleBudget.lean",
+    "source_blob": "fbb79f5bf54c07dbc364fdb1a0c7cf67595abb72",
+    "audit_path": "research/w6-kernel-audit-20261229/v419/StapleBudget.lean",
+    "scope": "scalar or abstract conditional support only"
+  }
+]

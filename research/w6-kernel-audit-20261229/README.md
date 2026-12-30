@@ -1,0 +1,3 @@
+# W6 exact-source kernel audit
+
+Four open non-draft batch PRs provide eight candidate declarations. These copies are byte-for-byte source payloads fetched from the exact PR heads in SOURCE_MAP.json. A public standard runner is the only requested execution; no private/paid runner or secret. Results are pending until actual logs confirm success and axioms for each declaration. The Wilson separator, continuum nonvanishing witness, and relativistic reconstruction obligations remain open regardless of scalar kernel outcomes. For E1 and 54, the audit uses the established 4.19.0 mathlib pin (there was no candidate-local pin); D1 and 55 use their own declared pins. This branch is audit-only; no independent claims or duplicate submissions.

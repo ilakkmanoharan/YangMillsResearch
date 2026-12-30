@@ -1,0 +1,54 @@
+name: W6 exact-source kernel audit
+on:
+  push:
+    branches: ['research/w6-kernel-audit-20261229']
+permissions:
+  contents: read
+jobs:
+  lean-kernel:
+    if: ${{ github.event.repository.private == false }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - group: v419
+            expected: 6
+          - group: v433
+            expected: 2
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install Lean
+        run: |
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Verify exact candidates
+        working-directory: research/w6-kernel-audit-20261229/${{ matrix.group }}
+        run: |
+          set -euo pipefail
+          cat lean-toolchain
+          lean --version
+          lake update
+          lake exe cache get
+          git -C .lake/packages/mathlib rev-parse HEAD
+          for source in *.lean; do
+            if [ "$source" = lakefile.lean ]; then continue; fi
+            sha256sum "$source"
+            if grep -nE '^[[:space:]]*(sorry|admit|axiom)[[:space:]]' "$source"; then exit 1; fi
+            lake env lean "$source" 2>&1 | tee "$source.log"
+            if grep -iE 'declaration uses.*sorry|sorryAx' "$source.log"; then exit 1; fi
+          done
+          python3 - <<'PY'
+          import glob,re
+          lines = [line for path in glob.glob('*.lean.log') for line in open(path) if 'depends on axioms:' in line or 'does not depend on any axioms' in line]
+          assert len(lines) == ${{ matrix.expected }}, lines
+          for line in lines:
+              print(line.rstrip())
+              if 'depends on axioms:' in line:
+                  ax = re.search(r'\[(.*)\]', line)
+                  assert ax and set(x.strip() for x in ax[1].split(',')) <= {'propext','Classical.choice','Quot.sound'}, line
+          PY
