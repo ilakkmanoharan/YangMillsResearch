@@ -1,0 +1,26 @@
+{
+  "id": "W6-D1.R3.H13T-E",
+  "status": "analytic obstruction; three scoped verified declarations, full statement not formally checked",
+  "files": {
+    "manuscript.md": "2e641d278965d74a4f1aafda1e77f5a0dcd9557c74ea27a9dacdcf4b49ebce6a",
+    "companion/closed-deletion.md": "1a0036e66a9220f54b7393aad63b9e9e7c8cda19b6ba32ba952061a22f0a6593",
+    "companion/parity-obstruction.md": "2902ec19b77d5f6713c8ee77e03a60f78cbc62dead87848ff89ec351c5f68451",
+    "pdf/manuscript.pdf": "31be9148a5587fbaa170c09415f6d629a1388fa3e7d069ac88a850de45a28f7a",
+    "pdf/closed-deletion.pdf": "fd0bae684b6b1c616400dbf98c6b069fe1b93b016451adfb536fa54585faa485",
+    "pdf/parity-obstruction.pdf": "d87c67129c9051bedd5b711af6c9ec242dc4aed984a0028cdc0ee222f2cb25b2",
+    "formal/ClosedSurface.lean": "1c543699a75590fa278bae678a4cfcf67c0e7f89e40f21e969da37b12877385e",
+    "experiments/check.py": "26bee7d257ab563728b2802e6e61e60952d87e04d3f4d0ceebff10028439f41f",
+    "experiments/render_pdf.py": "0339f9b77983e0ff02fb98e9cba30ba14aefb35b3b515c95e239e92af91693c5",
+    "evidence/check.json": "1465da9d6e3988dd4107c065c4c77caa946b83ebcc628b7ef479c6ac72c8c113",
+    "evidence/KERNEL_RECEIPT.json": "d7b7a09fe3584e4e84e052f96bf51b2dcc1add7e0498c91ff5ee44b9cd2538d3",
+    "HYPOTHESES.md": "584a2e6d9b7019206ae7b83d838316977bec2e580fe95c5ef37163c1be32fde2",
+    "README.md": "f6c52765e06d84ccfefbb27ca8d1d46419c2386b7491b689fa394c143c588888",
+    "PUBLICATION_RECEIPTS.md": "914205422520989e833014a99e4a50e15e581f4d3590bcc4db23ae9e2a4cb192",
+    "BATCH_REGISTRATION.json": "990fb6b91f9e8bea7026fe0ff67a9ce8925e56ac7bb475e24fd4325cbba55a30"
+  },
+  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/108",
+  "component_prs": [
+    "https://github.com/ilakkmanoharan/YangMillsResearch/pull/106",
+    "https://github.com/ilakkmanoharan/YangMillsResearch/pull/107"
+  ]
+}
