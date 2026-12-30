@@ -1,0 +1,87 @@
+{
+  "exact_signed_lattices": [
+    {
+      "L": 4,
+      "anchor_sign": 1,
+      "axis_chord": 2,
+      "d": 2,
+      "negative_plaquettes": 4,
+      "staples": 2,
+      "touched_plaquettes": 4
+    },
+    {
+      "L": 5,
+      "anchor_sign": 1,
+      "axis_chord": 2,
+      "d": 2,
+      "negative_plaquettes": 4,
+      "staples": 2,
+      "touched_plaquettes": 4
+    },
+    {
+      "L": 6,
+      "anchor_sign": 1,
+      "axis_chord": 2,
+      "d": 2,
+      "negative_plaquettes": 4,
+      "staples": 2,
+      "touched_plaquettes": 4
+    },
+    {
+      "L": 4,
+      "anchor_sign": 1,
+      "axis_chord": 2,
+      "d": 3,
+      "negative_plaquettes": 16,
+      "staples": 4,
+      "touched_plaquettes": 16
+    },
+    {
+      "L": 5,
+      "anchor_sign": 1,
+      "axis_chord": 2,
+      "d": 3,
+      "negative_plaquettes": 16,
+      "staples": 4,
+      "touched_plaquettes": 16
+    },
+    {
+      "L": 6,
+      "anchor_sign": 1,
+      "axis_chord": 2,
+      "d": 3,
+      "negative_plaquettes": 16,
+      "staples": 4,
+      "touched_plaquettes": 16
+    },
+    {
+      "L": 4,
+      "anchor_sign": 1,
+      "axis_chord": 2,
+      "d": 4,
+      "negative_plaquettes": 36,
+      "staples": 6,
+      "touched_plaquettes": 36
+    },
+    {
+      "L": 5,
+      "anchor_sign": 1,
+      "axis_chord": 2,
+      "d": 4,
+      "negative_plaquettes": 36,
+      "staples": 6,
+      "touched_plaquettes": 36
+    },
+    {
+      "L": 6,
+      "anchor_sign": 1,
+      "axis_chord": 2,
+      "d": 4,
+      "negative_plaquettes": 36,
+      "staples": 6,
+      "touched_plaquettes": 36
+    }
+  ],
+  "geometric_float_regressions": 1800,
+  "scope": "deterministic finite signed configurations and floating-point geometry; not Gibbs sampling or kernel proof"
+}
