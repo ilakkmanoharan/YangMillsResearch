@@ -676,6 +676,26 @@
         "addendum_source": "research/YM-THEORY-01/verification-addenda/2026-12-29-H13T-A-C/H13T-C-verification-addendum-v0.2.md",
         "addendum_pdf": "research/YM-THEORY-01/verification-addenda/2026-12-29-H13T-A-C/H13T-C-verification-addendum-v0.2.pdf"
       }
-    ]
+    ],
+    "scilayer_publication": {
+      "receipt": "registers/publication-receipts/2026-12-29-W6-H13T-A-C-SciLayer.json",
+      "publication_commit": "8322fc7d2862da0117497fdd87857d7cb3b5d26f",
+      "records": [
+        {
+          "id": "W6-D1.R3.H13T-A",
+          "article": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-a-temporal-block-likelihood",
+          "pdf": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-a-temporal-block-likelihood/Research_Paper.pdf",
+          "addendum": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-a-temporal-block-likelihood/Verification_Addendum_v0.2.pdf",
+          "status": "published_preprint"
+        },
+        {
+          "id": "W6-D1.R3.H13T-C",
+          "article": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-c-central-twist-oscillation",
+          "pdf": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-c-central-twist-oscillation/Research_Paper.pdf",
+          "addendum": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-c-central-twist-oscillation/Verification_Addendum_v0.2.pdf",
+          "status": "published_preprint"
+        }
+      ]
+    }
   }
 }
