@@ -1,0 +1,3 @@
+# R2.H2/H3 verification
+Depends on R1.H1 and positive conditional sector masses. See posterior-odds.md for formulas and abstract rare-base example. Exact command: python3 experiments/check.py; evidence/check.json contains 600 rational tables, 6,200 prefix and inverse identity checks, 6,800 telescopes and eight rare-tail examples (not Wilson data).
+Lean: cd formal && sha256sum -c SHA256SUMS && lake update && lake exe cache get && lake env lean FiberBudget.lean. Toolchain and mathlib pinned. Actual scope and allowed axiom audit: evidence/KERNEL_RECEIPT.json. The full measure and physical K claims remain open.
