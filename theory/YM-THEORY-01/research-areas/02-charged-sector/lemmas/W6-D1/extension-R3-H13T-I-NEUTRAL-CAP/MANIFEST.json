@@ -1,0 +1,99 @@
+{
+  "schema": "lemmapilot.lemma-batch.v3",
+  "lemma_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+  "theory_id": "YM-THEORY-01",
+  "area_id": "02-charged-sector",
+  "question_id": "W6-D1",
+  "classification": "public-safe",
+  "parent_status": "conditional",
+  "parent_paper": {
+    "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.paper",
+    "source": {
+      "path": "manuscript.md",
+      "sha256": "59f9a6345f66f81a2739c01f169801d96fa4822f7a21b1362912d252745a3f88"
+    },
+    "pdf": {
+      "path": "pdf/manuscript.pdf",
+      "sha256": "d3d27c9d8528a0e412d11d4d56ff3d7669273976ddb81f0d97e0523496629a75"
+    },
+    "reviewed": true,
+    "context": {
+      "kind": "parent",
+      "theory_id": "YM-THEORY-01",
+      "area_id": "02-charged-sector",
+      "question_id": "W6-D1",
+      "lemma_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+      "component_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+      "reduction_id": null,
+      "hypothesis_id": null,
+      "proof_id": null,
+      "status": "conditional"
+    }
+  },
+  "components": [
+    {
+      "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+      "kind": "reduction",
+      "parent_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+      "status": "conditional",
+      "statement": "Exact common link submeasure from SU(2) Haar cap under comparable aligned conditional fields.",
+      "depends_on": [],
+      "paper": {
+        "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.paper",
+        "source": {
+          "path": "papers/r01.md",
+          "sha256": "1b5971997f656eef1eb746ec8bfbf7970e9cc1c1f57ff3452e4d6053e1a74e30"
+        },
+        "pdf": {
+          "path": "pdf/r01.pdf",
+          "sha256": "8c8c4bfa676b2d47fb383d81ab4c86e6fb9590de7fd2e2e664f707f2aff9bc7c"
+        },
+        "reviewed": true,
+        "context": {
+          "kind": "reduction",
+          "theory_id": "YM-THEORY-01",
+          "area_id": "02-charged-sector",
+          "question_id": "W6-D1",
+          "lemma_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+          "component_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+          "reduction_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+          "hypothesis_id": null,
+          "proof_id": null,
+          "status": "conditional"
+        }
+      }
+    },
+    {
+      "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.H01",
+      "kind": "hypothesis",
+      "parent_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+      "status": "conditional",
+      "statement": "Actual neutral sweep hazard if conditional pair geometry and full neutral quotient matching hold; separated axes obstruct uniform local overlap.",
+      "depends_on": [],
+      "paper": {
+        "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.H01.paper",
+        "source": {
+          "path": "papers/r01.h01.md",
+          "sha256": "b3adb60a632a45d4c38c41d9595e189f9ad12886874bc401d64e9071ffa18649"
+        },
+        "pdf": {
+          "path": "pdf/r01.h01.pdf",
+          "sha256": "a1f120ba6371ae4ea01752b14e16f7e627e2e8312ecdbd1233273ded619021f2"
+        },
+        "reviewed": true,
+        "context": {
+          "kind": "hypothesis",
+          "theory_id": "YM-THEORY-01",
+          "area_id": "02-charged-sector",
+          "question_id": "W6-D1",
+          "lemma_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+          "component_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.H01",
+          "reduction_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+          "hypothesis_id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.H01",
+          "proof_id": null,
+          "status": "conditional"
+        }
+      }
+    }
+  ]
+}
