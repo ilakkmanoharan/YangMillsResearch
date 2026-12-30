@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "abstract_obstruction": 5,
+    "coarse_inverse": 204,
+    "conditional_orthogonality": 493,
+    "minorization": 102,
+    "row_projection": 1075,
+    "stationary_bounds": 63,
+    "weighted_bounds": 153
+  },
+  "models": 7,
+  "scope": "exact rational synthetic Markov models; not Wilson or Lean",
+  "status": "PASS"
+}
