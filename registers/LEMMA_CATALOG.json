@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29T21:37:00Z",
+  "as_of": "2026-12-29",
   "status": "archive reconciliation; not fresh proof verification",
   "papers": [
     {
@@ -1311,6 +1311,30 @@
         }
       ],
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/89",
+      "public_archives": []
+    },
+    {
+      "id": "W6-D1.R3.H13",
+      "title": "Relocatable center twists and exact cut-score decorrelation for the finite Wilson transfer law",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13/pdf/manuscript.pdf",
+      "source_ref": "500d83c3cd49bb3d56d0d0eaf24cc5f8a28040f4",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "finite analytic actual stationary Wilson slab endpoint lift and exact cut-score covariance cancellation; p=1 inverse moment criterion; scoped Lean unexecuted, no kernel/axiom verdict, running-coupling and conditional budget OPEN",
+      "packet_file_count": 22,
+      "source_ref_scope": "immutable sealed packet; initial packet preserved",
+      "component_prs": [
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/90",
+          "head": "ea5d39c709e1ccc485e6dfa20819f70652ab7351"
+        },
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/91",
+          "head": "c3625fedc393d1973019f7d1d3f5bd0f2a96d75b"
+        }
+      ],
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/92",
       "public_archives": []
     }
   ]

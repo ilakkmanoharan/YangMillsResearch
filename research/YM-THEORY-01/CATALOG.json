@@ -2,7 +2,7 @@
   "schema": "lemmapilot.topic.catalog.v1",
   "theory_id": "YM-THEORY-01",
   "theory": "Yang–Mills existence and mass gap",
-  "as_of": "2026-12-29T21:37:00Z",
+  "as_of": "2026-12-29",
   "priority": 1,
   "coverage": "Seeded from existing W6 archive and historical audit links; entire historical catalog is registers/LEMMA_CATALOG.json. No new kernel check or external receipt asserted. Actual continuum existence and gap OPEN.",
   "source_archive": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/CATALOG.md",
@@ -51,7 +51,7 @@
               ]
             }
           ],
-          "next_action": "Study constrained center-sign transport with an already revealed/fixed subset of links; unequal sparse cube syndromes and actual physical weak-coupling local history budgets remain open. Formalize full finite cochain argument and run scoped pinned checker when available.",
+          "next_action": "Establish actual running-coupling bounds for Rao-Blackwellized or block cut scores, including endpoint lift information; raw variance may grow exponentially. Run exact full/scoped Lean on trusted included runner, satisfy review/protection gates; conditional budget still open.",
           "official_submission_status": "no new exact eligible official target established",
           "publication_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/packet/PUBLICATION_RECEIPTS.md",
           "extensions": [
@@ -489,6 +489,36 @@
               ],
               "next_action": "Prove adaptive history selection disintegration for transcript-measurable policies, then assess physical charged endpoint reconstruction and uniform weak-coupling bounds; verify exact pinned Lean helpers in trusted included runner.",
               "public_archives": []
+            },
+            {
+              "id": "W6-D1.R3.H13",
+              "status": "finite analytic actual stationary Wilson slab endpoint lift and exact cut-score covariance cancellation; p=1 inverse moment criterion; scoped Lean unexecuted, no kernel/axiom verdict, running-coupling and conditional budget OPEN",
+              "statement": "For the specified stationary finite Wilson transfer law with full gauge-quotient endpoint map, the cut scores have identical endpoint conditional expectation and unit mixed first moments; chi-square <= v_g/b, yielding a global p=1 inverse moment criterion.",
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/92",
+              "component_prs": [
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/90",
+                  "head": "ea5d39c709e1ccc485e6dfa20819f70652ab7351"
+                },
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/91",
+                  "head": "c3625fedc393d1973019f7d1d3f5bd0f2a96d75b"
+                }
+              ],
+              "exact_packet_head": "500d83c3cd49bb3d56d0d0eaf24cc5f8a28040f4",
+              "initial_packet_head": "7aa6ab2f93f6d2113ee55639b12954b393d02908",
+              "packet_file_count": 22,
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/500d83c3cd49bb3d56d0d0eaf24cc5f8a28040f4/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13/pdf/manuscript.pdf",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/500d83c3cd49bb3d56d0d0eaf24cc5f8a28040f4/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13/evidence/CHECKER_STATUS.md",
+              "verification_scope": "10,912 exact rational paths, 124 mixed-moment checks, 480 endpoint/cut equalities, byte-identical replay; no actual SU(2) simulation; two scalar Lean candidates unexecuted",
+              "dependencies": [
+                "W6-D1",
+                "W6-D1.R3.H7",
+                "W6-D1.R3.H11 #86",
+                "W6-D1.R3.H12 #89"
+              ],
+              "official_status": "no exact registered checker-accepted target or receipt; central worker sole official writer",
+              "next_action": "Establish actual running-coupling bounds for Rao-Blackwellized or block cut scores, including endpoint lift information; raw variance may grow exponentially. Run exact full/scoped Lean on trusted included runner, satisfy review/protection gates; conditional budget still open."
             }
           ]
         }
