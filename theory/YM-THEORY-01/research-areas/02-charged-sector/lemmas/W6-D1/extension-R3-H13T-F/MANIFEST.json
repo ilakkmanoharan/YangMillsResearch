@@ -1,0 +1,33 @@
+{
+  "id": "W6-D1.R3.H13T-F",
+  "status": "finite analytic reduction; three scoped declarations accepted; actual uniform physical Wilson posterior open",
+  "files": {
+    "BATCH_REGISTRATION.json": "85ff49b647f333179512e492513a4121d583f2d210ba657b214d14167b954ad3",
+    "HYPOTHESES.md": "d9791343dd1d5c3f34299e38ef484077d7693b15c0a39b120366f03e266b80ab",
+    "PUBLICATION_RECEIPTS.md": "c7a5915667c017efc63dff375e32725d434de971710af529e9ade69ef9b9f2b6",
+    "R1-SHA256SUMS": "9037fdc0fc6a4cc926d4bc0d72fcbed679f62eaad28a2e32d74cdbed21feec31",
+    "R2-SHA256SUMS": "e02c2900ccf840420a8ba6afaeed695d78fe075c5b2e22465b706b5cbc493c8c",
+    "README.md": "522ed8dee20ce98e8845f9d0501d392584c0040242a4224ba1b67fc376c282b7",
+    "VERIFICATION_MATRIX.md": "fd3609df22a78fe6247a2eb731b334c46aa15c54a26734b0534c00800d3c68ed",
+    "companion/neutral-fiber-VERIFICATION.md": "f2109b2d962061b7b169b610e406c40ff086f3319ef2d53fb1e28a7e3e886bba",
+    "companion/neutral-fiber.md": "6aa8d83a1db47e6546cdb9cfe8d69ec4481f75363accf4bf4df105e69c7bc8a8",
+    "companion/neutral-fiber.pdf": "6fa8089346aad28fe950b5f15545f398da8a9b7130c05de4c328a6ff03f227c2",
+    "companion/posterior-odds-VERIFICATION.md": "ea62872aa53535bb788ac44023fe19fad9424df648e94c2800c05d0855b1f084",
+    "companion/posterior-odds.md": "56da574fcc33933d8a21a913970160c132af6dc30263c82678a121d7e6ee1307",
+    "companion/posterior-odds.pdf": "f6a6300a67ae6f8cd0a31b32d37817e4af79a64d337e5f17da70c0429d9a2404",
+    "evidence/KERNEL_RECEIPT.json": "12ed7677e863c7fe482e59d21a5d90ad90bb26124160130a3c0ae0473f43d78f",
+    "evidence/check.json": "5558c03a6dafed2949b7c18e3c1c0bfc39723e999e904c195e596ad4b2564783",
+    "experiments/check.py": "1d8285c9b8d93621bbb36de53e8551dfe8c34cd844fa19658e1928977a4b81fd",
+    "experiments/render_pdf.py": "cf9ac0f38a0c6def000939ab6e89154f225536ad7d773e9a8562458e3ee8635e",
+    "formal/FiberBudget.lean": "90236311d686447bbf9b371c704b77805e726d7000858229e0a92986f5788cb5",
+    "formal/SHA256SUMS": "1c266e9cb6c78754d78e9163194b3f29b5f1b619dc3de7a7d46d43f931f0c321",
+    "formal/lakefile.toml": "ce17252a13f1c4030dc7c198489b357e2cbde462dae5719701c748ba9bfae6f0",
+    "formal/lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "manuscript.md": "c03396bfe841e9e4480c76c69b1f3cdb7a6ea274ee0facb00bfd34eea9ffb4aa",
+    "pdf/manuscript.pdf": "006d713e1548628d92c5ce971bdd6bc5717822d10a83c1e051ba74004245e474"
+  },
+  "component_prs": [
+    "https://github.com/ilakkmanoharan/YangMillsResearch/pull/109",
+    "https://github.com/ilakkmanoharan/YangMillsResearch/pull/110"
+  ]
+}

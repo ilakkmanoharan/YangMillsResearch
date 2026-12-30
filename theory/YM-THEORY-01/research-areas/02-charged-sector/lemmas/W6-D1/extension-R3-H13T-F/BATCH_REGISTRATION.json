@@ -1,0 +1,33 @@
+{
+  "schema": "lemmapilot.two-level-batch.v2",
+  "research_id": "W6-D1.R3.H13T-F",
+  "predecessor": {
+    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/108",
+    "head": "ca7c249a9c5a10e64e8a621daf2927198c11e411"
+  },
+  "roles": [
+    {
+      "id": "W6-D1.R3.H13T-F.R1",
+      "branch": "component/w6-d1.r3.h13t-f-r1",
+      "paper": "companion/neutral-fiber.pdf",
+      "scope": "finite measurable neutral fiber and no likelihood cost",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/109",
+      "head": "148cacc0f5fc2a8aed812b36fa7e3051cda6db77"
+    },
+    {
+      "id": "W6-D1.R3.H13T-F.R2",
+      "branch": "component/w6-d1.r3.h13t-f-r2",
+      "paper": "companion/posterior-odds.pdf",
+      "scope": "finite exact posterior odds with three checked supporting declarations; abstract obstruction",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/110",
+      "head": "ad0658e1ab2830cdd3d5b4114fab2ec09b2cc7d4"
+    },
+    {
+      "id": "W6-D1.R3.H13T-F",
+      "branch": "batch/w6-d1.r3.h13t-f",
+      "paper": "pdf/manuscript.pdf",
+      "scope": "finite analytic partial result only; physical uniform bound open"
+    }
+  ],
+  "status": "review-only components, integrated parent staged; no official target/delivery"
+}
