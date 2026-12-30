@@ -6799,6 +6799,46 @@
       "source_ref": "850569f58c7d7051b2d680b83744e843f3da4d51",
       "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H12/render.py",
       "blob_sha": "7a83a12ffa8720d1ebd8de272e1616225ffe1cc3"
+    },
+    {
+      "batch": "W6-D1.R3.H13T.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/companion/transfer-lift-VERIFICATION.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "90af70d84534cd17efff2ea67b5daf92b8173bcc",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/companion/transfer-lift-VERIFICATION.md",
+      "blob_sha": "879dbfe785ca4358a355aa0ebe2bcd3d529a3b26"
+    },
+    {
+      "batch": "W6-D1.R3.H13T.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/evidence/cut-score-check.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "90af70d84534cd17efff2ea67b5daf92b8173bcc",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/evidence/cut-score-check.json",
+      "blob_sha": "b197acd5a443c2dae142f68a7cf0caadc8e10e85"
+    },
+    {
+      "batch": "W6-D1.R3.H13T.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/experiments/cut_score_check.py",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "90af70d84534cd17efff2ea67b5daf92b8173bcc",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/experiments/cut_score_check.py",
+      "blob_sha": "a435d7395286603ecbc6fb0f900ba324ec1beb15"
+    },
+    {
+      "batch": "W6-D1.R3.H13T.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/companion/transfer-lift.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "90af70d84534cd17efff2ea67b5daf92b8173bcc",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/companion/transfer-lift.md",
+      "blob_sha": "550ed247fe82bc8bcb9e4896de9710c2c1a90e72"
+    },
+    {
+      "batch": "W6-D1.R3.H13T.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/pdf/transfer-lift.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "90af70d84534cd17efff2ea67b5daf92b8173bcc",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/pdf/transfer-lift.pdf",
+      "blob_sha": "e311cb3ea23d6c4c4d683c2d107c65989f0e84b5"
     }
   ],
   "historical_source_files": [
