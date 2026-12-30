@@ -172,7 +172,7 @@
               ],
               "next_action": "Derive actual staple directional/radial budgets from Wilson twist couplings, controlling initial/residual and same-history terms uniformly in cutoff and volume; run exact pinned scalar helpers only in trusted included runner.",
               "previous_catalog_exact_head": "09c4f265b1cd0e391b1b63d4c9133612962df466",
-              "current_integration_head": "b954e67c08668c74d547ce14e505e87c11f491e8",
+              "current_integration_head": "535ee526659c10f17daaf085a31962d74c19bdf1",
               "previous_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/09c4f265b1cd0e391b1b63d4c9133612962df466/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/evidence/CHECKER_STATUS.md",
               "exact_checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865433",
               "toolchain": "leanprover/lean4:v4.19.0",
@@ -183,7 +183,25 @@
                 "WilsonStapleBudget.equal_radius_cost"
               ],
               "axiom_policy_pass": true,
-              "axiom_inventory_status": "workflow allowlist enforced; direct job log unavailable"
+              "axiom_inventory_status": "workflow allowlist enforced; direct job log unavailable",
+              "manuscript_evidence_revision": {
+                "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/535ee526659c10f17daaf085a31962d74c19bdf1/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/manuscript-v0.2.md",
+                "verification_addendum_pdf": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/535ee526659c10f17daaf085a31962d74c19bdf1/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/pdf/verification-addendum-v0.2.pdf",
+                "version_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/535ee526659c10f17daaf085a31962d74c19bdf1/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/evidence/MANUSCRIPT_V0.2.json",
+                "version": "0.2",
+                "archived_original_pdf_preserved": true
+              },
+              "scilayer_publication": {
+                "status": "published_preprint",
+                "article": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h4-directional-staple-budget",
+                "archived_original_pdf": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h4-directional-staple-budget/Research_Paper.pdf",
+                "verification_addendum_pdf": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h4-directional-staple-budget/Verification_Addendum_v0.2.pdf",
+                "publication_commit": "b304f4ff1df627a204d3632b32964ab8cd74b316",
+                "live_article_verified": true,
+                "peer_review": false
+              },
+              "zenodo_status": "pending — no observed DOI or receipt",
+              "alphaXiv_status": "pending — no observed submission receipt"
             }
           ]
         }
@@ -284,7 +302,7 @@
                 "W6-E1.R1 neutral loss"
               ],
               "next_action": "Prove actual uniform Wilson overlap / Gram assumptions; inspect exact registered targets; run trusted pinned Lean on scoped source only when budget permits.",
-              "current_integration_head": "69619c28fd0b8db349d75ba8f5a25e8ef38e514e",
+              "current_integration_head": "387887fc9f3867bbd8710db0afb0a0f2d9b357ef",
               "current_component_head": "bb3a778f276b20e99793589384a6070ea17ee761",
               "original_archive_heads": {
                 "ilakkmanoharan/YangMillsMassGapLab": "88551db36905aa0c3c3abb9723603c3e495a7157",
@@ -301,7 +319,25 @@
                 "W6E1R2H4.refinedChargedBoundAlgebra"
               ],
               "axiom_policy_pass": true,
-              "axiom_inventory_status": "workflow allowlist enforced; direct job log unavailable"
+              "axiom_inventory_status": "workflow allowlist enforced; direct job log unavailable",
+              "manuscript_evidence_revision": {
+                "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/387887fc9f3867bbd8710db0afb0a0f2d9b357ef/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/manuscript-v0.2.md",
+                "verification_addendum_pdf": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/387887fc9f3867bbd8710db0afb0a0f2d9b357ef/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/pdf/verification-addendum-v0.2.pdf",
+                "version_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/387887fc9f3867bbd8710db0afb0a0f2d9b357ef/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/evidence/MANUSCRIPT_V0.2.json",
+                "version": "0.2",
+                "archived_original_pdf_preserved": true
+              },
+              "scilayer_publication": {
+                "status": "published_preprint",
+                "article": "https://sci-layer.vercel.app/articles/ym-w6-e1-r2-h4-charged-contraction",
+                "archived_original_pdf": "https://sci-layer.vercel.app/papers/ym-w6-e1-r2-h4-charged-contraction/Research_Paper.pdf",
+                "verification_addendum_pdf": "https://sci-layer.vercel.app/papers/ym-w6-e1-r2-h4-charged-contraction/Verification_Addendum_v0.2.pdf",
+                "publication_commit": "b304f4ff1df627a204d3632b32964ab8cd74b316",
+                "live_article_verified": true,
+                "peer_review": false
+              },
+              "zenodo_status": "pending — no observed DOI or receipt",
+              "alphaXiv_status": "pending — no observed submission receipt"
             }
           ]
         }
@@ -410,7 +446,7 @@
                 "W6-54.R2.H1 Wilson physical probe construction"
               ],
               "next_action": "Construct actual centered gauge-invariant probe and uniform overlap/energy budgets. Verify scoped Lean candidate with trusted compatible pin when available.",
-              "current_integration_head": "bc0df26927d2a72a3f970cb1016280c1b54df156",
+              "current_integration_head": "4c18387e0c15b4ffc473704bd715eae11366e07b",
               "previous_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/4dffe1830cbbdf1a9ac7292320e0c42424bab234/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/evidence/CHECKER_STATUS.md",
               "exact_checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865433",
               "toolchain": "leanprover/lean4:v4.19.0",
@@ -420,7 +456,25 @@
                 "W654R2H2.equalityPair"
               ],
               "axiom_policy_pass": true,
-              "axiom_inventory_status": "workflow allowlist enforced; direct job log unavailable"
+              "axiom_inventory_status": "workflow allowlist enforced; direct job log unavailable",
+              "manuscript_evidence_revision": {
+                "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/4c18387e0c15b4ffc473704bd715eae11366e07b/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/manuscript-v0.2.md",
+                "verification_addendum_pdf": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/4c18387e0c15b4ffc473704bd715eae11366e07b/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/pdf/verification-addendum-v0.2.pdf",
+                "version_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/4c18387e0c15b4ffc473704bd715eae11366e07b/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/evidence/MANUSCRIPT_V0.2.json",
+                "version": "0.2",
+                "archived_original_pdf_preserved": true
+              },
+              "scilayer_publication": {
+                "status": "published_preprint",
+                "article": "https://sci-layer.vercel.app/articles/ym-w6-54-r2-h2-sharp-probe",
+                "archived_original_pdf": "https://sci-layer.vercel.app/papers/ym-w6-54-r2-h2-sharp-probe/Research_Paper.pdf",
+                "verification_addendum_pdf": "https://sci-layer.vercel.app/papers/ym-w6-54-r2-h2-sharp-probe/Verification_Addendum_v0.2.pdf",
+                "publication_commit": "b304f4ff1df627a204d3632b32964ab8cd74b316",
+                "live_article_verified": true,
+                "peer_review": false
+              },
+              "zenodo_status": "pending — no observed DOI or receipt",
+              "alphaXiv_status": "pending — no observed submission receipt"
             }
           ]
         }
@@ -525,7 +579,7 @@
                 "W6-55 #9 predecessor still open"
               ],
               "next_action": "Formalize analytic uniqueness and one-field local density at exact registered compatible pin if eligible; actual H1 local contraction and W6-55.R3.H1 reconstruction remain open.",
-              "current_integration_head": "4fdf4eb8d0dba0c92ab5faaa963e2e28b6ca971d",
+              "current_integration_head": "e10d90002657899705a26971f028ad93ae1e16de",
               "previous_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d7f62d43b58b9a3a0c192639cfcf14475bc00211/theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/evidence/CHECKER_STATUS.md",
               "exact_checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865019",
               "toolchain": "leanprover/lean4:v4.33.1",
@@ -535,7 +589,25 @@
                 "W655R3H2.propagateRectangle"
               ],
               "axiom_policy_pass": true,
-              "axiom_inventory_status": "workflow allowlist enforced; direct job log unavailable"
+              "axiom_inventory_status": "workflow allowlist enforced; direct job log unavailable",
+              "manuscript_evidence_revision": {
+                "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/e10d90002657899705a26971f028ad93ae1e16de/theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/manuscript-v0.2.md",
+                "verification_addendum_pdf": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/e10d90002657899705a26971f028ad93ae1e16de/theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/pdf/verification-addendum-v0.2.pdf",
+                "version_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/e10d90002657899705a26971f028ad93ae1e16de/theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/evidence/MANUSCRIPT_V0.2.json",
+                "version": "0.2",
+                "archived_original_pdf_preserved": true
+              },
+              "scilayer_publication": {
+                "status": "published_preprint",
+                "article": "https://sci-layer.vercel.app/articles/ym-w6-55-r3-h2-local-density",
+                "archived_original_pdf": "https://sci-layer.vercel.app/papers/ym-w6-55-r3-h2-local-density/Research_Paper.pdf",
+                "verification_addendum_pdf": "https://sci-layer.vercel.app/papers/ym-w6-55-r3-h2-local-density/Verification_Addendum_v0.2.pdf",
+                "publication_commit": "b304f4ff1df627a204d3632b32964ab8cd74b316",
+                "live_article_verified": true,
+                "peer_review": false
+              },
+              "zenodo_status": "pending — no observed DOI or receipt",
+              "alphaXiv_status": "pending — no observed submission receipt"
             }
           ]
         }
@@ -555,5 +627,15 @@
     "passed": 8,
     "physical_hypotheses_remaining": "all four OPEN",
     "external_receipts_created": 0
+  },
+  "latest_w6_publication_receipt": {
+    "venue": "SciLayer",
+    "status": "four live preprint pages verified",
+    "publication_commit": "b304f4ff1df627a204d3632b32964ab8cd74b316",
+    "date": "2026-12-29",
+    "receipt": "registers/publication-receipts/2026-12-29-W6-SciLayer.json",
+    "zenodo": "pending",
+    "alphaXiv": "pending",
+    "official_upstream": "no exact matching eligible target demonstrated"
   }
 }
