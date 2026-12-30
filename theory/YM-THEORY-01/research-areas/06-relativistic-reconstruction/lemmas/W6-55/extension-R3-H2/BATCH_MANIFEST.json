@@ -37,10 +37,11 @@
         "sha256": "a6991bb7d01c6ebd38a5e157f6302faa286166791516359af3852bd63389630a"
       },
       "verification": {
-        "verdict": "not_run",
+        "verdict": "pass",
         "statement_match": false,
-        "axiom_policy_pass": null,
-        "scope": "scalar time-choice and conditional rectangle propagation only"
+        "axiom_policy_pass": true,
+        "scope": "scalar time-choice and conditional rectangle propagation only",
+        "receipt": "evidence/KERNEL_RECEIPT_2026-12-29.json"
       },
       "supporting_material": {
         "kind": "modular proof appendix, same canonical paper ID; not a second publication",
@@ -122,5 +123,21 @@
     "mathlib_upstream_lock_blob": "1a4cd1dbe61cb8ca3779d972a6ffcd415ce50c52",
     "status": "pinned configuration prepared; not executed; not official checker pin",
     "command": "lake env lean lean/LocalDensity.lean"
+  },
+  "scoped_kernel_receipt": {
+    "path": "evidence/KERNEL_RECEIPT_2026-12-29.json",
+    "tested_pr_head": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+    "run": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920",
+    "job": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865019",
+    "source_blob": "f64d90242003a41e0f063addf31d22c6b9742f11",
+    "declarations": [
+      "W655R3H2.futureTimeChoice",
+      "W655R3H2.propagateRectangle"
+    ],
+    "verdict": "success",
+    "axiom_policy_pass": true,
+    "full_hypothesis_formalized": false,
+    "exact_axiom_inventory": "direct log fetch unavailable; checked allowlist enforced in successful job",
+    "immutable_archived_papers": "original v0.1 PDFs and sources retained; this receipt supplements them"
   }
 }
