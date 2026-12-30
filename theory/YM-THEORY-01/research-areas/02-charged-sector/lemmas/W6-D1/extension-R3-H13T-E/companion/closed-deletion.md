@@ -1,12 +1,14 @@
 ---
 title: "R1: Closed-edge deletion and a nontrivial cocycle surface"
-author: "Ilakkuvaselvi Manoharan (independent researcher); substantial AI-assisted derivation and writing"
+author: "Ilakkuvaselvi Manoharan (Independent Researcher, Naperville, Illinois, USA; ORCID 0009-0008-8073-5416)"
 date: "29 December 2026 Central; v0.1"
 geometry: margin=0.85in
 fontsize: 11pt
 ---
 
 **Component of W6-D1.R3.H13T-E.** Parent integrates once. Independent review pending.
+
+**Review PR:** [#106](https://github.com/ilakkmanoharan/YangMillsResearch/pull/106); [parent integration #108](https://github.com/ilakkmanoharan/YangMillsResearch/pull/108), [R1 #106](https://github.com/ilakkmanoharan/YangMillsResearch/pull/106), [R2 #107](https://github.com/ilakkmanoharan/YangMillsResearch/pull/107).
 
 ## Abstract
 

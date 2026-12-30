@@ -1,11 +1,34 @@
 {
- "schema":"lemmapilot.two-level-batch.v2",
- "research_id":"W6-D1.R3.H13T-E",
- "task_id":"task1.1.1.1",
- "predecessor":{"pr":"https://github.com/ilakkmanoharan/YangMillsResearch/pull/105","head":"021c5e10edf4b7bf64bd1a6837d0387d6ea0c62b"},
- "roles":[{"id":"W6-D1.R3.H13T-E.R1","branch":"component/w6-d1.r3.h13t-e-r1","paper":"pdf/closed-deletion.pdf","scope":"actual closed-set deletion, connected witness"},
- {"id":"W6-D1.R3.H13T-E.R2","branch":"component/w6-d1.r3.h13t-e-r2","paper":"pdf/parity-obstruction.pdf","scope":"connected bound, parity alternative"},
- {"id":"W6-D1.R3.H13T-E","branch":"batch/w6-d1.r3.h13t-e","paper":"pdf/manuscript.pdf","scope":"integrated finite analytic obstruction, scoped kernel checks"}],
- "status":"partial-verified review batch; physical likelihood and geometric/Haar formalization open",
- "publication_status":"no official or external receipt yet"
+  "schema": "lemmapilot.two-level-batch.v2",
+  "research_id": "W6-D1.R3.H13T-E",
+  "task_id": "task1.1.1.1",
+  "predecessor": {
+    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/105",
+    "head": "021c5e10edf4b7bf64bd1a6837d0387d6ea0c62b"
+  },
+  "roles": [
+    {
+      "id": "W6-D1.R3.H13T-E.R1",
+      "branch": "component/w6-d1.r3.h13t-e-r1",
+      "paper": "pdf/closed-deletion.pdf",
+      "scope": "actual closed-set deletion, connected witness",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/106"
+    },
+    {
+      "id": "W6-D1.R3.H13T-E.R2",
+      "branch": "component/w6-d1.r3.h13t-e-r2",
+      "paper": "pdf/parity-obstruction.pdf",
+      "scope": "connected bound, parity alternative",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/107"
+    },
+    {
+      "id": "W6-D1.R3.H13T-E",
+      "branch": "batch/w6-d1.r3.h13t-e",
+      "paper": "pdf/manuscript.pdf",
+      "scope": "integrated finite analytic obstruction, scoped kernel checks",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/108"
+    }
+  ],
+  "status": "partial-verified review batch; physical likelihood and geometric/Haar formalization open",
+  "publication_status": "no official or external receipt yet"
 }
