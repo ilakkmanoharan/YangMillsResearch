@@ -1,0 +1,11 @@
+# H13T R2 per-hypothesis verification map (standalone component)
+
+Source paper: theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/companion/cut-variance.md; canonical immutable packet c561f51bae6d8d0d81010fdc6a4ee83da779921a. Candidate formal/CutScoreBudget.lean Git blob fb7e5567cad91913e3b13d13a6cab0bfb7880ff4; Lean v4.19.0, Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b. Component source 62231bb6597ab5a1fe8fce9caa7333de67bb94b3. No Lean/Lake available; trusted runner and per-declaration axiom result UNOBSERVED.
+
+## W6-D1.R3.H13T.R2.H1
+Statement: For a stationary finite ground-state Wilson slab and spatial center involution, each cut score has unit mean, identical endpoint conditional expectation and unit mixed first moments for distinct cuts. Consequently chi-square <= v_g/b and the center mixture has the p=1 inverse moment bound. Dependencies: R1 endpoint lift, normalized Haar-preserving transformations, conditional Jensen, finite group symmetry. Analytic conditional proof in companion; exact rational transfer analog 10,912 paths, 124 mixed moments, 480 endpoint/cut equalities; not SU(2) simulation. Candidate WilsonCutScoreBudget.average_bound only transfers a scalar inequality after projection and variance identity are supplied; half_mixture_square only scalar two-component algebra. Neither proves Haar, mixed moments, chi-square or full H1. Full Lean OPEN. Next: trusted pinned compile and individual axiom print, then formalize pushforwards/covariance/Jensen and finite group mixture.
+
+## W6-D1.R3.H13T.R2.H2
+Statement: The finite strip variance satisfies exp(2 beta sum E t_e)-1 <= v_g <= exp(2 beta d_g)-1; actual uniform running-coupling sup_a v_g(a)/b(a) is OPEN. Dependencies: R2.H1 and cut involution, score inversion and Jensen. Analytic bounds only; actual continuum uniformity unresolved. Neither scalar declaration proves H2 or its scaling. Next: derive actual Rao-Blackwellized or block score moment while retaining full endpoint, then formalize. W6-D1 stronger conditional likelihood budget and continuum theorem remain OPEN.
+
+This standalone review map is outside the immutable packet to preserve all 22 archived canonical bytes; parent integration includes the same review map. No independent review or external receipt asserted.
