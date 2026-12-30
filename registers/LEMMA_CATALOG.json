@@ -1474,6 +1474,22 @@
         "W6-D1.R3.H13T-F #111"
       ],
       "review_only": true,
+      "kernel_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/113"
+    },
+    {
+      "id": "W6-D1.R3.H13T-G.R3",
+      "title": "Actual SU(2) Wilson posterior screening on a spatial circle",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/circle-wilson.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "c5fc158134ef97147ae1089873d8240505b3397c",
+      "status": "analytic genuine 1+1D SU(2) circle uniform weak-coupling criterion; numerical reduced-model diagnostics; full Haar/Bessel proof not Lean checked, interacting 3+1D OPEN",
+      "dependencies": [
+        "W6-D1.R3.H13T-F #111"
+      ],
+      "review_only": true,
       "kernel_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028"
     }
   ]
