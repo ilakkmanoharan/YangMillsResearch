@@ -1,0 +1,43 @@
+{
+  "schema": "lemmapilot.publication-receipt.v1",
+  "date": "2026-12-29 Central",
+  "venue": "SciLayer",
+  "publication_commit": "84d87a44de53e812b678675155d363ecc4999bbe",
+  "vercel_status": "success",
+  "catalog_and_classification_commit": "bb69d92f660a53dd3ec5daa09cd8520f04c3d1df",
+  "public_article_pages_verified": 2,
+  "records": [
+    {
+      "id": "W6-D1.R3.H13T-D",
+      "article": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-d-winding-bond-screening",
+      "pdf": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-d-winding-bond-screening/Research_Paper.pdf",
+      "source_head": "021c5e10edf4b7bf64bd1a6837d0387d6ea0c62b",
+      "source_pdf_blob": "8a564dfd91913a0054e3452c5d8e2e9ba2d75bfb",
+      "pr": 105,
+      "publication_status": "published_preprint",
+      "article_page_verified": true,
+      "pdf_git_blob_verified": true,
+      "observed": "Live SciLayer published preprint, exact title and original PDF link; source and destination PDF Git blobs match; live PDF download not separately tested",
+      "independent_peer_review": false,
+      "official_upstream_status": "no exact eligible target confirmed",
+      "zenodo_status": "not deposited — manuscript-specific verifiable human research eligibility not established",
+      "alphaXiv_status": "not submitted; unrelated UQSD-00 draft previously preserved; reconcile independently if eligible"
+    },
+    {
+      "id": "W6-D1.R3.H13T-E",
+      "article": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-e-common-mass-obstruction",
+      "pdf": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-e-common-mass-obstruction/Research_Paper.pdf",
+      "source_head": "6066e96a19ff6a7a3c578d02c7b2c5a399ddcea0",
+      "source_pdf_blob": "35daded790db3bd991cd64c3db7502b67e220aa2",
+      "pr": 108,
+      "publication_status": "published_preprint",
+      "article_page_verified": true,
+      "pdf_git_blob_verified": true,
+      "observed": "Live SciLayer published preprint, exact title and original PDF link; source and destination PDF Git blobs match; live PDF download not separately tested",
+      "independent_peer_review": false,
+      "official_upstream_status": "no exact eligible target confirmed",
+      "zenodo_status": "not deposited — manuscript-specific verifiable human research eligibility not established",
+      "alphaXiv_status": "not submitted; unrelated UQSD-00 draft previously preserved; reconcile independently if eligible"
+    }
+  ]
+}
