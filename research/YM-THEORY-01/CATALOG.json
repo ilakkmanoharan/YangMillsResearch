@@ -693,6 +693,35 @@
               "receipt": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/receipts/r01.json",
               "official_status": "Not submitted; no verified eligible exact proof target",
               "next_action": "Formalize Haar cap and prove actual favorable-pair geometry/full quotient matching; do not submit unverified proof."
+            },
+            {
+              "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01.H01",
+              "status": "Conditional sweep hypothesis; finite analytic obstruction, actual neutral realization and cutoff-uniform hazard open; no Lean kernel or axiom verdict",
+              "statement": "Conditional sweep hazard and separated-staple obstruction",
+              "source_commit": "7ae99df38a4bb85af1742d131491b2b05e3d7511",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7ae99df38a4bb85af1742d131491b2b05e3d7511/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/pdf/r01.h01.pdf",
+              "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7ae99df38a4bb85af1742d131491b2b05e3d7511/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/papers/r01.h01.md",
+              "component_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/148",
+              "dependencies": [
+                "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+                "W6-D1.R3.H13T-I-LOCAL-OCCUPATION.R02.H01"
+              ],
+              "pinned_dependencies": [
+                {
+                  "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/147",
+                  "head": "cd4fcf01af8ee4473fdb4a1789768b5bbdfbc6c9"
+                },
+                {
+                  "id": "W6-D1.R3.H13T-I-LOCAL-OCCUPATION.R02.H01",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/146",
+                  "head": "944a56b021ce7c7811638a52d70febfa2610bebb"
+                }
+              ],
+              "evidence": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/24e277bce0d7f8a160d2561cc008ecddb9c6a9da/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/evidence/quadrature-rerun.json",
+              "receipt": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/receipts/r01.h01.json",
+              "official_status": "Not submitted; no verified eligible exact proof target",
+              "next_action": "Derive measurable favorable-pair histories and full quotient matching with cutoff-uniform accumulated hazard; no formal proof or submission."
             }
           ]
         }
