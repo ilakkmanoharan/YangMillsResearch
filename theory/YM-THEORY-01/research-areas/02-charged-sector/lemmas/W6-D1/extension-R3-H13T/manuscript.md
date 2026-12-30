@@ -5,7 +5,7 @@ date: "29 December 2026"
 geometry: margin=0.9in
 fontsize: 11pt
 ---
-**Research ID: W6-D1.R3.H13-v0.1.** Finite-cutoff analytic theorem and conditional continuum criterion. Not a mass-gap proof, an independently reviewed preprint, or a Lean-accepted full theorem.
+**Research ID: W6-D1.R3.H13T-v0.1.** Finite-cutoff analytic theorem and conditional continuum criterion. Not a mass-gap proof, an independently reviewed preprint, or a Lean-accepted full theorem.
 
 ## Abstract
 

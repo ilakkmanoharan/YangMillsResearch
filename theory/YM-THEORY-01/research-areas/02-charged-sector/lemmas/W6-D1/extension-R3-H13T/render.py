@@ -26,7 +26,7 @@ def render(src,dst,tmp):
     _,m,content=raw.split('---',2)
     t=re.search(r'^title: "(.*)"$',m,re.M)[1]
     a=re.search(r'^author: "(.*)"$',m,re.M)[1]
-    story=[Paragraph(html.escape(t),title),Paragraph(html.escape(a)+'<br/>29 December 2026 | W6-D1.R3.H13',meta)]
+    story=[Paragraph(html.escape(t),title),Paragraph(html.escape(a)+'<br/>29 December 2026 | W6-D1.R3.H13T',meta)]
     def mathpic(s,inline):
         s=' '.join(s.split())
         s=re.sub(r'\\le(?![a-zA-Z])',r'\\leq',s)
@@ -66,7 +66,7 @@ def render(src,dst,tmp):
     def footer(canvas, doc):
         canvas.setStrokeColor(colors.HexColor('#B6C1CC'));canvas.line(55,43,557,43)
         canvas.setFont('Serif',8);canvas.setFillColor(colors.HexColor('#46566b'))
-        canvas.drawString(55,30,'W6-D1.R3.H13 | finite analytic result | review pending')
+        canvas.drawString(55,30,'W6-D1.R3.H13T | finite analytic result | review pending')
         canvas.drawRightString(557,30,str(doc.page))
     SimpleDocTemplate(str(dst),pagesize=letter,rightMargin=55,leftMargin=55,topMargin=50,bottomMargin=54,title=t,author=a).build(story,onFirstPage=footer,onLaterPages=footer)
 with TemporaryDirectory() as t:
