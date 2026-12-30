@@ -50,10 +50,11 @@
         "sha256": "415974d5aebbf2a624bafed015becd52d43319874e66c01c2a000621c7e08b6e"
       },
       "verification": {
-        "verdict": "not_run",
+        "verdict": "pass",
         "statement_match": false,
-        "axiom_policy_pass": null,
-        "scope": "scalar implication only"
+        "axiom_policy_pass": true,
+        "scope": "scalar implication only",
+        "receipt": "evidence/KERNEL_RECEIPT_2026-12-29.json"
       }
     }
   ],
@@ -96,5 +97,20 @@
       "sha256": "d80bc124a779f8c5931bb64e06ca59c8bd1dc6a0e3b7f822928ad11bf6ded56b"
     }
   ],
-  "official_receipt": null
+  "official_receipt": null,
+  "scoped_kernel_receipt": {
+    "path": "evidence/KERNEL_RECEIPT_2026-12-29.json",
+    "tested_pr_head": "6615b7f4a1d24df3a1d1b1c839ad3c0c35994689",
+    "run": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920",
+    "job": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865433",
+    "source_blob": "84e716283cad2966e557cd8896dcdf3de3e6ba49",
+    "declarations": [
+      "W6E1R2H4.refinedChargedBoundAlgebra"
+    ],
+    "verdict": "success",
+    "axiom_policy_pass": true,
+    "full_hypothesis_formalized": false,
+    "exact_axiom_inventory": "direct log fetch unavailable; checked allowlist enforced in successful job",
+    "immutable_archived_papers": "original v0.1 PDFs and sources retained; this receipt supplements them"
+  }
 }
