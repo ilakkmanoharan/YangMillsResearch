@@ -1,0 +1,253 @@
+{
+  "schema": "research-observability.v1",
+  "family": "YM",
+  "observed_at": "2026-12-30T19:38:25.275Z",
+  "coverage_complete": false,
+  "nodes": [
+    {
+      "kind": "theory",
+      "id": "YM-THEORY-01",
+      "parent": null,
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "objective",
+      "id": "W6-D1",
+      "parent": "YM-THEORY-01",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "reduction",
+      "id": "W6-D1.R1",
+      "parent": "W6-D1",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "W6-D1.R1.H1",
+      "parent": "W6-D1.R1",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "W6-D1.R1.H2",
+      "parent": "W6-D1.R1",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "reduction",
+      "id": "W6-D1.R2",
+      "parent": "W6-D1",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "W6-D1.R2.H3",
+      "parent": "W6-D1.R2",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "reduction",
+      "id": "W6-D1.R3",
+      "parent": "W6-D1",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "W6-D1.R3.H4",
+      "parent": "W6-D1.R3",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "objective",
+      "id": "W6-E1",
+      "parent": "YM-THEORY-01",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "reduction",
+      "id": "W6-E1.R1",
+      "parent": "W6-E1",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "W6-E1.R1.H1",
+      "parent": "W6-E1.R1",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "W6-E1.R1.H2",
+      "parent": "W6-E1.R1",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "reduction",
+      "id": "W6-E1.R2",
+      "parent": "W6-E1",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "W6-E1.R2.H4",
+      "parent": "W6-E1.R2",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "objective",
+      "id": "W6-54",
+      "parent": "YM-THEORY-01",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "reduction",
+      "id": "W6-54.R1",
+      "parent": "W6-54",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "W6-54.R1.H1",
+      "parent": "W6-54.R1",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "W6-54.R1.H2",
+      "parent": "W6-54.R1",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "reduction",
+      "id": "W6-54.R2",
+      "parent": "W6-54",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "W6-54.R2.H2",
+      "parent": "W6-54.R2",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "objective",
+      "id": "W6-55",
+      "parent": "YM-THEORY-01",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "reduction",
+      "id": "W6-55.R1",
+      "parent": "W6-55",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "W6-55.R1.H1",
+      "parent": "W6-55.R1",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "W6-55.R1.H2",
+      "parent": "W6-55.R1",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "reduction",
+      "id": "W6-55.R3",
+      "parent": "W6-55",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "W6-55.R3.H2",
+      "parent": "W6-55.R3",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/aaa7d509935270d21222f8e0b900c46f75ecff11/research/YM-THEORY-01/CATALOG.json",
+      "visibility": "public"
+    }
+  ],
+  "repositories": [
+    {
+      "role": "book",
+      "pr_total": 152,
+      "pr_open": 149,
+      "pr_closed": 3,
+      "search_incomplete": false,
+      "source_head": "aaa7d509935270d21222f8e0b900c46f75ecff11",
+      "workflow_runs_total": 82,
+      "latest_run": {
+        "name": "W6 congestion and occupation exact scoped Lean audit",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52734899966",
+        "updated_at": "2026-12-30T10:55:12Z"
+      },
+      "worker_enabled": null
+    }
+  ],
+  "history_metrics": {
+    "historical_paper_ids": 47,
+    "numbered_reduction_occurrences": 185,
+    "hypothesis_occurrences": 434,
+    "exact_checked_declaration_source_pairs": 48,
+    "scope": "Historical archived register + W6 receipt; counts are occurrences and restricted checked declarations, not full proven hypotheses; not added to deduplicated live counts. Sources: YangMillsResearch registers/LEMMA_CATALOG.json, HISTORICAL_EXACT_AUDIT.json and verification-receipts/2026-12-29-W6-kernel-audit.json."
+  },
+  "automations": [],
+  "role": "book",
+  "visibility": "public"
+}
