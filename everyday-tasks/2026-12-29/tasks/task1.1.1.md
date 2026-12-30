@@ -4,13 +4,13 @@ Area: W6-D1
 
 Priority: 98/100 — Directly tests whether the actual extreme row log-range is viable along running cutoffs.
 
-Status: **ready** | First seen: 2026-12-29
+Status: **running** | First seen: 2026-12-29
 
 Parent: task1.1
 
 Dependencies: none
 
-Scheduled: {'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'}
+Scheduled: {'at': '2026-12-30T04:37:46Z', 'kind': 'claimed', 'worker': 'hourly-20261230T043746Z-b3d81d17'}
 
 ## Theory
 

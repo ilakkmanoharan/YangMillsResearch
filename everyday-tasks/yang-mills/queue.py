@@ -189,6 +189,8 @@ def task_md(n):
     lines+=["## Next decisive mathematical objectives",", ".join(n["children"]) or "None yet; derive after substantive work.",
         "Related existing objectives: "+(", ".join(n["related"]) or "none"),"## Batch PR, paper, checker and routing evidence",
         "    "+dump({"batch":n["batch"],"verification":n["verification"]}).strip().replace("\n","\n    ")]
+    if n.get("scoped_receipts"):
+        lines+=["## Subsequent scoped evidence (does not promote task status)", "    "+dump(n["scoped_receipts"]).strip().replace("\n","\n    ")]
     return "\n\n".join(lines)+"\n"
 
 def snapshot_md(s):
@@ -226,6 +228,12 @@ def save(root,g,old):
             if not p.exists(): write(p,data)
     for i,n in g["nodes"].items(): write(base/n["first_seen"]/"tasks"/(i+".md"),task_md(n))
     write(base/"yang-mills/MAP.md",map_md(g));write(graph,dump(g))
+    # Generate the master on every mutation; graph is the authoritative state.
+    # Import lazily so this module remains usable by dispatcher and tests.
+    import importlib.util
+    spec=importlib.util.spec_from_file_location("ym_dispatcher",Path(__file__).with_name("dispatcher.py"))
+    disp=importlib.util.module_from_spec(spec);spec.loader.exec_module(disp)
+    disp.persist(root,g,dt.datetime.now(dt.timezone.utc).isoformat())
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)

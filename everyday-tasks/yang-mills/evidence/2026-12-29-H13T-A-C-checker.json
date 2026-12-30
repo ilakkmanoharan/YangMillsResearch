@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-29 America/Chicago",
+  "audit_commit": "e717993e928b3d88224c9adc9c3a0bdd1880f62a",
+  "run_id": 52679620267,
+  "job_id": 163030280526,
+  "run_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52679620267",
+  "job_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52679620267/job/163030280526",
+  "conclusion": "success",
+  "source_hashes_verified": true,
+  "lean": "4.19.0 (6caaee842e94)",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "source_pins": [
+    {
+      "n": 101,
+      "head": "23bd11d3273d3aa164cc2d58efa62e78361142b2",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-C/formal/EndpointLog.lean",
+      "blob": "0f34083fc887c491a6b0cc170cf6c48b1a9cc3d1"
+    },
+    {
+      "n": 100,
+      "head": "928c35690de9c0787d68079692cd045bbe140b1d",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-C/formal/EndpointLog.lean",
+      "blob": "0f34083fc887c491a6b0cc170cf6c48b1a9cc3d1"
+    },
+    {
+      "n": 95,
+      "head": "1c1326ac7609de862a168b519f5aa7e5a01b4aab",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/formal/BlockBudget.lean",
+      "blob": "83db31966d93b7b3872dd6c3a67f46fcde4712a1"
+    },
+    {
+      "n": 94,
+      "head": "5a08318435ede30fe357d28b25745d877eb386fb",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/formal/BlockBudget.lean",
+      "blob": "83db31966d93b7b3872dd6c3a67f46fcde4712a1"
+    },
+    {
+      "n": 93,
+      "head": "c4e629da6eaa397c9d232293ad0efdcab00b16cd",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/formal/BlockBudget.lean",
+      "blob": "83db31966d93b7b3872dd6c3a67f46fcde4712a1"
+    }
+  ],
+  "declarations": [
+    {
+      "name": "H13TA.equalBlockBudget",
+      "scope": "positive real block divisor",
+      "verdict": "pass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "H13TA.coarseBudgetScalar",
+      "scope": "scalar real logarithm monotonicity",
+      "verdict": "pass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WilsonEndpoint.reciprocal_log_gap",
+      "scope": "scalar reciprocal log ratio identity",
+      "verdict": "pass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "source_sha256": {
+    "BlockBudget": "d6e4e1d6dbd6b988cbf513eeb126687464e995e6523bac8888140280683c0b6e",
+    "EndpointLog": "04a560e8b41ffc272c82f330ea5bdd7ff6693750f589945c9b3406e937998427"
+  },
+  "no_sorry_admit": true,
+  "axiom_policy_pass": true,
+  "limitations": "Actual finite Wilson disintegration, spin geometry, Haar free-energy and essential row oscillation mathematical declarations are not formalized by these scalar helpers. Physical W6 running-coupling budgets remain open. No new external receipt or official acceptance. Existing PR heads remain unmodified; the exact proof source bytes matched.",
+  "receipt_kind": "verification addendum, not separate mathematical publication",
+  "primary_receipt_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/102",
+  "primary_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/5e13faa7f5dc774dae8497636ac689cc91f77cb6/registers/verification-receipts/2026-12-29-W6-H13T-A-C-kernel-audit.json",
+  "verification_addenda": [
+    "https://github.com/ilakkmanoharan/YangMillsResearch/blob/5e13faa7f5dc774dae8497636ac689cc91f77cb6/research/YM-THEORY-01/verification-addenda/2026-12-29-H13T-A-C/H13T-A-verification-addendum-v0.2.pdf",
+    "https://github.com/ilakkmanoharan/YangMillsResearch/blob/5e13faa7f5dc774dae8497636ac689cc91f77cb6/research/YM-THEORY-01/verification-addenda/2026-12-29-H13T-A-C/H13T-C-verification-addendum-v0.2.pdf"
+  ]
+}

@@ -10,7 +10,7 @@ Parent: task1
 
 Dependencies: none
 
-Scheduled: {'kind': 'awaiting prerequisites', 'at': '2026-12-30T03:48:30Z'}
+Scheduled: {'at': '2026-12-30T03:48:30Z', 'kind': 'awaiting prerequisites'}
 
 ## Theory
 
@@ -78,3 +78,17 @@ Related existing objectives: none
         "verdict": "not-run"
       }
     }
+
+## Subsequent scoped evidence (does not promote task status)
+
+    [
+      {
+        "evidence_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52679620267/job/163030280526",
+        "observed_at": "2026-12-29T22:42:18-06:00",
+        "paper_addendum": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/5e13faa7f5dc774dae8497636ac689cc91f77cb6/research/YM-THEORY-01/verification-addenda/2026-12-29-H13T-A-C/H13T-C-verification-addendum-v0.2.pdf",
+        "receipt_id": "W6-H13T-A-C-52679620267-WilsonEndpoint",
+        "receipt_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/102",
+        "result": "Actual kernel success and exact source SHA256 verified with allowed propext, Classical.choice, Quot.sound. Existing PRs #99–101 updated, verification addendum and evidence PR #102.",
+        "scope": "Only WilsonEndpoint.reciprocal_log_gap in identical #100/#101 EndpointLog.lean; full H13T-C geometry/Haar/essential oscillation unformalized; task1.1 waiting children."
+      }
+    ]
