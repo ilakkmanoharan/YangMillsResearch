@@ -35,7 +35,7 @@ jobs:
           if grep -iE 'declaration uses.*sorry|sorryAx' lean.log; then exit 1; fi
           python3 - <<'PY'
           import re
-          expected = {'WilsonBoundaryCrossRatio.'+s for s in ['twist_double','finite_cross_ratio_minorization','weighted_square','finite_stationary_L2','centered_action','finite_centered_contraction']}
+          expected = {'WilsonBoundaryCrossRatio.'+s for s in ['twist_double','finite_cross_ratio_minorization','weighted_square','finite_stationary_L2','centered_action','finite_centered_contraction','normalized_residual','finite_cross_ratio_L2']}
           lines = [line.strip() for line in open('lean.log') if 'depends on axioms:' in line or 'does not depend on any axioms' in line]
           observed=set()
           for line in lines:

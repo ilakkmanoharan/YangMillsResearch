@@ -134,10 +134,67 @@ theorem finite_centered_contraction {ι : Type*} (s : Finset ι)
       ring
     _ ≤ _ := mul_le_mul_of_nonneg_left (finite_stationary_L2 s w R f hw hR hrow hcol) (sq_nonneg _)
 
+/-- Exact normalization of the residual obtained by removing a constant density. -/
+theorem normalized_residual {ι : Type*} (s : Finset ι) (w k : ι → ℝ)
+    (c : ℝ) (hc : c < 1) (hmass : ∑ j ∈ s, w j = 1)
+    (hrow : ∑ j ∈ s, w j*k j = 1) :
+    (∑ j ∈ s, w j*((k j-c)/(1-c))) = 1 := by
+  have hd : 1-c ≠ 0 := ne_of_gt (sub_pos.mpr hc)
+  calc
+    (∑ j ∈ s, w j*((k j-c)/(1-c))) =
+        (∑ j ∈ s, w j*(k j-c))/(1-c) := by
+      rw [Finset.sum_div]
+      apply Finset.sum_congr rfl
+      intro j hj
+      ring
+    _ = ((∑ j ∈ s, w j*k j)-c*(∑ j ∈ s, w j))/(1-c) := by
+      rw [Finset.mul_sum, ← Finset.sum_sub_distrib]
+      congr 1
+      apply Finset.sum_congr rfl
+      intro j hj
+      ring
+    _ = 1 := by rw [hrow, hmass, mul_one, div_self hd]
+
+/-- End-to-end finite stationary weighted cross-ratio-to-centered-L2
+    theorem, constructing and normalizing the residual inside the proof. -/
+theorem finite_cross_ratio_L2 {ι : Type*} (s : Finset ι)
+    (w f : ι → ℝ) (K : ι → ι → ℝ) (c : ℝ)
+    (hc : c < 1) (hw : ∀ i ∈ s, 0 ≤ w i)
+    (hmass : ∑ i ∈ s, w i = 1)
+    (hrow : ∀ i ∈ s, ∑ j ∈ s, w j*K i j = 1)
+    (hcol : ∀ j ∈ s, ∑ i ∈ s, w i*K i j = 1)
+    (hcross : ∀ i ∈ s, ∀ i' ∈ s, ∀ j ∈ s, ∀ j' ∈ s,
+      c * K i j' * K i' j ≤ K i j * K i' j')
+    (hcenter : ∑ j ∈ s, w j*f j = 0) :
+    (∑ i ∈ s, w i * (∑ j ∈ s, w j*K i j*f j)^2) ≤
+      (1-c)^2 * (∑ j ∈ s, w j*(f j)^2) := by
+  let R := fun i j => (K i j-c)/(1-c)
+  have hmin : ∀ i ∈ s, ∀ j ∈ s, c ≤ K i j := by
+    intro i hi j hj
+    exact finite_cross_ratio_minorization s s w w K c hw hw hmass hrow hcol hcross i hi j hj
+  have hR : ∀ i ∈ s, ∀ j ∈ s, 0 ≤ R i j := by
+    intro i hi j hj
+    exact div_nonneg (sub_nonneg.mpr (hmin i hi j hj)) (sub_nonneg.mpr hc.le)
+  have hr : ∀ i ∈ s, ∑ j ∈ s, w j*R i j = 1 := by
+    intro i hi
+    exact normalized_residual s w (K i) c hc hmass (hrow i hi)
+  have hcolR : ∀ j ∈ s, ∑ i ∈ s, w i*R i j = 1 := by
+    intro j hj
+    exact normalized_residual s w (fun i => K i j) c hc hmass (hcol j hj)
+  have hK : ∀ i ∈ s, ∀ j ∈ s, K i j = c+(1-c)*R i j := by
+    intro i hi j hj
+    dsimp [R]
+    have hd : 1-c ≠ 0 := ne_of_gt (sub_pos.mpr hc)
+    field_simp [hd]
+    <;> ring
+  exact finite_centered_contraction s w f K R c hw hR hr hcolR hK hcenter
+
 #print axioms twist_double
 #print axioms finite_cross_ratio_minorization
 #print axioms weighted_square
 #print axioms finite_stationary_L2
 #print axioms centered_action
 #print axioms finite_centered_contraction
+#print axioms normalized_residual
+#print axioms finite_cross_ratio_L2
 end WilsonBoundaryCrossRatio
