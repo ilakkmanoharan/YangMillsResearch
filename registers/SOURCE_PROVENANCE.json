@@ -7339,6 +7339,33 @@
       "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/render.sh",
       "blob_sha": "6a0e7a3c10e65d2c8d4bb79bce050c5014717837",
       "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R2",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/defect-interpolation-VERIFICATION.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d22d9cf502b4654127589ecee875f67254e9f466",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/defect-interpolation-VERIFICATION.md",
+      "blob_sha": "b11fd12fda92dade74896639c927c94008413642",
+      "status": "finite actual Wilson half-defect bridge identity and projected covariance criterion; scalar contrast accepted; physical covariance bound OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R2",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/defect-interpolation.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d22d9cf502b4654127589ecee875f67254e9f466",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/defect-interpolation.md",
+      "blob_sha": "04e77688988055515d196f01e756562253503b0b",
+      "status": "finite actual Wilson half-defect bridge identity and projected covariance criterion; scalar contrast accepted; physical covariance bound OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R2",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/defect-interpolation.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d22d9cf502b4654127589ecee875f67254e9f466",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/defect-interpolation.pdf",
+      "blob_sha": "21065c886119375401e8f08dbb413d329609d10c",
+      "status": "finite actual Wilson half-defect bridge identity and projected covariance criterion; scalar contrast accepted; physical covariance bound OPEN"
     }
   ],
   "historical_source_files": [

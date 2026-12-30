@@ -614,6 +614,20 @@
                 "W6-D1.R3.H13T-F #111"
               ],
               "next_action": "Derive uniform projected conditional bridge covariance in interacting 3+1D Wilson measure; no full mass-gap theorem.",
+              "kernel_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028",
+              "component_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/112",
+              "current_review_head": "09fbceb3378441381059775f67a8a85e79692566"
+            },
+            {
+              "id": "W6-D1.R3.H13T-G.R2",
+              "status": "finite actual Wilson half-defect bridge identity and projected covariance criterion; scalar contrast accepted; physical covariance bound OPEN",
+              "statement": "Exact half-defect interpolation and projected plaquette covariance",
+              "source_commit": "d22d9cf502b4654127589ecee875f67254e9f466",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d22d9cf502b4654127589ecee875f67254e9f466/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/defect-interpolation.pdf",
+              "dependencies": [
+                "W6-D1.R3.H13T-F #111"
+              ],
+              "next_action": "Derive uniform projected conditional bridge covariance in interacting 3+1D Wilson measure; no full mass-gap theorem.",
               "kernel_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028"
             }
           ]
