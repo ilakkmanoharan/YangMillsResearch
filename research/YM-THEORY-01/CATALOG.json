@@ -4,7 +4,7 @@
   "theory": "Yang–Mills existence and mass gap",
   "as_of": "2026-12-29",
   "priority": 1,
-  "coverage": "Seeded from existing W6 archive and historical audit links; entire historical catalog is registers/LEMMA_CATALOG.json. No new kernel check or external receipt asserted. Actual continuum existence and gap OPEN.",
+  "coverage": "Seeded from existing W6 archive and historical audit links; entire historical catalog is registers/LEMMA_CATALOG.json. Historical seed preserved; 2026-12-29 exact-source verification receipt applies to eight supporting declarations only. No new external receipt asserted. Actual continuum existence and gap OPEN.",
   "source_archive": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/CATALOG.md",
   "historical_register": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/registers/LEMMA_CATALOG.json",
   "areas": [
@@ -126,7 +126,7 @@
             },
             {
               "id": "W6-D1.R3.H4",
-              "status": "conditional analytic; exact scalar candidates unexecuted, no axiom audit",
+              "status": "Conditional analytic result; 3 exact scoped support declaration(s) kernel verified; full physical hypothesis OPEN",
               "statement": "Fixed-environment normalized SU(2) heat-bath KL radial/angular decomposition; conditional common-history endpoint budget. Actual Wilson twist representation and uniform angular/radial control remain open.",
               "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/59",
               "component_prs": [
@@ -139,11 +139,11 @@
                   "head": "79ba9ff84375c123a84c120a362a8e45f8a78bcd"
                 }
               ],
-              "exact_head": "09c4f265b1cd0e391b1b63d4c9133612962df466",
+              "exact_head": "4d648f8c0160aafdf5334d936f164ef54fc89ed2",
               "source_blob": "fbb79f5bf54c07dbc364fdb1a0c7cf67595abb72",
               "source_sha256": "2457c29f5daec299115a607d2b7721ef5401d07ebb3e3a69c16cd1d9cde004ab",
-              "verification_scope": "6 Python tests; 12 quadrature radii, 1152 deterministic synthetic triples and 7161 rational scalar cases. No lattice ensemble; Lean not run.",
-              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/09c4f265b1cd0e391b1b63d4c9133612962df466/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/evidence/CHECKER_STATUS.md",
+              "verification_scope": "only listed scalar/conditional declarations, not full physical or measure-theoretic hypotheses",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/b954e67c08668c74d547ce14e505e87c11f491e8/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/evidence/KERNEL_RECEIPT_2026-12-29.json",
               "public_archives": [
                 {
                   "repo": "ilakkmanoharan/YangMillsMassGapLab",
@@ -170,7 +170,20 @@
                 "common-history representation and endpoint pushforward (open physically)",
                 "prior W6-D1 finite cutoff"
               ],
-              "next_action": "Derive actual staple directional/radial budgets from Wilson twist couplings, controlling initial/residual and same-history terms uniformly in cutoff and volume; run exact pinned scalar helpers only in trusted included runner."
+              "next_action": "Derive actual staple directional/radial budgets from Wilson twist couplings, controlling initial/residual and same-history terms uniformly in cutoff and volume; run exact pinned scalar helpers only in trusted included runner.",
+              "previous_catalog_exact_head": "09c4f265b1cd0e391b1b63d4c9133612962df466",
+              "current_integration_head": "b954e67c08668c74d547ce14e505e87c11f491e8",
+              "previous_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/09c4f265b1cd0e391b1b63d4c9133612962df466/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/evidence/CHECKER_STATUS.md",
+              "exact_checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865433",
+              "toolchain": "leanprover/lean4:v4.19.0",
+              "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+              "declarations": [
+                "WilsonStapleBudget.directional_bound",
+                "WilsonStapleBudget.angular_radial_budget",
+                "WilsonStapleBudget.equal_radius_cost"
+              ],
+              "axiom_policy_pass": true,
+              "axiom_inventory_status": "workflow allowlist enforced; direct job log unavailable"
             }
           ]
         }
@@ -225,7 +238,7 @@
           "extensions": [
             {
               "id": "W6-E1.R2.H4",
-              "status": "conditional analytic refinement and abstract sharpness; Lean candidate not run",
+              "status": "Conditional analytic result; 1 exact scoped support declaration(s) kernel verified; full physical hypothesis OPEN",
               "statement": "eta >= alpha*kappa/(1+kappa+2*sqrt(kappa*(1-alpha))) under the two budgets and 0<alpha<1; alpha=1 gives eta>=1. Sharp only for abstract scalar assumptions.",
               "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/3d3ca0b83117b3c9a5d0bd25d59715405ce1e420/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/pdf/manuscript.pdf",
               "companion": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/3d3ca0b83117b3c9a5d0bd25d59715405ce1e420/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/companion/proof.pdf",
@@ -233,11 +246,11 @@
               "component_prs": [
                 "https://github.com/ilakkmanoharan/YangMillsResearch/pull/51"
               ],
-              "exact_head": "3d3ca0b83117b3c9a5d0bd25d59715405ce1e420",
+              "exact_head": "6615b7f4a1d24df3a1d1b1c839ad3c0c35994689",
               "source_blob": "84e716283cad2966e557cd8896dcdf3de3e6ba49",
               "source_sha256": "415974d5aebbf2a624bafed015becd52d43319874e66c01c2a000621c7e08b6e",
-              "verification_scope": "5 local Python exact rational tests passed; not a Lean check. Analytic proof and two-atom sharpness only; actual Wilson uniform estimates and continuum remain open.",
-              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/3d3ca0b83117b3c9a5d0bd25d59715405ce1e420/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/evidence/CHECKER_STATUS.md",
+              "verification_scope": "only listed scalar/conditional declarations, not full physical or measure-theoretic hypotheses",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/69619c28fd0b8db349d75ba8f5a25e8ef38e514e/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/evidence/KERNEL_RECEIPT_2026-12-29.json",
               "public_archives": [
                 {
                   "repo": "ilakkmanoharan/YangMillsMassGapLab",
@@ -271,14 +284,24 @@
                 "W6-E1.R1 neutral loss"
               ],
               "next_action": "Prove actual uniform Wilson overlap / Gram assumptions; inspect exact registered targets; run trusted pinned Lean on scoped source only when budget permits.",
-              "current_integration_head": "6615b7f4a1d24df3a1d1b1c839ad3c0c35994689",
+              "current_integration_head": "69619c28fd0b8db349d75ba8f5a25e8ef38e514e",
               "current_component_head": "bb3a778f276b20e99793589384a6070ea17ee761",
               "original_archive_heads": {
                 "ilakkmanoharan/YangMillsMassGapLab": "88551db36905aa0c3c3abb9723603c3e495a7157",
                 "ilakkmanoharan/ilak-conjectures": "3afba1342e7f9245a42947572ece5049ea6ddcd6",
                 "ilakkmanoharan/lemmalib": "9568b38af2c1462ee49a620fe9caeb03893767dd",
                 "ilakkmanoharan/LemmaPilot-evidence": "dd0af6e7c2e3f925be8183b564bc42793a63970a"
-              }
+              },
+              "previous_catalog_exact_head": "3d3ca0b83117b3c9a5d0bd25d59715405ce1e420",
+              "previous_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/3d3ca0b83117b3c9a5d0bd25d59715405ce1e420/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/evidence/CHECKER_STATUS.md",
+              "exact_checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865433",
+              "toolchain": "leanprover/lean4:v4.19.0",
+              "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+              "declarations": [
+                "W6E1R2H4.refinedChargedBoundAlgebra"
+              ],
+              "axiom_policy_pass": true,
+              "axiom_inventory_status": "workflow allowlist enforced; direct job log unavailable"
             }
           ]
         }
@@ -333,7 +356,7 @@
           "extensions": [
             {
               "id": "W6-54.R2.H2",
-              "status": "conditional analytic refinement and abstract infimum sharpness; Lean candidate NOT RUN",
+              "status": "Conditional analytic result; 2 exact scoped support declaration(s) kernel verified; full physical hypothesis OPEN",
               "statement": "For positive selfadjoint contraction, unit F, norm G<=B, energy<=Ma, overlap>=c>0, 0<La<1, q=M/L<c^2: p>= (c sqrt(B^2-q)-sqrt(q(B^2-c^2)))^2/B^4. Zero guaranteed if q>=c^2. Abstract 2D infimum only.",
               "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/4dffe1830cbbdf1a9ac7292320e0c42424bab234/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/pdf/manuscript.pdf",
               "companion": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/4dffe1830cbbdf1a9ac7292320e0c42424bab234/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/companion/proof.pdf",
@@ -346,8 +369,8 @@
               "component_head": "00551418ca4679e2f22d77aaaabe2941cd8f9ed5",
               "source_blob": "8a99ab8361f07e16b19c2cede84b628b21cade5d",
               "source_sha256": "765645990540a96fc550c4fe678a1d05ad8f2d21fad8273d44e4a9d5dda31e1c",
-              "verification_scope": "5 local exact rational tests; no kernel or axioms observed. Actual physical probe and continuum mass gap remain open.",
-              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/4dffe1830cbbdf1a9ac7292320e0c42424bab234/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/evidence/CHECKER_STATUS.md",
+              "verification_scope": "only listed scalar/conditional declarations, not full physical or measure-theoretic hypotheses",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/bc0df26927d2a72a3f970cb1016280c1b54df156/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/evidence/KERNEL_RECEIPT_2026-12-29.json",
               "public_archives": [
                 {
                   "repo": "ilakkmanoharan/YangMillsMassGapLab",
@@ -386,7 +409,18 @@
                 "W6-54.R2 actual predecessor #12",
                 "W6-54.R2.H1 Wilson physical probe construction"
               ],
-              "next_action": "Construct actual centered gauge-invariant probe and uniform overlap/energy budgets. Verify scoped Lean candidate with trusted compatible pin when available."
+              "next_action": "Construct actual centered gauge-invariant probe and uniform overlap/energy budgets. Verify scoped Lean candidate with trusted compatible pin when available.",
+              "current_integration_head": "bc0df26927d2a72a3f970cb1016280c1b54df156",
+              "previous_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/4dffe1830cbbdf1a9ac7292320e0c42424bab234/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/evidence/CHECKER_STATUS.md",
+              "exact_checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865433",
+              "toolchain": "leanprover/lean4:v4.19.0",
+              "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+              "declarations": [
+                "W654R2H2.sharpProbeInversion",
+                "W654R2H2.equalityPair"
+              ],
+              "axiom_policy_pass": true,
+              "axiom_inventory_status": "workflow allowlist enforced; direct job log unavailable"
             }
           ]
         }
@@ -441,7 +475,7 @@
           "extensions": [
             {
               "id": "W6-55.R3.H2",
-              "status": "conditional analytic implication; exact H2 not kernel-verified",
+              "status": "Conditional analytic result; 2 exact scoped support declaration(s) kernel verified; full physical hypothesis OPEN",
               "statement": "For reconstructed positive-energy Wightman translation systems, continuous covariant vacuum field maps and diagonal spectral representation imply global one-field states lie in each open ball's local one-field closed span.",
               "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/56",
               "component_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/55",
@@ -449,13 +483,13 @@
               "component_head": "d1c91ae3efc7612539f7c2525a1ecc27a890d39c",
               "source_blob": "f64d90242003a41e0f063addf31d22c6b9742f11",
               "source_sha256": "a6991bb7d01c6ebd38a5e157f6302faa286166791516359af3852bd63389630a",
-              "verification_scope": "4 exact synthetic Python tests passed; scalar and conditional Lean candidates NOT RUN; no kernel/axiom verdict.",
+              "verification_scope": "only listed scalar/conditional declarations, not full physical or measure-theoretic hypotheses",
               "candidate_pin": {
                 "lean": "v4.33.1",
                 "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
                 "executed": false
               },
-              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d7f62d43b58b9a3a0c192639cfcf14475bc00211/theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/evidence/CHECKER_STATUS.md",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/4fdf4eb8d0dba0c92ab5faaa963e2e28b6ca971d/theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/evidence/KERNEL_RECEIPT_2026-12-29.json",
               "public_archives": [
                 {
                   "repo": "ilakkmanoharan/YangMillsMassGapLab",
@@ -490,7 +524,18 @@
                 "W2 translation covariance",
                 "W6-55 #9 predecessor still open"
               ],
-              "next_action": "Formalize analytic uniqueness and one-field local density at exact registered compatible pin if eligible; actual H1 local contraction and W6-55.R3.H1 reconstruction remain open."
+              "next_action": "Formalize analytic uniqueness and one-field local density at exact registered compatible pin if eligible; actual H1 local contraction and W6-55.R3.H1 reconstruction remain open.",
+              "current_integration_head": "4fdf4eb8d0dba0c92ab5faaa963e2e28b6ca971d",
+              "previous_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d7f62d43b58b9a3a0c192639cfcf14475bc00211/theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/evidence/CHECKER_STATUS.md",
+              "exact_checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865019",
+              "toolchain": "leanprover/lean4:v4.33.1",
+              "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+              "declarations": [
+                "W655R3H2.futureTimeChoice",
+                "W655R3H2.propagateRectangle"
+              ],
+              "axiom_policy_pass": true,
+              "axiom_inventory_status": "workflow allowlist enforced; direct job log unavailable"
             }
           ]
         }
@@ -501,5 +546,14 @@
     "mode": "central hourly cloud worker",
     "policy": "P0 exact verified eligible missing receipts first; research cycles Yang–Mills first, Collatz second, then all other topics fairly; do not wait for blocked atoms.",
     "backup": "passive file-matched replication; full mirror status separately verified"
+  },
+  "latest_w6_verification_receipt": {
+    "date": "2026-12-29",
+    "run": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920",
+    "receipt": "registers/verification-receipts/2026-12-29-W6-kernel-audit.json",
+    "scoped_declarations": 8,
+    "passed": 8,
+    "physical_hypotheses_remaining": "all four OPEN",
+    "external_receipts_created": 0
   }
 }
