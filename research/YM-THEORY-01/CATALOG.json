@@ -674,6 +674,25 @@
                   "source_ref": "c5fc158134ef97147ae1089873d8240505b3397c"
                 }
               ]
+            },
+            {
+              "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP.R01",
+              "status": "Conditional finite analytic reduction; synthetic quadrature only; no Lean kernel or axiom verdict; actual neutral transfer matching and full mass gap open",
+              "statement": "Explicit common-cap submeasure of two SU(2) Wilson link conditionals",
+              "source_commit": "24e277bce0d7f8a160d2561cc008ecddb9c6a9da",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/24e277bce0d7f8a160d2561cc008ecddb9c6a9da/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/pdf/r01.pdf",
+              "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/24e277bce0d7f8a160d2561cc008ecddb9c6a9da/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/papers/r01.md",
+              "component_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/147",
+              "dependencies": [],
+              "contextual_predecessor": {
+                "id": "W6-D1.R3.H13T-I-LOCAL-OCCUPATION.R02.H01",
+                "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/146",
+                "head": "944a56b021ce7c7811638a52d70febfa2610bebb"
+              },
+              "evidence": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/24e277bce0d7f8a160d2561cc008ecddb9c6a9da/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/evidence/quadrature-rerun.json",
+              "receipt": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/receipts/r01.json",
+              "official_status": "Not submitted; no verified eligible exact proof target",
+              "next_action": "Formalize Haar cap and prove actual favorable-pair geometry/full quotient matching; do not submit unverified proof."
             }
           ]
         }
