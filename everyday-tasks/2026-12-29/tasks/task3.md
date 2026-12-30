@@ -4,13 +4,13 @@ Area: W6-D1
 
 Priority: 98/100 — Coarse endpoint control does not imply the prescribed refinement or residual gauge budget.
 
-Status: **ready** | First seen: 2026-12-29
+Status: **running** | First seen: 2026-12-29
 
 Parent: root
 
 Dependencies: none
 
-Scheduled: {'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'}
+Scheduled: {'at': '2026-12-30T05:35:54.767552+00:00', 'kind': 'claimed', 'worker': 'cloud-worker'}
 
 ## Theory
 

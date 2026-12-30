@@ -1,6 +1,6 @@
 {
   "active_ids": [
-    "task1.1.1"
+    "task3"
   ],
   "all_tasks": [
     {
@@ -65,6 +65,35 @@
     {
       "area": "W6-D1",
       "children": [
+        "task1.1.1.1.1",
+        "task1.1.1.1.2"
+      ],
+      "depends_on": [],
+      "id": "task1.1.1.1",
+      "parent": "task1.1.1",
+      "priority": 99,
+      "scheduled": {
+        "at": "2026-12-30T05:34:15Z",
+        "kind": "awaiting prerequisites"
+      },
+      "scoped_receipts": [
+        {
+          "article": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-e-common-mass-obstruction",
+          "evidence_url": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/ca7c249a9c5a10e64e8a621daf2927198c11e411/registers/publication-receipts/2026-12-29-W6-H13T-D-E-SciLayer.json",
+          "observed_at": "2026-12-30T05:42:04.671284+00:00",
+          "paper": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-e-common-mass-obstruction/Research_Paper.pdf",
+          "publication_commit": "84d87a44de53e812b678675155d363ecc4999bbe",
+          "receipt_id": "SciLayer-84d87a44de53e812b678675155d363ecc4999bbe-W6-D1.R3.H13T-E",
+          "result": "Vercel deployment success, live article page and exact PDF Git blob verified for W6-D1.R3.H13T-E. No Zenodo/alphaXiv/official receipt.",
+          "scope": "Live published preprint; finite analytic result and scoped Lean support only, independent review and full continuum theorem not established."
+        }
+      ],
+      "status": "waiting_children",
+      "title": "Actual spin-bond winding probability / free-energy gap in weak-coupling cubic scaling"
+    },
+    {
+      "area": "W6-D1",
+      "children": [
         "task2.1",
         "task2.2"
       ],
@@ -94,18 +123,32 @@
     },
     {
       "area": "W6-D1",
-      "children": [],
+      "children": [
+        "task1.1.1.1",
+        "task1.1.1.2",
+        "task1.1.1.3"
+      ],
       "depends_on": [],
       "id": "task1.1.1",
       "parent": "task1.1",
       "priority": 98,
       "scheduled": {
-        "at": "2026-12-30T04:37:46Z",
-        "kind": "claimed",
-        "worker": "hourly-20261230T043746Z-b3d81d17"
+        "at": "2026-12-30T05:07:21Z",
+        "kind": "awaiting prerequisites"
       },
-      "scoped_receipts": [],
-      "status": "running",
+      "scoped_receipts": [
+        {
+          "article": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-d-winding-bond-screening",
+          "evidence_url": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/ca7c249a9c5a10e64e8a621daf2927198c11e411/registers/publication-receipts/2026-12-29-W6-H13T-D-E-SciLayer.json",
+          "observed_at": "2026-12-30T05:42:04.528391+00:00",
+          "paper": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-d-winding-bond-screening/Research_Paper.pdf",
+          "publication_commit": "84d87a44de53e812b678675155d363ecc4999bbe",
+          "receipt_id": "SciLayer-84d87a44de53e812b678675155d363ecc4999bbe-W6-D1.R3.H13T-D",
+          "result": "Vercel deployment success, live article page and exact PDF Git blob verified for W6-D1.R3.H13T-D. No Zenodo/alphaXiv/official receipt.",
+          "scope": "Live published preprint; finite analytic result and scoped Lean support only, independent review and full continuum theorem not established."
+        }
+      ],
+      "status": "waiting_children",
       "title": "Joint-volume free energy of the central-boundary temporal spin twist"
     },
     {
@@ -116,12 +159,43 @@
       "parent": null,
       "priority": 98,
       "scheduled": {
+        "at": "2026-12-30T05:35:54.767552+00:00",
+        "kind": "claimed",
+        "worker": "cloud-worker"
+      },
+      "scoped_receipts": [],
+      "status": "running",
+      "title": "Physical fine filtration including residual gauge information"
+    },
+    {
+      "area": "W6-D1",
+      "children": [],
+      "depends_on": [],
+      "id": "task1.1.1.1.1",
+      "parent": "task1.1.1.1",
+      "priority": 97,
+      "scheduled": {
         "date": "2026-12-29",
         "kind": "priority queue; no guaranteed execution time"
       },
       "scoped_receipts": [],
       "status": "ready",
-      "title": "Physical fine filtration including residual gauge information"
+      "title": "Quantitative even-odd current parity imbalance at physical cubic weak coupling"
+    },
+    {
+      "area": "W6-D1",
+      "children": [],
+      "depends_on": [],
+      "id": "task1.1.1.2",
+      "parent": "task1.1.1",
+      "priority": 97,
+      "scheduled": {
+        "date": "2026-12-29",
+        "kind": "priority queue; no guaranteed execution time"
+      },
+      "scoped_receipts": [],
+      "status": "ready",
+      "title": "Projective SU(2) signs and signed Ising embedded cluster comparison"
     },
     {
       "area": "W6-D1",
@@ -229,6 +303,36 @@
       "scoped_receipts": [],
       "status": "ready",
       "title": "Uniform Wilson rotation matching"
+    },
+    {
+      "area": "W6-D1",
+      "children": [],
+      "depends_on": [],
+      "id": "task1.1.1.1.2",
+      "parent": "task1.1.1.1",
+      "priority": 94,
+      "scheduled": {
+        "date": "2026-12-29",
+        "kind": "priority queue; no guaranteed execution time"
+      },
+      "scoped_receipts": [],
+      "status": "ready",
+      "title": "Formalize cocycle closed-surface cover and connected witness enumeration"
+    },
+    {
+      "area": "W6-D1",
+      "children": [],
+      "depends_on": [],
+      "id": "task1.1.1.3",
+      "parent": "task1.1.1",
+      "priority": 94,
+      "scheduled": {
+        "date": "2026-12-29",
+        "kind": "priority queue; no guaranteed execution time"
+      },
+      "scoped_receipts": [],
+      "status": "ready",
+      "title": "Formalize good-subgraph cocycle and finite partition/semigroup lemmas"
     },
     {
       "area": "W6-D1",
@@ -495,10 +599,17 @@
   "eligible_order": [
     {
       "dependencies": [],
-      "id": "task3",
-      "priority": 98,
+      "id": "task1.1.1.1.1",
+      "priority": 97,
       "status": "ready",
-      "title": "Physical fine filtration including residual gauge information"
+      "title": "Quantitative even-odd current parity imbalance at physical cubic weak coupling"
+    },
+    {
+      "dependencies": [],
+      "id": "task1.1.1.2",
+      "priority": 97,
+      "status": "ready",
+      "title": "Projective SU(2) signs and signed Ising embedded cluster comparison"
     },
     {
       "dependencies": [],
@@ -544,6 +655,20 @@
     },
     {
       "dependencies": [],
+      "id": "task1.1.1.1.2",
+      "priority": 94,
+      "status": "ready",
+      "title": "Formalize cocycle closed-surface cover and connected witness enumeration"
+    },
+    {
+      "dependencies": [],
+      "id": "task1.1.1.3",
+      "priority": 94,
+      "status": "ready",
+      "title": "Formalize good-subgraph cocycle and finite partition/semigroup lemmas"
+    },
+    {
+      "dependencies": [],
       "id": "task1.1.3",
       "priority": 94,
       "status": "ready",
@@ -586,9 +711,9 @@
     }
   ],
   "expired_ids": [],
-  "generated_at": "2026-12-30T04:50:24.060239+00:00",
-  "next_eligible_id": "task3",
+  "generated_at": "2026-12-30T05:43:09.257156+00:00",
+  "next_eligible_id": "task1.1.1.1.1",
   "next_task_id": null,
   "reason": "active claim; sequential default or capacity exhausted",
-  "revision": 11
+  "revision": 17
 }
