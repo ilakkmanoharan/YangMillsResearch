@@ -1,0 +1,41 @@
+{
+  "schema": "lemmapilot.review-stack-registration.v1",
+  "id": "W6-D1.R3.H13T-D",
+  "classification": "public-safe",
+  "predecessor": {
+    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/101",
+    "head": "23bd11d3273d3aa164cc2d58efa62e78361142b2",
+    "branch": "batch/w6-d1.r3.h13t-c"
+  },
+  "components": [
+    {
+      "id": "W6-D1.R3.H13T-D.R1",
+      "role": "review-only reduction/component",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/103",
+      "head": "8abbec4dc51659de30495ef784e203ffeacc4b17",
+      "base": "23bd11d3273d3aa164cc2d58efa62e78361142b2",
+      "paper": "companion/common-mass.md",
+      "pdf": "pdf/common-mass.pdf"
+    },
+    {
+      "id": "W6-D1.R3.H13T-D.R2",
+      "role": "review-only reduction/component",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/104",
+      "head": "4e543db9dbaf195a1523efb7b7e3d8ea01ec8ecb",
+      "base": "8abbec4dc51659de30495ef784e203ffeacc4b17",
+      "paper": "companion/winding-screen.md",
+      "pdf": "pdf/winding-screen.pdf"
+    }
+  ],
+  "integration": {
+    "branch": "batch/w6-d1.r3.h13t-d",
+    "base": "batch/w6-d1.r3.h13t-c",
+    "contains_exact_components": true,
+    "proof_scope": "reviewable finite analytic partial batch; two scalar Lean declarations verified only",
+    "status": "planned here; verify actual integration PR link from repository branch and later receipt"
+  },
+  "verification": "evidence/KERNEL_RECEIPT.json",
+  "formal_statement_status": "full statements unformalized",
+  "publication": "PUBLICATION_RECEIPTS.md",
+  "policy": "No component merge independently, no duplicate official submission, no implied human review."
+}

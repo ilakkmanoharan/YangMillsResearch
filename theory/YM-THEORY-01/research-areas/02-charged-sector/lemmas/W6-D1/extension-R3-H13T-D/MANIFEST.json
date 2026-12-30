@@ -1,0 +1,55 @@
+{
+  "schema": "lemmapilot.packet-local-review.v1",
+  "id": "W6-D1.R3.H13T-D",
+  "predecessor": {
+    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/101",
+    "head": "23bd11d3273d3aa164cc2d58efa62e78361142b2"
+  },
+  "papers": [
+    {
+      "id": "W6-D1.R3.H13T-D",
+      "source": "manuscript.md",
+      "source_sha256": "6c225fb7cdf0eeb8a3ac2d6f3c86c4f1289b49c6ea28e04dde2d53e1df0ebbaa",
+      "pdf": "pdf/manuscript.pdf",
+      "pdf_sha256": "a0ac7961ce68365a5dcab358feecbdf4ef80b3807cdbe9de8d195e6d9882232c",
+      "scope": "finite analytic, independent review pending; visual rendition inspected"
+    },
+    {
+      "id": "W6-D1.R3.H13T-D.R1",
+      "source": "companion/common-mass.md",
+      "source_sha256": "358741cc9d0bd3abad0d9a648e3f823b3260eacfc43b1a167094261f3d29c15d",
+      "pdf": "pdf/common-mass.pdf",
+      "pdf_sha256": "7c822316365eb88f38d17bb7167fc927e3cbd734fc1f3c9306a606f65989e56d",
+      "scope": "finite analytic, independent review pending; visual rendition inspected"
+    },
+    {
+      "id": "W6-D1.R3.H13T-D.R2",
+      "source": "companion/winding-screen.md",
+      "source_sha256": "4a6a698ae284dd819c6addbe474a91a9b0e35248193c55df5c9d5bb294f86f39",
+      "pdf": "pdf/winding-screen.pdf",
+      "pdf_sha256": "9f2849802bc025a4fa985849b6ae8fb79ba5b0c311a1b723f9e2913b14ef61f9",
+      "scope": "finite analytic, independent review pending; visual rendition inspected"
+    }
+  ],
+  "verification": {
+    "lean_file": "formal/WindingBudget.lean",
+    "sha256": "54b9cf2d319ae56b7652d71636dbc987914eb1be1056907933944a005c9278c9",
+    "verdict": "scoped-pass",
+    "scope": "two exact scalar declarations only, full statements unformalized",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "toolchain": "leanprover/lean4:v4.19.0",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "receipt": "evidence/KERNEL_RECEIPT.json",
+    "checker_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52681769819/job/163037311919",
+    "synthetic_evidence": "evidence/check.json",
+    "full_statement": "unformalized"
+  },
+  "scope": "finite winding screening; arbitrary endpoints and all integer time blocks under stated finite regime; physical weak-coupling cubic and fine-history bounds open",
+  "author": "Ilakkuvaselvi Manoharan; substantial AI-assisted derivation and writing",
+  "date": "2026-12-29 CT",
+  "batch_gate_limit": "partial review batch: exact source/PDF and dependency/hash gates; only named scalar helpers checked"
+}
