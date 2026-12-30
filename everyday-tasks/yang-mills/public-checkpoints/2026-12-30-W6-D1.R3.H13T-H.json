@@ -1,0 +1,22 @@
+{
+  "schema": "ym-public-topic-checkpoint-v1",
+  "date": "2026-12-30",
+  "topic": "W6-D1.R3.H13T-H",
+  "status": "finite-conditional-analytic; scoped scalar Lean pass; full physical theorem open",
+  "result": "For a positive finite Wilson transfer kernel commuting with flat center twists, character projection gives convolution and a normalized neutral-bridge product estimate. A good-step occupation tail controls the absolute projected-kernel ratio, and finite Fourier inversion bounds prefix contrast and inverse first-moment excess under the stated mode bounds.",
+  "scope": "Three scalar supporting declarations only; full group/Haar/measure theorem, actual Wilson bridge occupation at physical cubic scaling, and continuum mass gap remain open. Synthetic exact rational checks are not physical data.",
+  "review_prs": [
+    "https://github.com/ilakkmanoharan/YangMillsResearch/pull/116",
+    "https://github.com/ilakkmanoharan/YangMillsResearch/pull/117",
+    "https://github.com/ilakkmanoharan/YangMillsResearch/pull/118"
+  ],
+  "checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52697439641/job/163088517132",
+  "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/2348d2ba5b955f22523f93de1c1d3f0a408260e3/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-H/pdf/manuscript.pdf",
+  "archive": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/65",
+  "next": [
+    "Actual physical neutral-bridge good-step occupation bounds",
+    "Signed-character cancellation bounds",
+    "Exact character convolution and bridge formalization"
+  ],
+  "official_delivery": "No eligible exact independently registered proof demonstrated; open review stack is not official submission, publication or acceptance."
+}
