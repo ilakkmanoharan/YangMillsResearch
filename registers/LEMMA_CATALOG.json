@@ -1389,6 +1389,61 @@
       ],
       "review_only": true,
       "current_review_head": "9860f2646c20100f057ed6000fb7429be46586a4"
+    },
+    {
+      "id": "W6-D1.R3.H13T-A.R1",
+      "title": "Temporal block averaging of central-twist likelihoods",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/block-averaging.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open",
+      "dependencies": [
+        "W6-D1.R3.H13T #92"
+      ],
+      "review_only": true,
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/93"
+    },
+    {
+      "id": "W6-D1.R3.H13T-A.R2",
+      "title": "Finite Wilson row bounds and coarse conditional likelihood budgets",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/wilson-budget.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4c3178b22e30bf7e3347e9f66fb2785bf3bd8a3f",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open",
+      "dependencies": [
+        "W6-D1.R3.H13T #92"
+      ],
+      "review_only": true,
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/94"
+    },
+    {
+      "id": "W6-D1.R3.H13T-A",
+      "title": "Conditional temporal-block likelihood estimates for finite Wilson transfer chains",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/manuscript.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "efc2824d3f7d32d15d2307cf965e453f3835e895",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open",
+      "dependencies": [
+        "W6-D1.R3.H13T #92"
+      ],
+      "review_only": false,
+      "component_prs": [
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/93",
+          "head": "d6029845c5e7e898e1a6d58c9e7fc7a1a53f92f7"
+        },
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/94",
+          "head": "df860e551b862d629c0e940f2dd330efd3991a21"
+        }
+      ],
+      "packet_file_count": 22
     }
   ]
 }

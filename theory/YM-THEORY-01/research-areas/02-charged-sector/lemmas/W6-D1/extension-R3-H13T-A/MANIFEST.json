@@ -1,0 +1,96 @@
+{
+  "id": "W6-D1.R3.H13T-A",
+  "predecessor": {
+    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/92",
+    "head": "a48bed67a810ac62bc3e7af4a0d0f06347f5e005"
+  },
+  "status": "Finite conditional analytic results; exact rational synthetic replay; scoped Lean candidates unexecuted, kernel/axiom and continuum-uniform physical obligations open.",
+  "parent_paper": {
+    "id": "W6-D1.R3.H13T-A",
+    "source": {
+      "path": "manuscript.md",
+      "sha256": "6890e1102ac2c93f57a516f224bb2d73e808dd592554c65afd6cc0495508d4b7"
+    },
+    "pdf": {
+      "path": "pdf/manuscript.pdf",
+      "sha256": "3425f29501a75d892789ab3a7b6a9f2ee157e304907492d588529782607c3713"
+    },
+    "reviewed": false,
+    "review_scope": "Local layout and source review; independent science review pending"
+  },
+  "components": [
+    {
+      "id": "W6-D1.R3.H13T-A.R1",
+      "paper": {
+        "id": "W6-D1.R3.H13T-A.R1",
+        "source": {
+          "path": "companion/block-averaging.md",
+          "sha256": "7549c856d26c204e61b8937d467ca66227e1ec06339eb26c1caa58691da5dc00"
+        },
+        "pdf": {
+          "path": "pdf/block-averaging.pdf",
+          "sha256": "df7b4fd2e4ee5ea4ac8ae29588c2e6fed65f6184e14e53ccbf37d8a79921ddcd"
+        },
+        "reviewed": false,
+        "review_scope": "Local layout and source review; independent science review pending"
+      },
+      "hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/93",
+      "head": "c4e629da6eaa397c9d232293ad0efdcab00b16cd"
+    },
+    {
+      "id": "W6-D1.R3.H13T-A.R2",
+      "paper": {
+        "id": "W6-D1.R3.H13T-A.R2",
+        "source": {
+          "path": "companion/wilson-budget.md",
+          "sha256": "2052716c5e50ba81f5e943fd0fd43939815b415bbbf1c5c36160f908294cc955"
+        },
+        "pdf": {
+          "path": "pdf/wilson-budget.pdf",
+          "sha256": "ac066f19722b8d2677609804f2b105203a571f94acb28501709521d88e69e978"
+        },
+        "reviewed": false,
+        "review_scope": "Local layout and source review; independent science review pending"
+      },
+      "hypotheses": [
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "depends_on": [
+        "W6-D1.R3.H13T-A.R1"
+      ],
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/94",
+      "head": "5a08318435ede30fe357d28b25745d877eb386fb"
+    }
+  ],
+  "formal": {
+    "path": "formal/BlockBudget.lean",
+    "sha256": "d6e4e1d6dbd6b988cbf513eeb126687464e995e6523bac8888140280683c0b6e",
+    "kernel_status": "NOT RUN",
+    "axioms": "unknown",
+    "lean": "v4.19.0",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  },
+  "synthetic": {
+    "path": "evidence/block-score-check.json",
+    "sha256": "1253594b0d409d5cfd2938e0aaf6b6e89e1d08f47ce5f518bbb3025be843e8de",
+    "replayed_exactly": true
+  },
+  "open": [
+    "physical continuum running-coupling uniformity",
+    "raw variance divided by b",
+    "physical common-history refined filtration",
+    "mass gap"
+  ],
+  "date": "2026-12-29",
+  "research_direction": "Ilakkuvaselvi Manoharan",
+  "assistance": "Substantial AI-assisted derivation, coding and manuscript; independent scientific review and manuscript-specific human approval not recorded",
+  "prior_packet": "efc2824d3f7d32d15d2307cf965e453f3835e895",
+  "registration_scope": "Packet-local exact revised receipts; central catalog reconciliation pending."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "W6-D1.R3.H13T-A",
+  "parent_paper": "pdf/manuscript.pdf",
+  "components": [
+    {
+      "id": "W6-D1.R3.H13T-A.R1",
+      "head": "c4e629da6eaa397c9d232293ad0efdcab00b16cd",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/93",
+      "hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "paper": "pdf/block-averaging.pdf",
+      "depends_on": []
+    },
+    {
+      "id": "W6-D1.R3.H13T-A.R2",
+      "head": "5a08318435ede30fe357d28b25745d877eb386fb",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/94",
+      "hypotheses": [
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "paper": "pdf/wilson-budget.pdf",
+      "depends_on": [
+        "W6-D1.R3.H13T-A.R1"
+      ]
+    }
+  ],
+  "scope": "Finite conditional analytic results; exact rational synthetic replay; scoped Lean candidates unexecuted, kernel/axiom and continuum-uniform physical obligations open.",
+  "upstream_submission": "No eligible exact registered target or trusted checker verdict demonstrated."
+}
