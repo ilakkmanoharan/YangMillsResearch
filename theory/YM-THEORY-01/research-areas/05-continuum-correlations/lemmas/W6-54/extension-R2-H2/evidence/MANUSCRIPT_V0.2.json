@@ -1,0 +1,20 @@
+{
+  "schema": "lemmapilot.paper-evidence-revision.v1",
+  "version": "0.2",
+  "date": "2026-12-29",
+  "canonical_paper_identity": "same as original version 0.1; no duplicate DOI or new paper",
+  "source": {
+    "path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/manuscript-v0.2.md",
+    "sha256": "97ec37f5b370c3df4383918f70aab337910ea8f8e5f1a5f872493d668f76ebbb"
+  },
+  "pdf_addendum": {
+    "path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/pdf/verification-addendum-v0.2.pdf",
+    "sha256": "3cf38711ab3209e23d1cd910ad2e8779a77da71018ac93ed5628f419ecc338d2",
+    "git_blob": "a759185fd3f5a7acd2016b7126537b99c4b0a6eb",
+    "render_review": "single page rendered and visually checked"
+  },
+  "original_pdf": "unchanged; full revised LaTeX PDF renderer unavailable",
+  "kernel_receipt": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/evidence/KERNEL_RECEIPT_2026-12-29.json",
+  "external_publication_status": "not submitted; author/independent review and venue-specific eligibility not established",
+  "scope": "exact eight supporting declarations across all W6; individual count in receipt; not full physical hypotheses"
+}
