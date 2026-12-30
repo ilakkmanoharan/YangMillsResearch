@@ -7366,6 +7366,33 @@
       "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/defect-interpolation.pdf",
       "blob_sha": "21065c886119375401e8f08dbb413d329609d10c",
       "status": "finite actual Wilson half-defect bridge identity and projected covariance criterion; scalar contrast accepted; physical covariance bound OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/circle-wilson-VERIFICATION.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "c5fc158134ef97147ae1089873d8240505b3397c",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/circle-wilson-VERIFICATION.md",
+      "blob_sha": "b11fd12fda92dade74896639c927c94008413642",
+      "status": "analytic genuine 1+1D SU(2) circle uniform weak-coupling criterion; numerical reduced-model diagnostics; full Haar/Bessel proof not Lean checked, interacting 3+1D OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/circle-wilson.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "c5fc158134ef97147ae1089873d8240505b3397c",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/circle-wilson.md",
+      "blob_sha": "4558c71acecac123e0598df4284a230aa92053c1",
+      "status": "analytic genuine 1+1D SU(2) circle uniform weak-coupling criterion; numerical reduced-model diagnostics; full Haar/Bessel proof not Lean checked, interacting 3+1D OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/circle-wilson.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "c5fc158134ef97147ae1089873d8240505b3397c",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/circle-wilson.pdf",
+      "blob_sha": "1a932c4fc76ab11da3ddde53038a29665e0fe62e",
+      "status": "analytic genuine 1+1D SU(2) circle uniform weak-coupling criterion; numerical reduced-model diagnostics; full Haar/Bessel proof not Lean checked, interacting 3+1D OPEN"
     }
   ],
   "historical_source_files": [

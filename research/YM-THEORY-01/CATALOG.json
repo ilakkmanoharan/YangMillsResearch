@@ -628,6 +628,20 @@
                 "W6-D1.R3.H13T-F #111"
               ],
               "next_action": "Derive uniform projected conditional bridge covariance in interacting 3+1D Wilson measure; no full mass-gap theorem.",
+              "kernel_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028",
+              "component_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/113",
+              "current_review_head": "38cfa570c246ef2043f4fccc69cd5089d7111d21"
+            },
+            {
+              "id": "W6-D1.R3.H13T-G.R3",
+              "status": "analytic genuine 1+1D SU(2) circle uniform weak-coupling criterion; numerical reduced-model diagnostics; full Haar/Bessel proof not Lean checked, interacting 3+1D OPEN",
+              "statement": "Actual SU(2) Wilson posterior screening on a spatial circle",
+              "source_commit": "c5fc158134ef97147ae1089873d8240505b3397c",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/c5fc158134ef97147ae1089873d8240505b3397c/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/circle-wilson.pdf",
+              "dependencies": [
+                "W6-D1.R3.H13T-F #111"
+              ],
+              "next_action": "Derive uniform projected conditional bridge covariance in interacting 3+1D Wilson measure; no full mass-gap theorem.",
               "kernel_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028"
             }
           ]
