@@ -1,0 +1,247 @@
+{
+  "scope": "Exact discrete Q8 finite-state analogues and graph enumeration; no SU(2) Haar integration, no kernel verification, no experimental observations.",
+  "seed": 20261229,
+  "q8_trials": [
+    {
+      "vertices": 3,
+      "edges": 3,
+      "base": 2,
+      "flat": true,
+      "states": 512,
+      "subsets": 8,
+      "good_subsets": 7,
+      "periodic_scaled_sum": "5024",
+      "twisted_scaled_sum": "4808",
+      "bad_product_bound": "27/64",
+      "ratio": "601/628"
+    },
+    {
+      "vertices": 3,
+      "edges": 3,
+      "base": 2,
+      "flat": false,
+      "states": 512,
+      "subsets": 8,
+      "good_subsets": 7,
+      "periodic_scaled_sum": "4916",
+      "twisted_scaled_sum": "4916",
+      "bad_product_bound": "27/64",
+      "ratio": "1"
+    },
+    {
+      "vertices": 3,
+      "edges": 3,
+      "base": 3,
+      "flat": true,
+      "states": 512,
+      "subsets": 8,
+      "good_subsets": 7,
+      "periodic_scaled_sum": "24192",
+      "twisted_scaled_sum": "20096",
+      "bad_product_bound": "512/729",
+      "ratio": "157/189"
+    },
+    {
+      "vertices": 3,
+      "edges": 3,
+      "base": 3,
+      "flat": false,
+      "states": 512,
+      "subsets": 8,
+      "good_subsets": 7,
+      "periodic_scaled_sum": "22144",
+      "twisted_scaled_sum": "22144",
+      "bad_product_bound": "512/729",
+      "ratio": "1"
+    },
+    {
+      "vertices": 4,
+      "edges": 5,
+      "base": 2,
+      "flat": true,
+      "states": 4096,
+      "subsets": 32,
+      "good_subsets": 27,
+      "periodic_scaled_sum": "186400",
+      "twisted_scaled_sum": "176896",
+      "bad_product_bound": "513/1024",
+      "ratio": "5528/5825"
+    },
+    {
+      "vertices": 4,
+      "edges": 5,
+      "base": 2,
+      "flat": false,
+      "states": 4096,
+      "subsets": 32,
+      "good_subsets": 27,
+      "periodic_scaled_sum": "177552",
+      "twisted_scaled_sum": "177552",
+      "bad_product_bound": "513/1024",
+      "ratio": "1"
+    },
+    {
+      "vertices": 4,
+      "edges": 5,
+      "base": 3,
+      "flat": true,
+      "states": 4096,
+      "subsets": 32,
+      "good_subsets": 27,
+      "periodic_scaled_sum": "2700288",
+      "twisted_scaled_sum": "2110464",
+      "bad_product_bound": "45568/59049",
+      "ratio": "229/293"
+    },
+    {
+      "vertices": 4,
+      "edges": 5,
+      "base": 3,
+      "flat": false,
+      "states": 4096,
+      "subsets": 32,
+      "good_subsets": 27,
+      "periodic_scaled_sum": "2162688",
+      "twisted_scaled_sum": "2162688",
+      "bad_product_bound": "45568/59049",
+      "ratio": "1"
+    },
+    {
+      "vertices": 4,
+      "edges": 4,
+      "base": 2,
+      "flat": true,
+      "states": 4096,
+      "subsets": 16,
+      "good_subsets": 16,
+      "periodic_scaled_sum": "85408",
+      "twisted_scaled_sum": "85408",
+      "bad_product_bound": "0",
+      "ratio": "1"
+    },
+    {
+      "vertices": 4,
+      "edges": 4,
+      "base": 2,
+      "flat": false,
+      "states": 4096,
+      "subsets": 16,
+      "good_subsets": 16,
+      "periodic_scaled_sum": "83504",
+      "twisted_scaled_sum": "83504",
+      "bad_product_bound": "0",
+      "ratio": "1"
+    },
+    {
+      "vertices": 4,
+      "edges": 4,
+      "base": 3,
+      "flat": true,
+      "states": 4096,
+      "subsets": 16,
+      "good_subsets": 16,
+      "periodic_scaled_sum": "677376",
+      "twisted_scaled_sum": "677376",
+      "bad_product_bound": "0",
+      "ratio": "1"
+    },
+    {
+      "vertices": 4,
+      "edges": 4,
+      "base": 3,
+      "flat": false,
+      "states": 4096,
+      "subsets": 16,
+      "good_subsets": 16,
+      "periodic_scaled_sum": "612864",
+      "twisted_scaled_sum": "612864",
+      "bad_product_bound": "0",
+      "ratio": "1"
+    }
+  ],
+  "topology_trials": [
+    {
+      "L": 3,
+      "A": 1,
+      "edges": 3,
+      "subsets": 8,
+      "bad_count": 1,
+      "probability": "1/1000",
+      "cycle_bound": "1/150",
+      "cut_bound": "1/1000"
+    },
+    {
+      "L": 4,
+      "A": 1,
+      "edges": 4,
+      "subsets": 16,
+      "bad_count": 1,
+      "probability": "1/10000",
+      "cycle_bound": "1/1125",
+      "cut_bound": "1/10000"
+    },
+    {
+      "L": 6,
+      "A": 1,
+      "edges": 6,
+      "subsets": 64,
+      "bad_count": 1,
+      "probability": "1/1000000",
+      "cycle_bound": "1/75000",
+      "cut_bound": "1/1000000"
+    },
+    {
+      "L": 3,
+      "A": 3,
+      "edges": 18,
+      "subsets": 262144,
+      "bad_count": 134906,
+      "probability": "1595675880946589/500000000000000000",
+      "cycle_bound": "81/175",
+      "cut_bound": "19902511/1000000000"
+    }
+  ],
+  "chord_cases": 620,
+  "examples": [
+    {
+      "L": 16,
+      "A": 256,
+      "beta": 0.05,
+      "cube_cycle_upper": 0.06471938956662387
+    },
+    {
+      "L": 32,
+      "A": 1024,
+      "beta": 0.05,
+      "cube_cycle_upper": 3.5735835351748874e-06
+    },
+    {
+      "L": 64,
+      "A": 4096,
+      "beta": 0.05,
+      "cube_cycle_upper": 1.3619244098373245e-15
+    },
+    {
+      "L": 100,
+      "A": 9,
+      "beta": 0.12792139405522476,
+      "thin_cut_log_upper": -10.0,
+      "thin_cut_upper": 4.5399929762484854e-05
+    },
+    {
+      "L": 10000,
+      "A": 9,
+      "beta": 0.2558427881104495,
+      "thin_cut_log_upper": -100.0,
+      "thin_cut_upper": 3.720075976020836e-44
+    },
+    {
+      "L": 1000000,
+      "A": 9,
+      "beta": 0.38376418216567426,
+      "thin_cut_log_upper": -1000.0,
+      "thin_cut_upper": null
+    }
+  ],
+  "verdict": "pass"
+}
