@@ -642,7 +642,38 @@
                 "W6-D1.R3.H13T-F #111"
               ],
               "next_action": "Derive uniform projected conditional bridge covariance in interacting 3+1D Wilson measure; no full mass-gap theorem.",
-              "kernel_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028"
+              "kernel_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028",
+              "component_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/114",
+              "current_review_head": "3d939d200bad810041bcf50851be536d4ba21711"
+            },
+            {
+              "id": "W6-D1.R3.H13T-G",
+              "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open",
+              "statement": "Winding-sector posterior concentration: projected covariance and solvable circle theorem",
+              "source_commit": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/8f09d6dcd19099afd3658d1e959e98af66ab19bd/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/manuscript.pdf",
+              "dependencies": [
+                "W6-D1.R3.H13T-F #111"
+              ],
+              "next_action": "Derive uniform projected conditional bridge covariance in interacting 3+1D Wilson measure; no full mass-gap theorem.",
+              "kernel_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028",
+              "components": [
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/112",
+                  "head": "09fbceb3378441381059775f67a8a85e79692566",
+                  "source_ref": "d76b4989572256e3845626d5e70391a7225419ee"
+                },
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/113",
+                  "head": "38cfa570c246ef2043f4fccc69cd5089d7111d21",
+                  "source_ref": "d22d9cf502b4654127589ecee875f67254e9f466"
+                },
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/114",
+                  "head": "3d939d200bad810041bcf50851be536d4ba21711",
+                  "source_ref": "c5fc158134ef97147ae1089873d8240505b3397c"
+                }
+              ]
             }
           ]
         }

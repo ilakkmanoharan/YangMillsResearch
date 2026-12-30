@@ -7393,6 +7393,69 @@
       "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/circle-wilson.pdf",
       "blob_sha": "1a932c4fc76ab11da3ddde53038a29665e0fe62e",
       "status": "analytic genuine 1+1D SU(2) circle uniform weak-coupling criterion; numerical reduced-model diagnostics; full Haar/Bessel proof not Lean checked, interacting 3+1D OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/BATCH_REGISTRATION.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/BATCH_REGISTRATION.json",
+      "blob_sha": "4cf9903788b708296753270406065112e6ed7194",
+      "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/MANIFEST.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/MANIFEST.json",
+      "blob_sha": "261662dcc357f0bc2bcce2cadeb68d115325859e",
+      "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/PUBLICATION_RECEIPTS.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/PUBLICATION_RECEIPTS.md",
+      "blob_sha": "88328e118b09c634f3d42fbca1f24f8afe1aca0a",
+      "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/README.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/README.md",
+      "blob_sha": "b060685a9aecaec2c8b67440a7861693ac9b248d",
+      "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/SHA256SUMS",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/SHA256SUMS",
+      "blob_sha": "4c02b77f8daab7477c6c2aa9f39aa4a971648933",
+      "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/manuscript.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/manuscript.md",
+      "blob_sha": "c9a3fdfac7e22b898ec387b457c2e5de7c25d259",
+      "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/manuscript.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/manuscript.pdf",
+      "blob_sha": "ad4acc8a1fd0d143559a1c71328e719344369382",
+      "status": "finite analytic; actual 1+1D circle uniform theorem where applicable; six accepted scoped Lean declarations; full 3+1D physical estimate open"
     }
   ],
   "historical_source_files": [
