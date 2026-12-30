@@ -1,4 +1,4 @@
-# H13T-I-A.R01.H01.P01 — Checked coordinate partition and two-axis obstruction
+# H13T-I-TUBE.R01.H01.P01 — Checked coordinate partition and two-axis obstruction
 
 Ilakkuvaselvi Manoharan • independent researcher, Naperville, Illinois, USA • ORCID 0009-0008-8073-5416
 30 December 2026 | v0.1 | scoped Lean proof companion; AI-assisted derivation/writing, independent human review not recorded.
