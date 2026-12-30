@@ -1,0 +1,23 @@
+{
+  "pr": 54,
+  "pr_head_tested": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+  "source": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/lean/SharpProbe.lean",
+  "source_blob": "8a99ab8361f07e16b19c2cede84b628b21cade5d",
+  "audit_blob_readback": "8a99ab8361f07e16b19c2cede84b628b21cade5d",
+  "source_blob_match": true,
+  "declarations": [
+    "W654R2H2.sharpProbeInversion",
+    "W654R2H2.equalityPair"
+  ],
+  "toolchain": "leanprover/lean4:v4.19.0",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "audit_commit": "615d7db9ebe42196ae5640d40f56d63df4f6bfda",
+  "run_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920",
+  "job_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865433",
+  "verdict": "success",
+  "axiom_policy": "workflow enforced allowlist propext, Classical.choice, Quot.sound and rejected sorryAx; direct job log download unavailable",
+  "full_statement_match": false,
+  "scope": "only listed scalar/conditional declarations, not full physical or measure-theoretic hypotheses",
+  "official_submission": null,
+  "publication_receipt": null
+}

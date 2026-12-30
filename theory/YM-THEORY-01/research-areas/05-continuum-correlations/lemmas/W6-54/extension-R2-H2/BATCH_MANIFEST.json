@@ -50,10 +50,11 @@
         "sha256": "765645990540a96fc550c4fe678a1d05ad8f2d21fad8273d44e4a9d5dda31e1c"
       },
       "verification": {
-        "verdict": "not_run",
+        "verdict": "pass",
         "statement_match": false,
-        "axiom_policy_pass": null,
-        "scope": "scalar rotation and equality identities only"
+        "axiom_policy_pass": true,
+        "scope": "scalar rotation and equality identities only",
+        "receipt": "evidence/KERNEL_RECEIPT_2026-12-29.json"
       }
     }
   ],
@@ -96,5 +97,21 @@
       "sha256": "edc50583f28d930051ed563ee3934faa81d9b8a084d732a5225d3912c2397edc"
     }
   ],
-  "official_receipt": null
+  "official_receipt": null,
+  "scoped_kernel_receipt": {
+    "path": "evidence/KERNEL_RECEIPT_2026-12-29.json",
+    "tested_pr_head": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+    "run": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920",
+    "job": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865433",
+    "source_blob": "8a99ab8361f07e16b19c2cede84b628b21cade5d",
+    "declarations": [
+      "W654R2H2.sharpProbeInversion",
+      "W654R2H2.equalityPair"
+    ],
+    "verdict": "success",
+    "axiom_policy_pass": true,
+    "full_hypothesis_formalized": false,
+    "exact_axiom_inventory": "direct log fetch unavailable; checked allowlist enforced in successful job",
+    "immutable_archived_papers": "original v0.1 PDFs and sources retained; this receipt supplements them"
+  }
 }
