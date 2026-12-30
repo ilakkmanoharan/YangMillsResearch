@@ -7015,6 +7015,123 @@
       "source_ref": "90af70d84534cd17efff2ea67b5daf92b8173bcc",
       "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/pdf/transfer-lift.pdf",
       "blob_sha": "e311cb3ea23d6c4c4d683c2d107c65989f0e84b5"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/HYPOTHESES.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/HYPOTHESES.md",
+      "blob_sha": "4668eaf9112c76cae43ead20e65f22d6afdbd575",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/VERIFICATION_MATRIX.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/VERIFICATION_MATRIX.md",
+      "blob_sha": "a06ea3852398aaadc205b04a883d438392ae602c",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/companion/block-averaging-VERIFICATION.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/companion/block-averaging-VERIFICATION.md",
+      "blob_sha": "fc5d930c3cad2f92b5b44c94b354247b97aaf6eb",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/companion/block-averaging.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/companion/block-averaging.md",
+      "blob_sha": "5514c440bae3aaafbb58ab8d93eea85d022eaafb",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/evidence/CHECKER_STATUS.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/evidence/CHECKER_STATUS.md",
+      "blob_sha": "9123d8e8b7656cedb2b5dc09490135cc97d03b35",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/evidence/block-score-check.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/evidence/block-score-check.json",
+      "blob_sha": "48b5c698240086f1c013fe090d132bb0535f7864",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/experiments/block_score_check.py",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/experiments/block_score_check.py",
+      "blob_sha": "9da882c796112609fcc59b7d27f089af864f4121",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/formal/BlockBudget.lean",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/formal/BlockBudget.lean",
+      "blob_sha": "83db31966d93b7b3872dd6c3a67f46fcde4712a1",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/lakefile.toml",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/lakefile.toml",
+      "blob_sha": "cdaa7457789194415a15698d9d179bc52f55607f",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/lean-toolchain",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/lean-toolchain",
+      "blob_sha": "7aca1d8a939cc24c413eddd793671cdce7070b74",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/block-averaging.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/block-averaging.pdf",
+      "blob_sha": "5a0f91bcdcc1fb82540733b3ca90138607ab1b0a",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/render.py",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/render.py",
+      "blob_sha": "3b1890558765e517e83bf19268aec43c33c40ce6",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-A.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/render.sh",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/render.sh",
+      "blob_sha": "6a0e7a3c10e65d2c8d4bb79bce050c5014717837",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
     }
   ],
   "historical_source_files": [

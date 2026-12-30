@@ -570,6 +570,17 @@
               ],
               "next_action": "Formalize exact finite transfer positivity/eigenfunction and pushforward identity; no trusted Lean available. Integrate only with H13T parent.",
               "current_review_head": "9860f2646c20100f057ed6000fb7429be46586a4"
+            },
+            {
+              "id": "W6-D1.R3.H13T-A.R1",
+              "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open",
+              "statement": "Temporal block averaging of central-twist likelihoods",
+              "source_commit": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/block-averaging.pdf",
+              "dependencies": [
+                "W6-D1.R3.H13T #92"
+              ],
+              "next_action": "Verify scoped Lean helpers; derive physically uniform row bound and actual common-history budget."
             }
           ]
         }
