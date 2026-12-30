@@ -1,4 +1,4 @@
-# H13T-I-A.R01.H01 — Gauge-fixed cycle tube and its exact Haar volume
+# H13T-I-TUBE.R01.H01 — Gauge-fixed cycle tube and its exact Haar volume
 
 Ilakkuvaselvi Manoharan • independent researcher, Naperville, Illinois, USA • ORCID 0009-0008-8073-5416
 30 December 2026 | v0.1 | AI-assisted mathematical derivation and writing; independent human review not recorded.
