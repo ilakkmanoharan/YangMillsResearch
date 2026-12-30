@@ -73,3 +73,5 @@ Run python3 experiments/check.py in the packet. The exact rational synthetic gro
 [7] I. Manoharan, posterior concentration, half-defect and circle screening, H13T-G, https://github.com/ilakkmanoharan/YangMillsResearch/pull/115 (owner research in review; exact predecessor).
 
 Component review PRs: R1 https://github.com/ilakkmanoharan/YangMillsResearch/pull/116 and R2 https://github.com/ilakkmanoharan/YangMillsResearch/pull/117. Parent link and exact heads are recorded in BATCH_REGISTRATION.json.
+
+Parent integration review: https://github.com/ilakkmanoharan/YangMillsResearch/pull/118 . Components remain review-only; integrate once after #115 and all current-head gates.

@@ -43,7 +43,9 @@
     "source": "manuscript.md",
     "paper": "pdf/manuscript.pdf",
     "branch": "batch/w6-d1.r3.h13t-h",
-    "scope": "conditional finite analytic; no uniform physical proof"
+    "scope": "conditional finite analytic; no uniform physical proof",
+    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/118",
+    "initial_packet": "3a325f427c5cf1363948d94efa0a643789df56e3"
   },
   "status": "review-only parts; integrate once; no upstream delivery"
 }
