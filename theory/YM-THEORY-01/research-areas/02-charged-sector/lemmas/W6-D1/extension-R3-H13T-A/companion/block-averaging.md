@@ -1,7 +1,18 @@
 ---
 title: "Temporal block averaging of central-twist likelihoods"
 author: "Ilakkuvaselvi Manoharan — AI-assisted research"
+date: "29 December 2026"
+version: "v0.2 review repair"
 ---
+
+## Abstract
+
+For the finite stationary Wilson transfer lift of H13T, exact temporal Haar integration identifies the projected strip likelihood. Deterministic disjoint intervals yield centered row scores with zero mixed moments and a common outer-endpoint conditional expectation. This provides a harmonic-budget bound on the projected variance; it does not bound the original raw score or prove physical uniformity.
+
+## Background and relationship to prior work
+
+Wilson [1] provides the gauge-invariant Euclidean lattice setting. We use the finite stationary ground-state transfer lift of H13T [3], specifically its center-symmetry preservation of the ground-state law, strip-wise Haar integration, and exact cut pushforward. That owner research is a dependency rather than independent corroboration. The variance and reversible-chain arguments use standard conditional expectation, Jensen, Cauchy–Schwarz, and Markov mixing ideas; see [2] for the general finite Markov-chain framework. We do not assert novelty for those tools or for the conventional Wilson action. The contribution here is the particular finite projected block-likelihood comparison and its stated conditional application; novelty beyond the identified predecessor is not independently established.
+
 
 ## R1. Exact endpoint likelihood and conditional orthogonality
 
@@ -42,3 +53,18 @@ Temporal integration is Rao-Blackwellization. A small projected score variance d
 ## Scope
 
 Finite analytic proof subject to the specified stationary transfer assumptions; no continuum-uniform Wilson estimate, no mass-gap claim. The exact synthetic tests exercise reversible finite matrices, not the physical SU(2) transfer integral. Lean candidates are scalar reductions only and are unexecuted.
+
+## Reproducibility
+
+From the root of this packet run `python3 experiments/block_score_check.py > /tmp/h13ta-replay.json` and `cmp /tmp/h13ta-replay.json evidence/block-score-check.json`. Standard-library Python fractions, no data download. The existing output is exact synthetic finite Markov matrix evidence (7 models, 1,075 row projections, 493 conditional orthogonality identities, 153 weighted bounds, 63 stationary bounds, 102 minorization checks, 204 coarse inverse checks, 5 abstract obstruction checks). These are not simulated or observed SU(2) lattice data. The replay was reproduced byte-for-byte on 29 December 2026 CT. Run the supplied renderer with `sh render.sh` (Python, Matplotlib, Pillow, ReportLab, DejaVu Serif fonts); the pinned Lean command is documented separately in CHECKER_STATUS.md and has not run.
+
+
+## References
+
+[1] K. G. Wilson, Confinement of quarks, Physical Review D 10 (1974), 2445–2459. [DOI and publisher abstract](https://doi.org/10.1103/PhysRevD.10.2445).
+
+[2] D. A. Levin and Y. Peres, with contributions by E. L. Wilmer, Markov Chains and Mixing Times, second edition (2017). [Author's book page](https://pages.uoregon.edu/dlevin/MARKOV/).
+
+[3] I. Manoharan, W6-D1.R3.H13T, Relocatable center twists and exact cut-score decorrelation for the finite Wilson transfer law (2026), [pinned source](https://github.com/ilakkmanoharan/YangMillsResearch/blob/a48bed67a810ac62bc3e7af4a0d0f06347f5e005/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/manuscript.md), [review PR #92](https://github.com/ilakkmanoharan/YangMillsResearch/pull/92). Owner research in review; not an independent published result.
+
+Research direction: Ilakkuvaselvi Manoharan, Independent Researcher, Naperville, Illinois, USA; ORCID 0009-0008-8073-5416. Substantial AI-assisted derivation, coding and manuscript. Independent scientific review and manuscript-specific human approval not recorded. CC BY 4.0 manuscript; prepared for review.

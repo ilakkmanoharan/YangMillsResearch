@@ -1,7 +1,18 @@
 ---
 title: "Finite Wilson row bounds and coarse conditional likelihood budgets"
 author: "Ilakkuvaselvi Manoharan — AI-assisted research"
+date: "29 December 2026"
+version: "v0.2 review repair"
 ---
+
+## Abstract
+
+A finite temporal Wilson range bound and reversible contraction yield explicit upper estimates for the uniform-in-start projected block likelihood. A coarse two-stage endpoint filtration then has an inverse-moment budget for 0 < p <= 1. A two-state example rules out deriving a continuum-uniform budget from abstract transfer assumptions alone.
+
+## Background and relationship to prior work
+
+Wilson [1] provides the gauge-invariant Euclidean lattice setting. We use the finite stationary ground-state transfer lift of H13T [3], specifically its center-symmetry preservation of the ground-state law, strip-wise Haar integration, and exact cut pushforward. That owner research is a dependency rather than independent corroboration. The variance and reversible-chain arguments use standard conditional expectation, Jensen, Cauchy–Schwarz, and Markov mixing ideas; see [2] for the general finite Markov-chain framework. We do not assert novelty for those tools or for the conventional Wilson action. The contribution here is the particular finite projected block-likelihood comparison and its stated conditional application; novelty beyond the identified predecessor is not independently established.
+
 
 ## R2. Explicit finite Wilson bound
 
@@ -52,3 +63,20 @@ For a=1/n and b=n, Bernoulli's inequality gives 1-rho^(2n) at most 4/n, and henc
 ## Scope
 
 Finite analytic bound and coarse conditional reduction only. The original raw variance target, running-coupling uniformity, actual common-history W6-D1 and continuum mass gap remain open. Scalar Lean candidates are unexecuted.
+
+## Reproducibility
+
+From the root of this packet run `python3 experiments/block_score_check.py > /tmp/h13ta-replay.json` and `cmp /tmp/h13ta-replay.json evidence/block-score-check.json`. Standard-library Python fractions, no data download. The existing output is exact synthetic finite Markov matrix evidence (7 models, 1,075 row projections, 493 conditional orthogonality identities, 153 weighted bounds, 63 stationary bounds, 102 minorization checks, 204 coarse inverse checks, 5 abstract obstruction checks). These are not simulated or observed SU(2) lattice data. The replay was reproduced byte-for-byte on 29 December 2026 CT. Run the supplied renderer with `sh render.sh` (Python, Matplotlib, Pillow, ReportLab, DejaVu Serif fonts); the pinned Lean command is documented separately in CHECKER_STATUS.md and has not run.
+
+## Exact component dependency
+
+The reduction uses R1.H1–H3, especially the row supremum disjoint-block estimate in [the R1 companion PR #93](https://github.com/ilakkmanoharan/YangMillsResearch/pull/93). Original R1 source is immutable at [the predecessor manuscript](https://github.com/ilakkmanoharan/YangMillsResearch/blob/9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/companion/block-averaging.md). Revised R1 is included by exact stack ancestry and batch registration. No claim that an R1 review alone establishes this R2 proof.
+## References
+
+[1] K. G. Wilson, Confinement of quarks, Physical Review D 10 (1974), 2445–2459. [DOI and publisher abstract](https://doi.org/10.1103/PhysRevD.10.2445).
+
+[2] D. A. Levin and Y. Peres, with contributions by E. L. Wilmer, Markov Chains and Mixing Times, second edition (2017). [Author's book page](https://pages.uoregon.edu/dlevin/MARKOV/).
+
+[3] I. Manoharan, W6-D1.R3.H13T, Relocatable center twists and exact cut-score decorrelation for the finite Wilson transfer law (2026), [pinned source](https://github.com/ilakkmanoharan/YangMillsResearch/blob/a48bed67a810ac62bc3e7af4a0d0f06347f5e005/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/manuscript.md), [review PR #92](https://github.com/ilakkmanoharan/YangMillsResearch/pull/92). Owner research in review; not an independent published result.
+
+Research direction: Ilakkuvaselvi Manoharan, Independent Researcher, Naperville, Illinois, USA; ORCID 0009-0008-8073-5416. Substantial AI-assisted derivation, coding and manuscript. Independent scientific review and manuscript-specific human approval not recorded. CC BY 4.0 manuscript; prepared for review.

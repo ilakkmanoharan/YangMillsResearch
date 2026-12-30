@@ -1,2 +1,2 @@
-# R2 scope
-H4–H6 analytic finite bounds, coarse endpoint implication and abstract obstruction. Matrix tests do not establish physical running coupling. Scoped Lean candidates unexecuted; no axiom acceptance.
+# R2 component verification
+H4–H6 conditional finite bounds, coarse endpoint implication and abstract obstruction; depends on R1 proof and H13T exact source. Replay: python3 experiments/block_score_check.py > /tmp/h13ta-replay.json; cmp /tmp/h13ta-replay.json evidence/block-score-check.json. Seven synthetic models; exact counts in the receipt. No physical running-coupling verdict, no accepted Lean or axioms.
