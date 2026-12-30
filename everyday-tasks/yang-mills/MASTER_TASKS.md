@@ -1,5 +1,5 @@
 # Master research task list
-Graph revision: 17
+Graph revision: 18
 NEXT_TASK_ID: NONE
 NEXT_ELIGIBLE_ID: task1.1.1.1.1
 The next highest-priority eligible task is task1.1.1.1.1.

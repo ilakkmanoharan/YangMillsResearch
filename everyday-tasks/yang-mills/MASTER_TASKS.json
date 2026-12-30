@@ -86,6 +86,21 @@
           "receipt_id": "SciLayer-84d87a44de53e812b678675155d363ecc4999bbe-W6-D1.R3.H13T-E",
           "result": "Vercel deployment success, live article page and exact PDF Git blob verified for W6-D1.R3.H13T-E. No Zenodo/alphaXiv/official receipt.",
           "scope": "Live published preprint; finite analytic result and scoped Lean support only, independent review and full continuum theorem not established."
+        },
+        {
+          "evidence_url": "https://github.com/ilakkmanoharan/lemmalib/pull/115",
+          "observed_at": "2026-12-30T05:47:09.160051+00:00",
+          "public_archive": {
+            "branch": "archive/w6-d1-h13te-scoped-20261229",
+            "exact_source_matches": 4,
+            "head": "16d04a364e709b351b2ec6dee21803ee451f78f3",
+            "pr": 115,
+            "repo": "ilakkmanoharan/lemmalib",
+            "total_source": 4
+          },
+          "receipt_id": "H13T-E-lemmalib-115",
+          "result": "4/4 exact source artifacts read back in public scoped archive and passive private backup.",
+          "scope": "Reusable scoped checked declarations and parent source/PDF as provenance; no new scholarly output or upstream acceptance."
         }
       ],
       "status": "waiting_children",
@@ -711,9 +726,9 @@
     }
   ],
   "expired_ids": [],
-  "generated_at": "2026-12-30T05:43:09.257156+00:00",
+  "generated_at": "2026-12-30T05:47:42.363196+00:00",
   "next_eligible_id": "task1.1.1.1.1",
   "next_task_id": null,
   "reason": "active claim; sequential default or capacity exhausted",
-  "revision": 17
+  "revision": 18
 }
