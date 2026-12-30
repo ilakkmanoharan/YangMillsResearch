@@ -1458,6 +1458,22 @@
         "W6-D1.R3.H13T-F #111"
       ],
       "review_only": true,
+      "kernel_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/112"
+    },
+    {
+      "id": "W6-D1.R3.H13T-G.R2",
+      "title": "Exact half-defect interpolation and projected plaquette covariance",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/defect-interpolation.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d22d9cf502b4654127589ecee875f67254e9f466",
+      "status": "finite actual Wilson half-defect bridge identity and projected covariance criterion; scalar contrast accepted; physical covariance bound OPEN",
+      "dependencies": [
+        "W6-D1.R3.H13T-F #111"
+      ],
+      "review_only": true,
       "kernel_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028"
     }
   ]
