@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29T21:37:00Z",
+  "as_of": "2026-12-29",
   "status": "archive reconciliation; not fresh proof verification",
   "papers": [
     {
@@ -1312,6 +1312,83 @@
       ],
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/89",
       "public_archives": []
+    },
+    {
+      "id": "W6-D1.R3.H13T",
+      "title": "Relocatable center twists and exact cut-score decorrelation for the finite Wilson transfer law",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/pdf/manuscript.pdf",
+      "source_ref": "c561f51bae6d8d0d81010fdc6a4ee83da779921a",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "finite analytic actual stationary Wilson slab endpoint lift and exact cut-score covariance cancellation; p=1 inverse moment criterion; scoped Lean unexecuted, no kernel/axiom verdict, running-coupling and conditional budget OPEN",
+      "packet_file_count": 22,
+      "source_ref_scope": "immutable identity-corrected packet; original packet history retained",
+      "component_prs": [
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/90",
+          "head": "90af70d84534cd17efff2ea67b5daf92b8173bcc"
+        },
+        {
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/91",
+          "head": "62231bb6597ab5a1fe8fce9caa7333de67bb94b3"
+        }
+      ],
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/92",
+      "public_archives": [
+        {
+          "repo": "ilakkmanoharan/LemmaPilot-evidence",
+          "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/86",
+          "head": "8b1fc71bec86cd0b1f7f5db56b69732c3168222e",
+          "canonical_blobs_matched": 22
+        },
+        {
+          "repo": "ilakkmanoharan/YangMillsMassGapLab",
+          "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/63",
+          "head": "3f3649fae12a65fd4a376ff96b25941f62c699c2",
+          "canonical_blobs_matched": 22
+        },
+        {
+          "repo": "ilakkmanoharan/ilak-conjectures",
+          "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/109",
+          "head": "754dcb028556736b340585a6c471b8c7fc72dd53",
+          "canonical_blobs_matched": 22
+        },
+        {
+          "repo": "ilakkmanoharan/lemmalib",
+          "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/113",
+          "head": "6cd9e486e21758b47592850b6bb89e0c918d4f74",
+          "canonical_blobs_matched": 22
+        }
+      ],
+      "review_current_heads": [
+        {
+          "pr": 90,
+          "head": "9860f2646c20100f057ed6000fb7429be46586a4"
+        },
+        {
+          "pr": 91,
+          "head": "25c70c26c8bd1b4d51b1fb4f167c2c341da891e5"
+        }
+      ]
+    },
+    {
+      "id": "W6-D1.R3.H13T.R1",
+      "title": "Exact stationary Wilson endpoint lift on a ground-state slab",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/pdf/transfer-lift.pdf",
+      "source_ref": "90af70d84534cd17efff2ea67b5daf92b8173bcc",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "finite analytic component; complete formalization and trusted kernel/axiom verdict OPEN",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/90",
+      "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/92",
+      "dependencies": [
+        "W6-D1",
+        "W6-D1.R3.H12 #89"
+      ],
+      "review_only": true,
+      "current_review_head": "9860f2646c20100f057ed6000fb7429be46586a4"
     }
   ]
 }
