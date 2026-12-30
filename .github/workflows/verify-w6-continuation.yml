@@ -1,4 +1,4 @@
-name: W6 H13T-I-TUBE-AXIS exact scoped Lean audit
+name: W6 congestion and occupation exact scoped Lean audit
 on:
   push:
     branches: ['research/w6-kernel-audit-20261229']
@@ -12,46 +12,55 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
+          ref: '944a56b021ce7c7811638a52d70febfa2610bebb'
           persist-credentials: false
       - name: Install Lean toolchain manager
         run: |
           set -euo pipefail
           curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
-      - name: Verify exact proof sources, dependency, and axioms
-        working-directory: research/w6-kernel-audit-20261229/h13ti-axis
+      - name: Verify exact source bytes, pinned dependency and scoped kernel declarations
         run: |
           set -euo pipefail
-          cat lean-toolchain
+          test "$(git rev-parse HEAD)" = '944a56b021ce7c7811638a52d70febfa2610bebb'
+          cat > /tmp/lp-lean-sha256 <<'EOF'
+          f0e20fe1ab693ff76ed5352de31790441d14300f011ca5b4faa797d0ab6709c7  theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-LOCAL-OCCUPATION/formal/LocalOccupation.lean
+          c02032e831a44aac039ebd902c99abbe2d311f7a9069f6f4c19a14584adcfb45  theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-LOCAL-OCCUPATION/formal/lakefile.toml
+          55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-LOCAL-OCCUPATION/formal/lean-toolchain
+          794627ee1387be28d8c236a4764ab17f570b12e5ca767e1f487f181f983ffad5  theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE-AXIS-CONGESTION/formal/LocalCongestion.lean
+          2c755b89c868dfd9bfb68d6758e8505f14554a3f60378255874955cbae0986a4  theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE-AXIS-CONGESTION/formal/lakefile.toml
+          55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE-AXIS-CONGESTION/formal/lean-toolchain
+          EOF
+          sha256sum -c /tmp/lp-lean-sha256
+          if grep -nE '\b(sorry|admit|sorryAx)\b|^[[:space:]]*axiom[[:space:]]' 'theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE-AXIS-CONGESTION/formal/LocalCongestion.lean' 'theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-LOCAL-OCCUPATION/formal/LocalOccupation.lean'; then exit 1; fi
+          cd 'theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-LOCAL-OCCUPATION/formal'
           lean --version
-          sha256sum -c SHA256SUMS
           lake update
           lake exe cache get
           pin="$(git -C .lake/packages/mathlib rev-parse HEAD)"
           echo "Mathlib commit: $pin"
           test "$pin" = c44e0c8ee63ca166450922a373c7409c5d26b00b
-          failed=0
-          for f in AxisFrustration.lean; do
-            echo "Checking $f"
-            if grep -nE '^[[:space:]]*(sorry|admit|axiom)[[:space:]]' "$f"; then exit 1; fi
-            if ! lake env lean "$f" 2>&1 | tee "$f.log"; then failed=1; fi
-            if grep -iE 'declaration uses.*sorry|sorryAx' "$f.log"; then failed=1; fi
-          done
+          cp "$GITHUB_WORKSPACE/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE-AXIS-CONGESTION/formal/LocalCongestion.lean" LocalCongestion.lean
+          lake env lean LocalCongestion.lean
+          cp LocalCongestion.lean CongestionAxiomAudit.lean
+          printf '\n#print axioms WilsonLocalCongestion.shared_load_le\n' >> CongestionAxiomAudit.lean
+          lake env lean CongestionAxiomAudit.lean 2>&1 | tee congestion.log
+          lake env lean LocalOccupation.lean 2>&1 | tee occupation.log
           python3 - <<'PY'
-          import glob, re
-          expected = {'WilsonAxisFrustration.two_step_cauchy','WilsonAxisFrustration.determinant_lower','WilsonAxisFrustration.spherical_cap_bound','WilsonAxisFrustration.orthogonal_half_turns'}
-          lines = [line.strip() for path in glob.glob('*.lean.log') for line in open(path)
-                   if 'depends on axioms:' in line or 'does not depend on any axioms' in line]
+          import re
+          expected={'WilsonLocalCongestion.shared_load_le','WilsonLocalOccupation.survival_step','WilsonLocalOccupation.loss_from_norm'}
+          lines=[line.strip() for f in ('congestion.log','occupation.log') for line in open(f) if 'depends on axioms:' in line or 'does not depend on any axioms' in line]
           observed=set()
           for line in lines:
               print(line)
-              match=re.search(r"'([^']+)'",line)
-              assert match, line
-              observed.add(match.group(1))
+              m=re.search(r"'([^']+)'",line)
+              assert m,line
+              observed.add(m.group(1))
               if 'depends on axioms:' in line:
                   ax=re.search(r'\[(.*)\]',line)
-                  assert ax and set(x.strip() for x in ax[1].split(',')) <= {'propext','Classical.choice','Quot.sound'}, line
-          assert observed == expected and len(lines)==len(expected), (observed,expected,lines)
-          print("Exact scoped declarations accepted with permitted axioms; full mathematical hypotheses remain open.")
+                  assert ax and set(x.strip() for x in ax[1].split(',')) <= {'propext','Classical.choice','Quot.sound'},line
+          assert observed==expected and len(lines)==len(expected),(observed,expected,lines)
+          print("Three exact scoped scalar declarations accepted; full hypotheses remain open.")
           PY
-          test "$failed" = 0
+          cd "$GITHUB_WORKSPACE"
+          sha256sum -c /tmp/lp-lean-sha256
