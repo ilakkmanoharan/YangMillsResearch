@@ -1,0 +1,116 @@
+{
+  "schema": "lemmapilot.lemma-batch.v3",
+  "lemma_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR",
+  "theory_id": "YM-THEORY-01",
+  "area_id": "02-charged-sector",
+  "question_id": "W6-D1",
+  "classification": "public-safe",
+  "parent_status": "conditional",
+  "parent_paper": {
+    "id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.paper",
+    "source": {
+      "path": "manuscript.md",
+      "sha256": "20bba177fb4e39a3ba026e16155d88b267fcee57401b3a1520130201c01632d6"
+    },
+    "pdf": {
+      "path": "pdf/manuscript.pdf",
+      "sha256": "f9c24108a1522294c6a0fe9e550788b039e296c455f67349eccc194ae1b99c4f"
+    },
+    "reviewed": true,
+    "context": {
+      "kind": "parent",
+      "theory_id": "YM-THEORY-01",
+      "area_id": "02-charged-sector",
+      "question_id": "W6-D1",
+      "lemma_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR",
+      "component_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR",
+      "reduction_id": null,
+      "hypothesis_id": null,
+      "proof_id": null,
+      "status": "conditional"
+    }
+  },
+  "components": [
+    {
+      "id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01",
+      "kind": "reduction",
+      "parent_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR",
+      "status": "conditional",
+      "statement": "Mean squared anchored relative-loop defect bounds staple radius and normalized axis difference.",
+      "depends_on": [],
+      "paper": {
+        "id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01.paper",
+        "source": {
+          "path": "papers/r01.md",
+          "sha256": "5924ff551ca3417f23049dd0b85f8d9e2290637a1ee1321962c08018dd339655"
+        },
+        "pdf": {
+          "path": "pdf/r01.pdf",
+          "sha256": "3c214e12948b833b2ade629e1b659bdede03e353b806ead6907ff30ab21007dd"
+        },
+        "reviewed": true,
+        "context": {
+          "kind": "reduction",
+          "theory_id": "YM-THEORY-01",
+          "area_id": "02-charged-sector",
+          "question_id": "W6-D1",
+          "lemma_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR",
+          "component_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01",
+          "reduction_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01",
+          "hypothesis_id": null,
+          "proof_id": null,
+          "status": "conditional"
+        }
+      }
+    },
+    {
+      "id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01.H01",
+      "kind": "hypothesis",
+      "parent_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01",
+      "status": "conditional",
+      "statement": "Conditional surviving-pair defect mean yields favorable alignment probability; unrestricted alignment fails on opposed central Wilson staples.",
+      "depends_on": [
+        "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01"
+      ],
+      "paper": {
+        "id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01.H01.paper",
+        "source": {
+          "path": "papers/r01.h01.md",
+          "sha256": "fd6b49cfac2170775cdb895c0dead68647acbde6b07e63d6cbf5b61af9b699f9"
+        },
+        "pdf": {
+          "path": "pdf/r01.h01.pdf",
+          "sha256": "5ab5f96047de9bee34844be83ca4078d0ca17bffe61a618fb0571747d73e8c4f"
+        },
+        "reviewed": true,
+        "context": {
+          "kind": "hypothesis",
+          "theory_id": "YM-THEORY-01",
+          "area_id": "02-charged-sector",
+          "question_id": "W6-D1",
+          "lemma_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR",
+          "component_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01.H01",
+          "reduction_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01",
+          "hypothesis_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01.H01",
+          "proof_id": null,
+          "status": "conditional"
+        }
+      }
+    }
+  ],
+  "external_dependencies": [
+    {
+      "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/149",
+      "head": "f252cc6bd07c5e6282ae5cfaf9a072532b3a8f25",
+      "scope": "common cap analytic; no kernel verdict"
+    },
+    {
+      "id": "W6-D1.R3.H13T-I-LOCAL-OCCUPATION",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/146",
+      "head": "944a56b021ce7c7811638a52d70febfa2610bebb",
+      "scope": "conditional predecessor"
+    }
+  ],
+  "review_scope": "Offline PDF layout and source consistency only; no independent reviewer acceptance."
+}
