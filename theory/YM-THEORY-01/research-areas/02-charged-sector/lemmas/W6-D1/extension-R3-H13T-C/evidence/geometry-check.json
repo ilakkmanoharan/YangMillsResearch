@@ -1,0 +1,9 @@
+{
+  "scope": "deterministic floating geometry and rotation checks only; no Gibbs or kernel checker",
+  "eigenvalue_cases": 48,
+  "exact_configuration_float_cases": 5,
+  "random_quaternion_identity_cases": 100,
+  "haar_ball_scalar_cases": 5,
+  "max_rotation_residual": 3.552713678800501e-15,
+  "seed": 20261229
+}
