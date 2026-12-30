@@ -673,6 +673,39 @@
                   "head": "3d939d200bad810041bcf50851be536d4ba21711",
                   "source_ref": "c5fc158134ef97147ae1089873d8240505b3397c"
                 }
+              ],
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/115",
+              "publication_receipt": "registers/publication-receipts/2026-12-30-W6-H13T-G.json",
+              "scilayer": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-g-posterior-concentration",
+              "public_archives": [
+                {
+                  "repository": "ilakkmanoharan/YangMillsMassGapLab",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/64",
+                  "head": "b4a7ff48e421bb457031dea3902db4afc91a4c8e",
+                  "canonical_blobs_matched": 27,
+                  "dependency_gap": "H13T-F not yet identified in this archive; exact G packet only, dependency canonical"
+                },
+                {
+                  "repository": "ilakkmanoharan/ilak-conjectures",
+                  "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/111",
+                  "head": "a5794e45a9406cee2b67dc01326823fc4fd34fee",
+                  "canonical_blobs_matched": 27,
+                  "dependency_gap": "H13T-F not yet identified in this archive; exact G packet only, dependency canonical"
+                },
+                {
+                  "repository": "ilakkmanoharan/lemmalib",
+                  "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/117",
+                  "head": "f30bc95071ca0ab99302f80636fa8019c6b09160",
+                  "canonical_blobs_matched": 27,
+                  "dependency_gap": null
+                },
+                {
+                  "repository": "ilakkmanoharan/LemmaPilot-evidence",
+                  "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/87",
+                  "head": "e5399da8c072a81cd66f0f54bb42d409ff59efc0",
+                  "canonical_blobs_matched": 27,
+                  "dependency_gap": "H13T-F not yet identified in this archive; exact G packet only, dependency canonical"
+                }
               ]
             }
           ]
