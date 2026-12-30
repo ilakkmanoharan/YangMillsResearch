@@ -1,4 +1,6 @@
-# Chapter catalog
+# Historical milestone catalog
+
+For the canonical thematic book organization, see [concept chapters](chapters/concepts/README.md). Historical links are preserved.
 
 - [Chapter 00 — Problem, scope and strategy](chapters/00.md)
 - [Chapter 01 — Early Wilson transfer and exact certificates](chapters/01.md)

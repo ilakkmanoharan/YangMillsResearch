@@ -4,7 +4,7 @@ A public research archive documenting the route toward the four-dimensional Yang
 
 **Status: open.** This archive contains finite-cutoff proofs, restricted Lean certificates, counterexamples, conditional reductions, publication provenance, and open conjectures. No Millennium Prize solution is claimed.
 
-[Chapter catalog](CATALOG.md) · [Proof status](PROOF_STATUS.md) · [Public PR index](PR_INDEX.md) · [External contributions](EXTERNAL_CONTRIBUTIONS.md) · [Publication register](PUBLICATION_REGISTER.md) · [Research workflow](AGENTS.md)
+[Concept-organized book](chapters/concepts/README.md) · [Historical milestone catalog](CATALOG.md) · [Proof status](PROOF_STATUS.md) · [Public PR index](PR_INDEX.md) · [External contributions](EXTERNAL_CONTRIBUTIONS.md) · [Publication register](PUBLICATION_REGISTER.md) · [Research workflow](AGENTS.md)
 
 ## Theory-first library
 
@@ -30,3 +30,7 @@ Research direction: Ilakkuvaselvi Manoharan ([ORCID](https://orcid.org/0009-0008
 4. Relativistic continuum reconstruction and survival of the gap.
 
 Read the original [Clay problem statement](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf).
+
+## Repository separation
+
+This repository is the canonical research book; [YangMillsMassGapLab](https://github.com/ilakkmanoharan/YangMillsMassGapLab) is the research execution lab. See [design](designs/REPOSITORY_ROLE.md). Historical task catalogs remain reference records; no new execution queue is activated here.

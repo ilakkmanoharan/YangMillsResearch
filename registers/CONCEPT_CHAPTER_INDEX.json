@@ -1,0 +1,478 @@
+{
+  "schema": "yangmills.concept-chapter-index.v1",
+  "source": "registers/LEMMA_CATALOG.json",
+  "as_of": "2026-12-30",
+  "scope": "path inventory, no fresh proof or receipt verification",
+  "papers": [
+    {
+      "id": "CCGV-11",
+      "title": "CCGV-11: Yang-Mills field interactions and gravitational curvature",
+      "concept": "08",
+      "packet": "theory/EYM-THEORY-01/research-areas/01-classical-curvature/lemmas/CCGV-11",
+      "pdf": "archive/new-conjectures-catelog/CCGV-11/PAPER.pdf",
+      "historical_status": "Historical analytical/conditional or theory paper; no new Lean verification claimed.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/15",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "CCGV-11A",
+      "title": "CCGV-11A: Yang-Mills null-energy budgets and conditional optical focusing",
+      "concept": "10",
+      "packet": "theory/EYM-THEORY-01/research-areas/03-null-focusing/lemmas/CCGV-11A",
+      "pdf": "archive/research/CCGV-11A/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/14",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "CCGV-11B",
+      "title": "CCGV-11B: Double-null Einstein–Yang–Mills flux thresholds for trapped spheres",
+      "concept": "10",
+      "packet": "theory/EYM-THEORY-01/research-areas/03-null-focusing/lemmas/CCGV-11B",
+      "pdf": "archive/research/CCGV-11B/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/13",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5A",
+      "title": "Center-equivariant label hierarchies and exact collective observables",
+      "concept": "02",
+      "packet": "theory/YM-THEORY-01/research-areas/01-labels-and-affinity/lemmas/L5A",
+      "pdf": "archive/research/ym-53b7d-h2-w-l5/L5A/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/16",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5B",
+      "title": "An exact unit seed affinity and a binary collective-information diagnostic",
+      "concept": "02",
+      "packet": "theory/YM-THEORY-01/research-areas/01-labels-and-affinity/lemmas/L5B",
+      "pdf": "archive/research/ym-53b7d-h2-w-l5/L5B/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/17",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5C",
+      "title": "Exceptional-fiber budgets for renormalized midpoint affinity",
+      "concept": "02",
+      "packet": "theory/YM-THEORY-01/research-areas/01-labels-and-affinity/lemmas/L5C",
+      "pdf": "archive/research/ym-53b7d-h2-w-l5/L5C/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/18",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5D",
+      "title": "Matched-transition overlap and a charged-sector coercivity certificate",
+      "concept": "03",
+      "packet": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/L5D",
+      "pdf": "archive/research/ym-53b7d-h2-w-l5/L5D/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/19",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5E",
+      "title": "Relative boundary energy and a scale-preserving neutral Poincare reduction",
+      "concept": "04",
+      "packet": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/L5E",
+      "pdf": "archive/research/ym-53b7d-h2-w-l5/L5E/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/21",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5F",
+      "title": "Conditional microscopic and physical spectral-gap assembly",
+      "concept": "05",
+      "packet": "theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/L5F",
+      "pdf": "archive/research/ym-53b7d-h2-w-l5/L5F/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/20",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5C2",
+      "title": "Global twist affinity obstruction and entropy-controlled collective revelation",
+      "concept": "02",
+      "packet": "theory/YM-THEORY-01/research-areas/01-labels-and-affinity/lemmas/L5C2",
+      "pdf": "archive/research/ym-uniform-continuum-20261227/L5C2/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/24",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5D3",
+      "title": "Phase-holonomy path comparison for charged Wilson sectors",
+      "concept": "03",
+      "packet": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/L5D3",
+      "pdf": "archive/research/ym-uniform-continuum-20261227/L5D3/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/22",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5E3",
+      "title": "Bounded-conflict conditional-expectation sweeps and a neutral-sector gap reduction",
+      "concept": "04",
+      "packet": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/L5E3",
+      "pdf": "archive/research/ym-uniform-continuum-20261227/L5E3/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/23",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "YM-54",
+      "title": "Diagonal Schwinger limits and nontriviality witnesses for a continuum construction",
+      "concept": "06",
+      "packet": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/YM-54",
+      "pdf": "archive/research/ym-uniform-continuum-20261227/YM-54/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/25",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "YM-55",
+      "title": "Reflection-positive reconstruction gates and transfer-gap survival",
+      "concept": "07",
+      "packet": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/YM-55",
+      "pdf": "archive/research/ym-uniform-continuum-20261227/YM-55/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/27",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5D3-W",
+      "title": "Cut-supported center twists and charged Wilson transfer coercivity",
+      "concept": "03",
+      "packet": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/L5D3-W",
+      "pdf": "archive/research/ym-wilson-actual-20261227/L5D3-W/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/26",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5E3-W",
+      "title": "Explicit Wilson Gibbs influences, variance factorization and strong-coupling transfer bounds",
+      "concept": "04",
+      "packet": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/L5E3-W",
+      "pdf": "archive/research/ym-wilson-actual-20261227/L5E3-W/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/29",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "YM-54-W",
+      "title": "Wilson partition entropy, bare plaquette moment bounds and a renormalized tightness gate",
+      "concept": "06",
+      "packet": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/YM-54-W",
+      "pdf": "archive/research/ym-wilson-actual-20261227/YM-54-W/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/30",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "YM-55-W",
+      "title": "Constructing the time semigroup from lattice reflection forms: gap transfer and reconstruction obstructions",
+      "concept": "07",
+      "packet": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/YM-55-W",
+      "pdf": "archive/research/ym-wilson-actual-20261227/YM-55-W/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/28",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5D3-W2",
+      "title": "Average-overlap and weighted phase transport for Wilson charged sectors",
+      "concept": "03",
+      "packet": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/L5D3-W2",
+      "pdf": "archive/research/ym-wilson-w2-20261227/L5D3-W2/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/31",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5E3-W2",
+      "title": "Overlapping-block maximal correlation and multiscale Wilson coercivity",
+      "concept": "04",
+      "packet": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/L5E3-W2",
+      "pdf": "archive/research/ym-wilson-w2-20261227/L5E3-W2/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/32",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "YM-54-W2",
+      "title": "Finite Wilson variance and nonzero spectral correlation witnesses",
+      "concept": "06",
+      "packet": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/YM-54-W2",
+      "pdf": "archive/research/ym-wilson-w2-20261227/YM-54-W2/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/33",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "YM-55-W2",
+      "title": "Dense-rotation testing and spectral gap transfer in relativistic reconstruction",
+      "concept": "07",
+      "packet": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/YM-55-W2",
+      "pdf": "archive/research/ym-wilson-w2-20261227/YM-55-W2/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/34",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5D3-W3",
+      "title": "Gauge-compatible defect transport and Wilson path-space entropy",
+      "concept": "03",
+      "packet": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/L5D3-W3",
+      "pdf": "archive/research/ym-wilson-w3-20261228/L5D3-W3/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/35",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5E3-W3",
+      "title": "Separator maximal correlation and physical-time variance comparison",
+      "concept": "04",
+      "packet": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/L5E3-W3",
+      "pdf": "archive/research/ym-wilson-w3-20261228/L5E3-W3/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/36",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "YM-54-W3",
+      "title": "Smeared Wilson plaquette observables, cumulant bounds and nonzero witnesses",
+      "concept": "06",
+      "packet": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/YM-54-W3",
+      "pdf": "archive/research/ym-wilson-w3-20261228/YM-54-W3/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/37",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "YM-55-W3",
+      "title": "Discrete rotation Ward defects and corrected relativistic reconstruction",
+      "concept": "07",
+      "packet": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/YM-55-W3",
+      "pdf": "archive/research/ym-wilson-w3-20261228/YM-55-W3/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/38",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "interaction-rotation-curvature",
+      "title": "Interaction, Rotation and Curvature: Vortices, Gauge Fields, Horizons and Causal Information",
+      "concept": "08",
+      "packet": "theory/EYM-THEORY-01/research-areas/01-classical-curvature/lemmas/IRC",
+      "pdf": "archive/theory/interaction-rotation-curvature/IRC_Einstein_Yang_Mills_Research.pdf",
+      "historical_status": "Historical analytical/conditional or theory paper; no new Lean verification claimed.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/39",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "ym-gr-01",
+      "title": "YM-GR-01: Gauge-Field Stress-Energy and Quantitative Curvature Comparison",
+      "concept": "08",
+      "packet": "theory/EYM-THEORY-01/research-areas/01-classical-curvature/lemmas/ym-gr-01",
+      "pdf": "archive/theory/interaction-rotation-curvature/ym-gr-followup/ym-gr-01/YM_GR_01_Research.pdf",
+      "historical_status": "Historical analytical/conditional or theory paper; no new Lean verification claimed.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/40",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "ym-gr-04",
+      "title": "YM-GR-04: Weighted Energy Feedback and a Quantitative Small-Gain Criterion",
+      "concept": "09",
+      "packet": "theory/EYM-THEORY-01/research-areas/02-feedback-and-gap/lemmas/ym-gr-04",
+      "pdf": "archive/theory/interaction-rotation-curvature/ym-gr-followup/ym-gr-04/YM_GR_04_Research.pdf",
+      "historical_status": "Historical analytical/conditional or theory paper; no new Lean verification claimed.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/42",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "ym-gr-05",
+      "title": "YM-GR-05: Curved-Spacetime Gap Stability and a Horizon Redshift Obstruction",
+      "concept": "09",
+      "packet": "theory/EYM-THEORY-01/research-areas/02-feedback-and-gap/lemmas/ym-gr-05",
+      "pdf": "archive/theory/interaction-rotation-curvature/ym-gr-followup/ym-gr-05/YM_GR_05_Research.pdf",
+      "historical_status": "Historical analytical/conditional or theory paper; no new Lean verification claimed.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/41",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "ym-gr-06",
+      "title": "YM-GR-06: Integrated Gauge Flux and a Conditional Trapped-Sphere Threshold",
+      "concept": "10",
+      "packet": "theory/EYM-THEORY-01/research-areas/03-null-focusing/lemmas/ym-gr-06",
+      "pdf": "archive/theory/interaction-rotation-curvature/ym-gr-followup/ym-gr-06/YM_GR_06_Research.pdf",
+      "historical_status": "Historical analytical/conditional or theory paper; no new Lean verification claimed.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/43",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5D3-W4",
+      "title": "Endpoint entropy cancellation via the twist posterior",
+      "concept": "03",
+      "packet": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/L5D3-W4",
+      "pdf": "research/ym-wilson-w4-20261228/L5D3-W4/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/4",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "L5E3-W4",
+      "title": "Physical separator coercivity through conditional variance",
+      "concept": "04",
+      "packet": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/L5E3-W4",
+      "pdf": "research/ym-wilson-w4-20261228/L5E3-W4/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/2",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "YM-54-W4",
+      "title": "Resolvent averaging and renormalized correlation persistence",
+      "concept": "06",
+      "packet": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/YM-54-W4",
+      "pdf": "research/ym-wilson-w4-20261228/YM-54-W4/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/3",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "YM-55-W4",
+      "title": "Local Wilson score cancellation and dynamical rotation defects",
+      "concept": "07",
+      "packet": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/YM-55-W4",
+      "pdf": "research/ym-wilson-w4-20261228/YM-55-W4/Research_Paper.pdf",
+      "historical_status": "Historical restricted/conditional evidence; consult exact audit and manuscript. Full continuum claim not verified.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/1",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "W5-D1",
+      "title": "Sequential likelihood budgets and charged-sector endpoint overlap",
+      "concept": "03",
+      "packet": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W5-D1",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W5-D1/packet/Research_Paper.pdf",
+      "historical_status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/5",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "W5-E1",
+      "title": "Martingale innovation Gram bounds for physical-block coercivity",
+      "concept": "04",
+      "packet": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W5-E1",
+      "pdf": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W5-E1/packet/Research_Paper.pdf",
+      "historical_status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/7",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "W5-54",
+      "title": "Compact-time spectral filtering and local nonvanishing criteria",
+      "concept": "06",
+      "packet": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W5-54",
+      "pdf": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W5-54/packet/Research_Paper.pdf",
+      "historical_status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/6",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "W5-55",
+      "title": "Gauge-covariant plaquette score fields and the rotation-matching obstruction",
+      "concept": "07",
+      "packet": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W5-55",
+      "pdf": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W5-55/packet/Research_Paper.pdf",
+      "historical_status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/8",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "W6-E1",
+      "title": "Weighted innovation Gram contraction and average-overlap charged coercivity",
+      "concept": "04",
+      "packet": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1",
+      "pdf": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/packet/Research_Paper.pdf",
+      "historical_status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/10",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "W6-55",
+      "title": "Covariant link deformation normalization and conditional rotation matching",
+      "concept": "07",
+      "packet": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55",
+      "pdf": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/packet/Research_Paper.pdf",
+      "historical_status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/9",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "W6-D1",
+      "title": "Quadratic conditional likelihood budgets for Wilson endpoint mixtures",
+      "concept": "03",
+      "packet": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/packet/Research_Paper.pdf",
+      "historical_status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/11",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "W6-54",
+      "title": "Local SU(2) variance and a dual finite-energy spectral witness",
+      "concept": "06",
+      "packet": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54",
+      "pdf": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/packet/Research_Paper.pdf",
+      "historical_status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/12",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "YM-MIDPOINT-OBSTRUCTION",
+      "title": "Wilson midpoint free-energy obstruction",
+      "concept": "02",
+      "packet": "theory/YM-THEORY-01/research-areas/01-labels-and-affinity/lemmas/YM-MIDPOINT-OBSTRUCTION",
+      "pdf": "theory/YM-THEORY-01/research-areas/01-labels-and-affinity/lemmas/YM-MIDPOINT-OBSTRUCTION/packet/YM53B7dH2W_Wilson_Midpoint_Free_Energy.pdf",
+      "historical_status": "Historical published preprint; mapping review required.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/45",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "YM-CONDITIONAL-SPECTRAL",
+      "title": "Yang–Mills conditional spectral reductions",
+      "concept": "05",
+      "packet": "theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-CONDITIONAL-SPECTRAL",
+      "pdf": "theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-CONDITIONAL-SPECTRAL/packet/yang-mills-conditional-spectral-reductions.pdf",
+      "historical_status": "Historical published preprint; mapping review required.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/44",
+      "record_status": "indexed-existing-paths"
+    },
+    {
+      "id": "YM-53B4B",
+      "title": "Quadratic Interscale Leakage and Uniform Conditional-Channel Contraction",
+      "concept": "04",
+      "packet": null,
+      "pdf": null,
+      "historical_status": "Analytical restricted results and historical scalar Lean declarations; actual Wilson hypotheses remain open.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/46",
+      "record_status": "source-reconciliation-required"
+    },
+    {
+      "id": "YM-53B6F",
+      "title": "Action-Budget Partitions and Coarse-Transfer Gap Comparison",
+      "concept": "05",
+      "packet": null,
+      "pdf": null,
+      "historical_status": "Analytical restricted results and historical scalar Lean declarations; actual Wilson hypotheses remain open.",
+      "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/47",
+      "record_status": "source-reconciliation-required"
+    }
+  ]
+}
