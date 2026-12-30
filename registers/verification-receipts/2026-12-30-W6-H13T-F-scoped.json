@@ -1,0 +1,124 @@
+{
+  "schema": "lemmapilot.scoped-research-receipt.v1",
+  "id": "W6-D1.R3.H13T-F",
+  "packet_commit": "b57f350f273453dce62e6228bcfd86ff7d4a615e",
+  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/111",
+  "components": [
+    {
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/109",
+      "head": "148cacc0f5fc2a8aed812b36fa7e3051cda6db77"
+    },
+    {
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/110",
+      "head": "ad0658e1ab2830cdd3d5b4114fab2ec09b2cc7d4"
+    }
+  ],
+  "predecessor": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/108",
+  "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/b57f350f273453dce62e6228bcfd86ff7d4a615e/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/pdf/manuscript.pdf",
+  "verification": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52688919038/job/163060698831",
+  "scope": "finite analytic neutral-first disintegration and three checked finite sum/scalar declarations only; physical uniform posterior, full measure formalization and continuum gap remain open",
+  "next_action": "derive uniform physical prefix odds or valid rare-fiber adaptive cost; check prescribed order with charged histories",
+  "source_files": [
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/companion/neutral-fiber.md",
+      "blob": "735bf3f0ac2ee19e3d9c0540f30df9dc58a6a06c"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/companion/neutral-fiber.pdf",
+      "blob": "bf925119a5d85d36068b1b2e4024f5b5c6e99bc4"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/companion/neutral-fiber-VERIFICATION.md",
+      "blob": "e4c4d9a6de31772bb4ab30c96c014c19cb22e83b"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/experiments/check.py",
+      "blob": "bf12323b3069f1554ce9c5d910a7e96f99055503"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/evidence/check.json",
+      "blob": "0582b25b6699703d616ff7062c45a2cc55465c28"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/experiments/render_pdf.py",
+      "blob": "a1f8ac86522c38af21c6893ffec0a89fa54f134b"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/R1-SHA256SUMS",
+      "blob": "89ff54417661604c034c7afc43c22f2ba67d2869"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/companion/posterior-odds.md",
+      "blob": "5670d4affc10600f4262333467f1f5ba7f4bdc46"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/companion/posterior-odds.pdf",
+      "blob": "dabc45cb8178f0a8309a6171bc4e69a11a052436"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/companion/posterior-odds-VERIFICATION.md",
+      "blob": "7468cf443f853b26f4f0ac5db7f9580701be847e"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/formal/FiberBudget.lean",
+      "blob": "1528714e59040b58e8f79f4022ed85c4d3cdb3ea"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/formal/lean-toolchain",
+      "blob": "7aca1d8a939cc24c413eddd793671cdce7070b74"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/formal/lakefile.toml",
+      "blob": "3d2257812f70a5bcd270ab46f5b0bb10482eb37e"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/formal/SHA256SUMS",
+      "blob": "86d7033494792ec3573f71f97f206ac82bb11660"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/evidence/KERNEL_RECEIPT.json",
+      "blob": "f3542c888ed883376f2ea1de678e2d629c196260"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/R2-SHA256SUMS",
+      "blob": "fdd86dc3a228ca8eecb89ecf0c77a21611b4f9c0"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/manuscript.md",
+      "blob": "b037489c999627160faef94e21d155e1655188e2"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/pdf/manuscript.pdf",
+      "blob": "6a208001938a34921a60ee4de20a1df8b129f2e3"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/HYPOTHESES.md",
+      "blob": "f7c3d75aacff3653ca77e20cb1e19bd5dc1f1c3a"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/README.md",
+      "blob": "c319ccf95fd9ddd330b425b0aa7e3de288e740cb"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/PUBLICATION_RECEIPTS.md",
+      "blob": "bc77efe8ba070c9170a8012324a0a2b74a2cbc38"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/VERIFICATION_MATRIX.md",
+      "blob": "a799b086857c3486a664d89f6b650ec2942c32b0"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/BATCH_REGISTRATION.json",
+      "blob": "b28ed33e6d6212ea2a72ec72d973fd3a9cdfb83b"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/MANIFEST.json",
+      "blob": "9307873c7efd6803137c0cf9b0eef5d41bd931c1"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-F/SHA256SUMS",
+      "blob": "b1c792838c0d2da61db6ac3c4f826b64abdff6c5"
+    }
+  ],
+  "official_status": "no exact official registered target demonstrated; no submission receipt"
+}

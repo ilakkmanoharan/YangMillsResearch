@@ -1,0 +1,63 @@
+{
+  "counts": {
+    "conditional_prefixes": 6200,
+    "fiber_tables": 600,
+    "inverse_identities": 6200,
+    "neutral_plaquettes": 12460,
+    "rare_tail": 8,
+    "reconstruction": 180,
+    "telescopes": 6800,
+    "winding_characters": 480
+  },
+  "rare_tail": [
+    {
+      "conditional_inverse": "1",
+      "global_inverse": "1",
+      "n": 2,
+      "odds": 1
+    },
+    {
+      "conditional_inverse": "4/3",
+      "global_inverse": "49/48",
+      "n": 4,
+      "odds": 3
+    },
+    {
+      "conditional_inverse": "16/7",
+      "global_inverse": "457/448",
+      "n": 8,
+      "odds": 7
+    },
+    {
+      "conditional_inverse": "64/15",
+      "global_inverse": "3889/3840",
+      "n": 16,
+      "odds": 15
+    },
+    {
+      "conditional_inverse": "256/31",
+      "global_inverse": "31969/31744",
+      "n": 32,
+      "odds": 31
+    },
+    {
+      "conditional_inverse": "1024/63",
+      "global_inverse": "259009/258048",
+      "n": 64,
+      "odds": 63
+    },
+    {
+      "conditional_inverse": "4096/127",
+      "global_inverse": "2084737/2080768",
+      "n": 128,
+      "odds": 127
+    },
+    {
+      "conditional_inverse": "16384/255",
+      "global_inverse": "16727809/16711680",
+      "n": 256,
+      "odds": 255
+    }
+  ],
+  "scope": "exact finite center-valued link and rational probability examples; not SU(2) Haar/Wilson data or proof of physical uniformity"
+}
