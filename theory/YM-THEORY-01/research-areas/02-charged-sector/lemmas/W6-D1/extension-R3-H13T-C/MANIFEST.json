@@ -1,0 +1,48 @@
+{
+  "schema": "lemmapilot.packet-local-review.v1",
+  "id": "W6-D1.R3.H13T-C",
+  "predecessor": {
+    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/98",
+    "head": "3bbb6ce9e54f13409fcaf221b4090fcdfe319d35"
+  },
+  "papers": [
+    {
+      "id": "W6-D1.R3.H13T-C",
+      "source": "manuscript.md",
+      "source_sha256": "7e82af84be7c276e9f2c50f0d8ca602dc45f1fcc03eb540488c617c31a310ce1",
+      "pdf": "pdf/manuscript.pdf",
+      "pdf_sha256": "bf52e84b98c3695bdb948820234ddfa43ae0218e6a2d0f0311c970a542ddf8bd",
+      "scope": "finite analytic, independent review pending"
+    },
+    {
+      "id": "W6-D1.R3.H13T-C.R1",
+      "source": "companion/twist-energy.md",
+      "source_sha256": "1c6bea55eaa731a14eb0250f7b10172c3d8435fb80d011eeb877f9120e034c1f",
+      "pdf": "pdf/twist-energy.pdf",
+      "pdf_sha256": "76503918db671c1fc97d13fd67b8dbe0ff8e3838f3d6cd6e01a9da250d3f4935",
+      "scope": "finite analytic, independent review pending"
+    },
+    {
+      "id": "W6-D1.R3.H13T-C.R2",
+      "source": "companion/row-oscillation.md",
+      "source_sha256": "4ed44a45c8351311c7b087dbc22c58c0a4a43d5abf7d31536262ae684ce80162",
+      "pdf": "pdf/row-oscillation.pdf",
+      "pdf_sha256": "d55ea491c10bb60b7d50cac3004b74a7e535d7fd9b76fbb9f17ca19207bf4aef",
+      "scope": "finite analytic, independent review pending"
+    }
+  ],
+  "verification": {
+    "lean_file": "formal/EndpointLog.lean",
+    "sha256": "04a560e8b41ffc272c82f330ea5bdd7ff6693750f589945c9b3406e937998427",
+    "verdict": "not-run",
+    "axioms": "unknown",
+    "toolchain": "leanprover/lean4:v4.19.0",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "evidence": "evidence/geometry-check.json",
+    "full_statement": "unformalized"
+  },
+  "scope": "finite one-step central endpoints; joint physical bounds open",
+  "author": "Ilakkuvaselvi Manoharan; substantial AI-assisted derivation and writing",
+  "date": "2026-12-29 CT",
+  "batch_gate_limit": "reviewable partial research, not exact checked proof or complete verified v2 batch; only exact dependency and checksum gates exercised"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "W6-D1.R3.H13T-C",
+  "predecessor": {
+    "pr": 98,
+    "head": "3bbb6ce9e54f13409fcaf221b4090fcdfe319d35"
+  },
+  "components": [
+    {
+      "id": "R1",
+      "head": "research/w6-d1.r3.h13t-c.r1",
+      "sha": "8c5f23e145ef8d4df97d821da3183f0c0f6c24e5",
+      "pr": 99,
+      "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/99",
+      "base": "batch/w6-d1.r3.h13t-b",
+      "base_sha": "3bbb6ce9e54f13409fcaf221b4090fcdfe319d35",
+      "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/8c5f23e145ef8d4df97d821da3183f0c0f6c24e5/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-C/pdf/twist-energy.pdf"
+    },
+    {
+      "id": "R2",
+      "head": "research/w6-d1.r3.h13t-c.r2",
+      "sha": "928c35690de9c0787d68079692cd045bbe140b1d",
+      "pr": 100,
+      "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/100",
+      "base": "research/w6-d1.r3.h13t-c.r1",
+      "base_sha": "8c5f23e145ef8d4df97d821da3183f0c0f6c24e5",
+      "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/928c35690de9c0787d68079692cd045bbe140b1d/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-C/pdf/row-oscillation.pdf"
+    }
+  ],
+  "policy": "Review-only exact component ancestry; integrate once through parent; all kernel/axiom, security, review/protection and predecessor gates remain open. No official proof receipt."
+}
