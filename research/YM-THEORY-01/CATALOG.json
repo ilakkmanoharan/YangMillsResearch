@@ -489,6 +489,19 @@
               ],
               "next_action": "Prove adaptive history selection disintegration for transcript-measurable policies, then assess physical charged endpoint reconstruction and uniform weak-coupling bounds; verify exact pinned Lean helpers in trusted included runner.",
               "public_archives": []
+            },
+            {
+              "id": "W6-D1.R3.H13T.R1",
+              "status": "finite analytic component; complete formalization and trusted kernel/axiom verdict OPEN",
+              "statement": "Exact finite stationary ground-state-weighted Wilson slab and common full gauge-quotient endpoint map; analytic only, full formalization open.",
+              "component_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/90",
+              "source_commit": "90af70d84534cd17efff2ea67b5daf92b8173bcc",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/90af70d84534cd17efff2ea67b5daf92b8173bcc/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T/pdf/transfer-lift.pdf",
+              "dependencies": [
+                "W6-D1",
+                "W6-D1.R3.H12 #89"
+              ],
+              "next_action": "Formalize exact finite transfer positivity/eigenfunction and pushforward identity; no trusted Lean available. Integrate only with H13T parent."
             }
           ]
         }
