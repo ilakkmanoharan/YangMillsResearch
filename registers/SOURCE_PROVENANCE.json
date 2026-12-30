@@ -7213,6 +7213,132 @@
       "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/manuscript.pdf",
       "blob_sha": "b7acd1a8eb9df204f77145004a0ff5613a9ee425",
       "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/HYPOTHESES.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/HYPOTHESES.md",
+      "blob_sha": "a3359aaf10f4a6a124659b6e810008ef4f806c37",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/VERIFICATION_MATRIX.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/VERIFICATION_MATRIX.md",
+      "blob_sha": "d349e64be08c56d1ff3de090a4e1abd1fca41323",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/posterior-moments-VERIFICATION.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/posterior-moments-VERIFICATION.md",
+      "blob_sha": "b11fd12fda92dade74896639c927c94008413642",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/posterior-moments.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/companion/posterior-moments.md",
+      "blob_sha": "36a157ef64155593764589a731f44e2c7f7a20de",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/evidence/CHECKER_STATUS.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/evidence/CHECKER_STATUS.md",
+      "blob_sha": "c49fb9cbc243c9fee7b93ee2ec2194c343fb4b19",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/evidence/KERNEL_RECEIPT.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/evidence/KERNEL_RECEIPT.json",
+      "blob_sha": "6dd2dc2fed2ba7f75b425c8457525e95db0ad685",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/evidence/check.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/evidence/check.json",
+      "blob_sha": "5b62d8111789c4248f6e851f5d90197e86b6e19a",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/experiments/check.py",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/experiments/check.py",
+      "blob_sha": "187e9e825fe878b040b971a567ac68291fecb64f",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/formal/PosteriorBudget.lean",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/formal/PosteriorBudget.lean",
+      "blob_sha": "28e03e7552ee427178c2af3ebaf4b01b26a880db",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/lakefile.toml",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/lakefile.toml",
+      "blob_sha": "d9e8c6511c48e0996917190fc1708c438922b7ac",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/lean-toolchain",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/lean-toolchain",
+      "blob_sha": "7aca1d8a939cc24c413eddd793671cdce7070b74",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/posterior-moments.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/posterior-moments.pdf",
+      "blob_sha": "5cf8321fa34e577086e0f6f1358eede064eef5be",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/render.py",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/render.py",
+      "blob_sha": "743f9af9e609da4d09b16930d74f5558d20f28b3",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-G.R1",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/render.sh",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d76b4989572256e3845626d5e70391a7225419ee",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/render.sh",
+      "blob_sha": "6a0e7a3c10e65d2c8d4bb79bce050c5014717837",
+      "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN"
     }
   ],
   "historical_source_files": [
