@@ -30,3 +30,5 @@ I. Manoharan, H13T-F https://github.com/ilakkmanoharan/YangMillsResearch/pull/11
 
 
 Related distinct preceding batch: H13T-G, https://github.com/ilakkmanoharan/YangMillsResearch/pull/115; current R1/R2 bridge route does not rely on the circle theorem.
+
+Review component: https://github.com/ilakkmanoharan/YangMillsResearch/pull/117 . Integrate once via H13T-H parent (see its BATCH_REGISTRATION.json).
