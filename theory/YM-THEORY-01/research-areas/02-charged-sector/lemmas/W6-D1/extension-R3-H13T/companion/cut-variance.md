@@ -5,7 +5,7 @@ date: "29 December 2026"
 geometry: margin=0.9in
 fontsize: 11pt
 ---
-**W6-D1.R3.H13.R2.H1/H2.** Finite analytic comparison and open scaling criterion.
+**W6-D1.R3.H13T.R2.H1/H2.** Finite analytic comparison and open scaling criterion.
 
 ## Exact statement
 

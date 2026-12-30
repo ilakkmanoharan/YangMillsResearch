@@ -5,7 +5,7 @@ date: "29 December 2026"
 geometry: margin=0.9in
 fontsize: 11pt
 ---
-**W6-D1.R3.H13.R1.** Finite analytic reduction; no continuum or Lean kernel claim.
+**W6-D1.R3.H13T.R1.** Finite analytic reduction; no continuum or Lean kernel claim.
 
 ## Statement and proof
 
