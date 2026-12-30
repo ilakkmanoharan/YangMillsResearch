@@ -1,0 +1,31 @@
+{
+  "id": "W6-D1.R3.H13T-D.R2",
+  "kind": "reduction",
+  "paper": {
+    "source": "companion/winding-screen.md",
+    "source_sha256": "4a6a698ae284dd819c6addbe474a91a9b0e35248193c55df5c9d5bb294f86f39",
+    "pdf": "pdf/winding-screen.pdf",
+    "pdf_sha256": "9f2849802bc025a4fa985849b6ae8fb79ba5b0c311a1b723f9e2913b14ef61f9",
+    "pdf_visual_check": "pass; independent scientific review pending"
+  },
+  "depends_on": {
+    "id": "W6-D1.R3.H13T-D.R1",
+    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/103",
+    "head": "8abbec4dc51659de30495ef784e203ffeacc4b17"
+  },
+  "hypotheses": [
+    {
+      "id": "R2.H1",
+      "status": "analytic; full Lean unformalized"
+    },
+    {
+      "id": "R2.H2",
+      "status": "analytic; full Lean unformalized"
+    },
+    {
+      "id": "R2.H3",
+      "status": "analytic; scalar inverse_chord verified and full statement unformalized"
+    }
+  ],
+  "evidence": "evidence/KERNEL_RECEIPT.json"
+}
