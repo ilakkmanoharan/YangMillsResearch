@@ -2,7 +2,7 @@
   "schema": "lemmapilot.topic.catalog.v1",
   "theory_id": "YM-THEORY-01",
   "theory": "Yang–Mills existence and mass gap",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "priority": 1,
   "coverage": "Seeded from existing W6 archive and historical audit links; entire historical catalog is registers/LEMMA_CATALOG.json. No new kernel check or external receipt asserted. Actual continuum existence and gap OPEN.",
   "source_archive": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/CATALOG.md",
@@ -674,6 +674,37 @@
                   "source_ref": "c5fc158134ef97147ae1089873d8240505b3397c"
                 }
               ]
+            },
+            {
+              "id": "W6-D1.R3.H13T-I-A",
+              "title": "Two-boundary Wilson cross-ratios and neutral innovation contraction",
+              "status": "finite analytic exact mixed response and actual bounded strong-coupling neutral contraction; eight finite weighted declarations Lean-accepted; physical weak coupling OPEN",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/16cedb2657b3939ea96fe5dd77dddfe76a45e849/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-A/pdf/manuscript.pdf",
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/129",
+              "head": "16cedb2657b3939ea96fe5dd77dddfe76a45e849",
+              "components": [
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/126",
+                  "head": "a3b619cf2dafe7a11f54843563b7c5e2b4966335"
+                },
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/127",
+                  "head": "6ec3203c92bd32c07236a35f95f504e33aa026ff"
+                },
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/128",
+                  "head": "52a5b2b186506634cd9531eafb1e42cb8917715b"
+                }
+              ],
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/16cedb2657b3939ea96fe5dd77dddfe76a45e849/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-A/evidence/CHECKER_STATUS.md",
+              "checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52705164680/job/163113757197",
+              "publication_receipt": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-i-a-boundary-cross-ratio",
+              "dependencies": [
+                "W6-D1.R3.H13T-H-A #121",
+                "W6-E1 #10/#52; distinct H13T-I #124/#125"
+              ],
+              "next_action": "I3-P: physical beta^2 E max absolute signed opposite-boundary covariance; independently W6-E1-P: neutral-only uniform rectangular cross-ratio or rare-state operator contraction; I1,I2,I4 follow; continuum construction open",
+              "official_status": "No matching exact registered target demonstrated. Mathlib current v4.38.0-rc2 differs from verified v4.19.0; reusable finite theorem candidate, no upstream submission."
             }
           ]
         }
@@ -782,6 +813,37 @@
                 "ilakkmanoharan/lemmalib": "9568b38af2c1462ee49a620fe9caeb03893767dd",
                 "ilakkmanoharan/LemmaPilot-evidence": "dd0af6e7c2e3f925be8183b564bc42793a63970a"
               }
+            },
+            {
+              "id": "W6-E1.R1.H13T-I-A",
+              "title": "Independent neutral contraction — cross-reference to same H13T-I-A batch",
+              "status": "same #129 batch, not duplicate; finite weighted Lean verified and bounded strong-coupling actual Wilson analytic; physical neutral contraction OPEN",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/16cedb2657b3939ea96fe5dd77dddfe76a45e849/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-A/pdf/manuscript.pdf",
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/129",
+              "head": "16cedb2657b3939ea96fe5dd77dddfe76a45e849",
+              "components": [
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/126",
+                  "head": "a3b619cf2dafe7a11f54843563b7c5e2b4966335"
+                },
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/127",
+                  "head": "6ec3203c92bd32c07236a35f95f504e33aa026ff"
+                },
+                {
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/128",
+                  "head": "52a5b2b186506634cd9531eafb1e42cb8917715b"
+                }
+              ],
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/16cedb2657b3939ea96fe5dd77dddfe76a45e849/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-A/evidence/CHECKER_STATUS.md",
+              "checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52705164680/job/163113757197",
+              "publication_receipt": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-i-a-boundary-cross-ratio",
+              "dependencies": [
+                "W6-D1.R3.H13T-H-A #121",
+                "W6-E1 #10/#52; distinct H13T-I #124/#125"
+              ],
+              "next_action": "I3-P: physical beta^2 E max absolute signed opposite-boundary covariance; independently W6-E1-P: neutral-only uniform rectangular cross-ratio or rare-state operator contraction; I1,I2,I4 follow; continuum construction open",
+              "official_status": "No matching exact registered target demonstrated. Mathlib current v4.38.0-rc2 differs from verified v4.19.0; reusable finite theorem candidate, no upstream submission."
             }
           ]
         }
