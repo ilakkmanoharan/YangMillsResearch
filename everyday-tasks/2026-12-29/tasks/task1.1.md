@@ -90,5 +90,16 @@ Related existing objectives: none
         "receipt_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/102",
         "result": "Actual kernel success and exact source SHA256 verified with allowed propext, Classical.choice, Quot.sound. Existing PRs #99–101 updated, verification addendum and evidence PR #102.",
         "scope": "Only WilsonEndpoint.reciprocal_log_gap in identical #100/#101 EndpointLog.lean; full H13T-C geometry/Haar/essential oscillation unformalized; task1.1 waiting children."
+      },
+      {
+        "article": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-c-central-twist-oscillation",
+        "evidence_url": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/c6f4d2a9e10f438b37822226ca0247f7fd02dc5e/registers/publication-receipts/2026-12-29-W6-H13T-A-C-SciLayer.json",
+        "observed_at": "2026-12-29T22:50:23-06:00",
+        "paper": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-c-central-twist-oscillation/Research_Paper.pdf",
+        "publication_commit": "8322fc7d2862da0117497fdd87857d7cb3b5d26f",
+        "receipt_id": "SciLayer-8322fc7d2862da0117497fdd87857d7cb3b5d26f-W6-D1.R3.H13T-C",
+        "result": "Production deployment success and exact live article page verified. Full physical W6 hypotheses remain open.",
+        "scope": "SciLayer published preprint, original and addendum exact Git blob readback; not independent review/official theorem acceptance; Zenodo/alphaXiv no receipt.",
+        "verification_addendum": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-c-central-twist-oscillation/Verification_Addendum_v0.2.pdf"
       }
     ]

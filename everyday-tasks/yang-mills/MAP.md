@@ -1,4 +1,4 @@
-# Yang–Mills task map — revision 9
+# Yang–Mills task map — revision 11
 100 = highest. Blocked/waiting are OPEN, not proofs.
 
 ## Next eligible
