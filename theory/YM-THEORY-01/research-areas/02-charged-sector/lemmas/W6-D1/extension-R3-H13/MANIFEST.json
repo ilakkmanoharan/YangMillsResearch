@@ -1,0 +1,105 @@
+{
+  "schema": "lemmapilot.research.packet.v1",
+  "id": "W6-D1.R3.H13",
+  "classification": "public-safe",
+  "status": "finite analytic; synthetic rational check; Lean candidates unexecuted; continuum scaling open",
+  "predecessor": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/89",
+  "predecessor_head": "ae2bdcf2f033aded84c9083c81e8dfacb86da3d0",
+  "files": [
+    {
+      "path": "HYPOTHESES.md",
+      "sha256": "3239d7764d86c6d314a940e136b9042b893f6bdfaf48ebb8e484a48a0deda820",
+      "bytes": 705
+    },
+    {
+      "path": "PUBLICATION_RECEIPTS.md",
+      "sha256": "2cae56f91cd31c1e95637b6ddf29177836f6b79903ddbad8082949bec8535d8f",
+      "bytes": 590
+    },
+    {
+      "path": "VERIFICATION_MATRIX.md",
+      "sha256": "1c37782b5d3c204d08bea1b971b4c2ab93781aff77ddb8cef133113f380e109b",
+      "bytes": 1372
+    },
+    {
+      "path": "companion/cut-variance-VERIFICATION.md",
+      "sha256": "9aafebfc936034bc9977aab25e013155eebae68f9ec2719e67340e34497c386f",
+      "bytes": 376
+    },
+    {
+      "path": "companion/cut-variance.md",
+      "sha256": "879630b80f2e452cab9782572bf1a8aada5a40ddad8506a5813c480d43c263d5",
+      "bytes": 3161
+    },
+    {
+      "path": "companion/transfer-lift-VERIFICATION.md",
+      "sha256": "5475591ddfe3c80829da9254fce43cb41194f189c54278b574353ce7de6dfd32",
+      "bytes": 367
+    },
+    {
+      "path": "companion/transfer-lift.md",
+      "sha256": "5603c1523e946e4e638d72d2f7b38d6c2a8eec2ddf3e75c942bd5990b7633bbf",
+      "bytes": 3464
+    },
+    {
+      "path": "evidence/CHECKER_STATUS.md",
+      "sha256": "f3dd8e956a850e8b7b2c537dbcfb078fc2936420638765184b3e8bee5156fb43",
+      "bytes": 1347
+    },
+    {
+      "path": "evidence/cut-score-check.json",
+      "sha256": "3146f120476975621c40616593d19fc101f404ce59b7282c1d7d056f35d4f377",
+      "bytes": 3083
+    },
+    {
+      "path": "experiments/cut_score_check.py",
+      "sha256": "f8aa80a09fd8937e3e645f90f5bd8984dc8853722368c966aacbd0b11dbd7bca",
+      "bytes": 2717
+    },
+    {
+      "path": "formal/CutScoreBudget.lean",
+      "sha256": "8c87b6433e63a3ae39481480824db863536073417937e8088ed1a432f68a57ad",
+      "bytes": 804
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "c6edb7c59f8e4874286747ab5c9ef94bb54b877e694c9c23407378551d8a344f",
+      "bytes": 278
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+      "bytes": 25
+    },
+    {
+      "path": "manuscript.md",
+      "sha256": "e0c34c3cc9440a2874f9b8d4c9ddd19c993a8b207100acd68833813d542ed360",
+      "bytes": 9559
+    },
+    {
+      "path": "pdf/cut-variance.pdf",
+      "sha256": "b80fc6bf46a69566cc9c29185b7b23481a3f97a4f895d1f75a72e7e7344ea5af",
+      "bytes": 128997
+    },
+    {
+      "path": "pdf/manuscript.pdf",
+      "sha256": "194eed9cf08f75e09da7408d97bd67b5f28ca3098eb7a7fb0f95706d8a998f60",
+      "bytes": 280466
+    },
+    {
+      "path": "pdf/transfer-lift.pdf",
+      "sha256": "274b7459b1956ab2c55aac4a1fa42b5827b11cfbcb15a143e90ffe027e957803",
+      "bytes": 95018
+    },
+    {
+      "path": "render.py",
+      "sha256": "4bafafbb81f4b9aa0046f10b9cddd9dbdfad745caaff2f167f85e36b75100c14",
+      "bytes": 4321
+    },
+    {
+      "path": "render.sh",
+      "sha256": "4bdd28a802b6ec2215a5967c99889dcdf787b27e787765e1119db26cba4699e9",
+      "bytes": 69
+    }
+  ]
+}
