@@ -1,6 +1,6 @@
 # Concept-organized Yang–Mills book catalog
 
-This is the new concept-first book navigation. Existing milestone chapters are preserved unchanged; use the new chapter index for thematic reading. Includes 47 historical registry records, 45 with current packet/PDF path locations, and 2 needing historical source reconciliation. This is organizational indexing, not fresh Lean verification, independent peer review or a solution of the Millennium problem.
+This is the new concept-first book navigation. Existing milestone chapters are preserved unchanged; use the new chapter index for thematic reading. Includes 47 historical registry records, 45 with current main-branch packet/PDF locations and 2 with exact open-PR-head packet/PDF locations, pending integration. This is organizational indexing, not fresh Lean verification, independent peer review or a solution of the Millennium problem.
 
 - [Chapter 01 — Foundations and scope](01.md)
 - [Chapter 02 — Labels, collective observables and midpoint affinity](02.md)

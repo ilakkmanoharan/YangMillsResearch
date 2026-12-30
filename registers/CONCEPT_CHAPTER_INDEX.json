@@ -462,7 +462,10 @@
       "pdf": null,
       "historical_status": "Analytical restricted results and historical scalar Lean declarations; actual Wilson hypotheses remain open.",
       "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/46",
-      "record_status": "source-reconciliation-required"
+      "record_status": "indexed-open-pr-head-pending-integration",
+      "packet_url": "https://github.com/ilakkmanoharan/YangMillsResearch/tree/ec981e82177778e2415a39949d5a70d22451173d/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/YM-53B4B",
+      "pdf_url": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/ec981e82177778e2415a39949d5a70d22451173d/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/YM-53B4B/packet/Research_Paper.pdf",
+      "pr_head": "ec981e82177778e2415a39949d5a70d22451173d"
     },
     {
       "id": "YM-53B6F",
@@ -472,7 +475,10 @@
       "pdf": null,
       "historical_status": "Analytical restricted results and historical scalar Lean declarations; actual Wilson hypotheses remain open.",
       "owner_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/47",
-      "record_status": "source-reconciliation-required"
+      "record_status": "indexed-open-pr-head-pending-integration",
+      "packet_url": "https://github.com/ilakkmanoharan/YangMillsResearch/tree/21db019164885f3e51498f3c81cd70d8818ae5c9/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-53B6F",
+      "pdf_url": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/21db019164885f3e51498f3c81cd70d8818ae5c9/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-53B6F/packet/Research_Paper.pdf",
+      "pr_head": "21db019164885f3e51498f3c81cd70d8818ae5c9"
     }
   ]
 }
