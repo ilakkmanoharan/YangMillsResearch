@@ -1,0 +1,26 @@
+{
+  "schema": "lemmapilot.lemma-batch-registration.v1",
+  "lemma_id": "W6-D1.R3.H13",
+  "classification": "public-safe",
+  "predecessor_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/89",
+  "predecessor_head": "ae2bdcf2f033aded84c9083c81e8dfacb86da3d0",
+  "components": [
+    {
+      "number": 90,
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/90",
+      "head": "ea5d39c709e1ccc485e6dfa20819f70652ab7351",
+      "base": "ae2bdcf2f033aded84c9083c81e8dfacb86da3d0",
+      "branch": "research/w6-d1.r3.h13.r1"
+    },
+    {
+      "number": 91,
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/91",
+      "head": "c3625fedc393d1973019f7d1d3f5bd0f2a96d75b",
+      "base": "ea5d39c709e1ccc485e6dfa20819f70652ab7351",
+      "branch": "research/w6-d1.r3.h13.r2"
+    }
+  ],
+  "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/92",
+  "initial_packet_head": "7aa6ab2f93f6d2113ee55639b12954b393d02908",
+  "scope": "Observed non-draft open PRs; current scientific and kernel gates not discharged. Parent contains exact component ancestry; integrate only once."
+}
