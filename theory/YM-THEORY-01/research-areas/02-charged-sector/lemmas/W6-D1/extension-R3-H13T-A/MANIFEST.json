@@ -1,0 +1,10 @@
+{
+  "id":"W6-D1.R3.H13T-A",
+  "predecessor":"W6-D1.R3.H13T #92",
+  "components":["W6-D1.R3.H13T-A.R1","W6-D1.R3.H13T-A.R2"],
+  "status":"finite analytic results; exact synthetic tests replayed; scoped Lean candidates unexecuted",
+  "open":["physical continuum running-coupling uniformity","raw variance divided by b","physical common-history refined filtration","mass gap"],
+  "date":"2026-12-29",
+  "research_direction":"Ilakkuvaselvi Manoharan",
+  "assistance":"Substantial AI-assisted derivation, coding and manuscript; independent scientific review and manuscript-specific human approval not recorded"
+}
