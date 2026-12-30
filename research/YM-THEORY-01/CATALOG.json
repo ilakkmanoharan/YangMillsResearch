@@ -581,6 +581,17 @@
                 "W6-D1.R3.H13T #92"
               ],
               "next_action": "Verify scoped Lean helpers; derive physically uniform row bound and actual common-history budget."
+            },
+            {
+              "id": "W6-D1.R3.H13T-A.R2",
+              "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open",
+              "statement": "Finite Wilson row bounds and coarse conditional likelihood budgets",
+              "source_commit": "4c3178b22e30bf7e3347e9f66fb2785bf3bd8a3f",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/4c3178b22e30bf7e3347e9f66fb2785bf3bd8a3f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/wilson-budget.pdf",
+              "dependencies": [
+                "W6-D1.R3.H13T #92"
+              ],
+              "next_action": "Verify scoped Lean helpers; derive physically uniform row bound and actual common-history budget."
             }
           ]
         }
