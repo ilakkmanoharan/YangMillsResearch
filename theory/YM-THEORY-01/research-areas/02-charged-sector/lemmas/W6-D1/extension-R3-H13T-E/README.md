@@ -1,0 +1,3 @@
+# W6-D1.R3.H13T-E — Actual-bond winding obstruction
+
+One finite analytical advance, two meaningful companion reductions. Parent dependency: exact H13T-D #105, commit 021c5e10edf4b7bf64bd1a6837d0387d6ea0c62b. Paper: manuscript.md and pdf/manuscript.pdf. Reduction companions: companion/closed-deletion.md and companion/parity-obstruction.md with PDFs. Verify with `python3 experiments/check.py`, source hashes, and the exact kernel receipt. Flat untwisted SU(2) endpoints only for partition monotonicity; existing physical fine-history and continuum bounds remain open. Independent review not recorded. No claim of full Lean formalization.
