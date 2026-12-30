@@ -1,0 +1,47 @@
+{
+  "schema": "lemmapilot.packet-local-review.v1",
+  "id": "W6-D1.R3.H13T-B",
+  "predecessor": {
+    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/95",
+    "head": "1c1326ac7609de862a168b519f5aa7e5a01b4aab"
+  },
+  "papers": [
+    {
+      "id": "W6-D1.R3.H13T-B",
+      "source": "manuscript.md",
+      "source_sha256": "2f53f40d78189c9b837dc49c5181ec823f08b47547e5cdafd72e8e1ec817eb07",
+      "pdf": "pdf/manuscript.pdf",
+      "pdf_sha256": "952675f9bf951c34d2f9780a3e40652fd7239e9c96ba7071792d3420f5f7ad02",
+      "scope": "analytic conditional; review pending"
+    },
+    {
+      "id": "W6-D1.R3.H13T-B.R1",
+      "source": "companion/conditional-mgf.md",
+      "source_sha256": "d402f7c46ac2277b2ea46d39fa37c89e51d7b41d8fcad7d5da333886d4f10b1e",
+      "pdf": "pdf/conditional-mgf.pdf",
+      "pdf_sha256": "4733094b07f35e94c5eda2380856c896f7b74daf15c9fc90f30334e8cf1e4f1f",
+      "scope": "analytic conditional; review pending"
+    },
+    {
+      "id": "W6-D1.R3.H13T-B.R2",
+      "source": "companion/coarse-moments.md",
+      "source_sha256": "7921d34c706a238071d0dc71752a10d00e4d09c8406b4d9ece7461f533987994",
+      "pdf": "pdf/coarse-moments.pdf",
+      "pdf_sha256": "c68a304f38d5ce5ca005ae70fbd7dd33762109e5252888da4d626fd8e6fce7bd",
+      "scope": "analytic conditional; review pending"
+    }
+  ],
+  "verification": {
+    "lean_file": "formal/MomentObstruction.lean",
+    "sha256": "5ebeda6af5965cb6e1c1c8f69c7359dc1b5bb64e1b0fac26fc6f2fbbb5b32028",
+    "verdict": "not-run",
+    "axioms": "unknown",
+    "toolchain": "leanprover/lean4:v4.19.0",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "evidence": "evidence/synthetic-check.json"
+  },
+  "scope": "finite coarse conditional; full formal and physical obligations open",
+  "author": "Ilakkuvaselvi Manoharan; substantial AI-assisted derivation and writing",
+  "date": "2026-12-29 CT",
+  "batch_gate_limit": "Reviewed conditional packet with modular R1 and R2 components; full hypothesis/proof gate not run and slash-base planner unavailable on pinned source. Equivalent exact file hash/dependency and receipt checks only."
+}

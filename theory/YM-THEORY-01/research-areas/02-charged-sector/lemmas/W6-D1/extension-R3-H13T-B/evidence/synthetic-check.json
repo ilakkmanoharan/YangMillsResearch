@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "bennett_numeric": 448,
+    "moment_bounds": 21,
+    "projection": 448,
+    "rows": 7
+  },
+  "scope": "Exact Fraction checks for row mean, variance, inverse moment and projection; floating-point log-MGF comparisons at explicit finite synthetic points. Not Wilson data, formal proof, or uniform physical validation."
+}
