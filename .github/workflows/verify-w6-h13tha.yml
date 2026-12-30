@@ -1,0 +1,51 @@
+name: W6 H13T-H-A exact Lean audit
+on:
+  push:
+    branches: ['research/w6-h13tha-kernel-audit-20261230']
+permissions:
+  contents: read
+jobs:
+  lean-kernel:
+    if: ${{ github.event.repository.private == false }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install Lean toolchain manager (same public audit route as H13T-F)
+        run: |
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Check exact sources and axioms
+        working-directory: research/w6-h13tha-kernel-audit-20261230/
+        run: |
+          set -euo pipefail
+          cat lean-toolchain
+          lean --version
+          sha256sum -c SHA256SUMS
+          lake update
+          lake exe cache get
+          pin="$(git -C .lake/packages/mathlib rev-parse HEAD)"
+          echo "Mathlib commit: $pin"
+          test "$pin" = c44e0c8ee63ca166450922a373c7409c5d26b00b
+          if grep -nE '^[[:space:]]*(sorry|admit|axiom)[[:space:]]' SeparatedResponse.lean; then exit 1; fi
+          lake env lean SeparatedResponse.lean 2>&1 | tee lean.log
+          if grep -iE 'declaration uses.*sorry|sorryAx' lean.log; then exit 1; fi
+          python3 - <<'PY'
+          import re
+          expected = {'WilsonSeparatedResponse.'+s for s in ['response_square','response_sum','row_majorant','overlap_gap_mono']}
+          lines = [line.strip() for line in open('lean.log') if 'depends on axioms:' in line or 'does not depend on any axioms' in line]
+          observed=set()
+          for line in lines:
+              print(line)
+              match=re.search(r"'([^']+)'",line)
+              assert match,line
+              observed.add(match.group(1))
+              if 'depends on axioms:' in line:
+                  ax=re.search(r'\[(.*)\]',line)
+                  assert ax and set(x.strip() for x in ax[1].split(',')) <= {'propext','Classical.choice','Quot.sound'},line
+          assert observed == expected and len(lines)==len(expected),(observed,expected,lines)
+          print("Exact scoped declarations accepted; full physical hypotheses remain open.")
+          PY
