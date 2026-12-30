@@ -1,4 +1,4 @@
-name: W6 H13T-E exact scoped Lean audit
+name: W6 H13T-F exact scoped Lean audit
 on:
   push:
     branches: ['research/w6-kernel-audit-20261229']
@@ -19,7 +19,7 @@ jobs:
           curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Verify exact proof sources, dependency, and axioms
-        working-directory: research/w6-kernel-audit-20261229/h13te
+        working-directory: research/w6-kernel-audit-20261229/h13tf
         run: |
           set -euo pipefail
           cat lean-toolchain
@@ -31,7 +31,7 @@ jobs:
           echo "Mathlib commit: $pin"
           test "$pin" = c44e0c8ee63ca166450922a373c7409c5d26b00b
           failed=0
-          for f in ClosedSurface.lean; do
+          for f in FiberBudget.lean; do
             echo "Checking $f"
             if grep -nE '^[[:space:]]*(sorry|admit|axiom)[[:space:]]' "$f"; then exit 1; fi
             if ! lake env lean "$f" 2>&1 | tee "$f.log"; then failed=1; fi
@@ -39,7 +39,7 @@ jobs:
           done
           python3 - <<'PY'
           import glob, re
-          expected = {'WilsonClosedSurface.finite_witness_union_bound','WilsonClosedSurface.deletion_probability_le','WilsonClosedSurface.signed_parity_ratio'}
+          expected = {'WilsonFiber.suffix_sum_comparison','WilsonFiber.bit_likelihood_bounds','WilsonFiber.inverse_moment_excess'}
           lines = [line.strip() for path in glob.glob('*.lean.log') for line in open(path)
                    if 'depends on axioms:' in line or 'does not depend on any axioms' in line]
           observed=set()
