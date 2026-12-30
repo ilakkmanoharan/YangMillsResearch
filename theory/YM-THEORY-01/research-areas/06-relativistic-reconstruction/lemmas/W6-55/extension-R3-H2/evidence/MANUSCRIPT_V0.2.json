@@ -1,0 +1,20 @@
+{
+  "schema": "lemmapilot.paper-evidence-revision.v1",
+  "version": "0.2",
+  "date": "2026-12-29",
+  "canonical_paper_identity": "same as original version 0.1; no duplicate DOI or new paper",
+  "source": {
+    "path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/manuscript-v0.2.md",
+    "sha256": "79d5653aeab1d24f266b11a07661b06635bad1ebf540c3ed500991072e225151"
+  },
+  "pdf_addendum": {
+    "path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/pdf/verification-addendum-v0.2.pdf",
+    "sha256": "7612c852707a6e569e502f91f0097addde266116d648f6b7148b76f84295de0d",
+    "git_blob": "29a55a6b2b98c7d4860f50ad1142c12dbddf3fde",
+    "render_review": "single page rendered and visually checked"
+  },
+  "original_pdf": "unchanged; full revised LaTeX PDF renderer unavailable",
+  "kernel_receipt": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/evidence/KERNEL_RECEIPT_2026-12-29.json",
+  "external_publication_status": "not submitted; author/independent review and venue-specific eligibility not established",
+  "scope": "exact eight supporting declarations across all W6; individual count in receipt; not full physical hypotheses"
+}
