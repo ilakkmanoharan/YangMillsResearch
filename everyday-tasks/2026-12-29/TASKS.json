@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-29",
+  "observed_at": "2026-12-29T21:00:00-06:00",
+  "repositories": {
+    "YangMillsMassGapLab": {
+      "coverage": "main catalog and first 50 open PRs; latest observed H13T archive #63; older pages not exhausted",
+      "head_sha": "1a28ad2f2275a4e3929559a8ca730d73c6aeee0c"
+    },
+    "YangMillsMassGapLab-backup": {
+      "blocker": "Private repository pin withheld from public projection; exact inspection recorded in private canonical ledger.",
+      "coverage": "Private backup checked; exact refs/evidence retained in private ledger."
+    },
+    "YangMillsResearch": {
+      "coverage": "main continuation plan and catalog; first 50 current open PRs, exact H13T-A #95 source/checker note; older pages not exhausted",
+      "head_sha": "7e127ac9f9bfbf7dd4b97128307bc2de4309552f"
+    }
+  },
+  "shortfall_reason": null,
+  "tasks": [
+    {
+      "area": "W6-D1",
+      "depends_on": [],
+      "id": "task1",
+      "objective": "Derive a genuinely physical, volume-sensitive localized row-likelihood estimate along beta(a), b(a), d_g(a); prove or disprove uniform endpoint budget, rather than assuming raw-score control.",
+      "priority": 100,
+      "priority_reason": "Direct continuum-uniform bottleneck; finite H13T-A estimate is volume dependent.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/95"
+      ],
+      "status": "ready",
+      "title": "Physical running-coupling localized row estimate"
+    },
+    {
+      "area": "W6-D1",
+      "depends_on": [],
+      "id": "task2",
+      "objective": "Run pinned eligible no-cost Lean replay and #print axioms, repair genuine failures and reviews on exact #93–#95 heads; distinguish proof of scalar statements from finite transfer analysis.",
+      "priority": 99,
+      "priority_reason": "Existing batch has candidate declarations and unresolved review/CI evidence; unblock proof integrity before claiming acceptance.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/93",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/94",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/95"
+      ],
+      "status": "ready",
+      "title": "H13T-A exact Lean replay and scope repair"
+    },
+    {
+      "area": "W6-D1",
+      "depends_on": [],
+      "id": "task3",
+      "objective": "Construct and verify the actual common-history sigma fields and final residual gauge reveal; control incremental conditional inverse moments without substituting the coarse reveal.",
+      "priority": 98,
+      "priority_reason": "Coarse endpoint control does not imply the prescribed refinement or residual gauge budget.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/95",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/92"
+      ],
+      "status": "ready",
+      "title": "Physical fine filtration including residual gauge information"
+    },
+    {
+      "area": "W6-E1",
+      "depends_on": [],
+      "id": "task4",
+      "objective": "Construct actual finite physical innovation spaces, common history and Gram blocks; prove identification of the diagonal and off-block conditional influences.",
+      "priority": 97,
+      "priority_reason": "Necessary to turn the existing two-sector conditional comparison into an actual Wilson statement.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/52"
+      ],
+      "status": "ready",
+      "title": "Construct physical innovation Gram spaces"
+    },
+    {
+      "area": "W6-54",
+      "depends_on": [],
+      "id": "task5",
+      "objective": "Define and control a genuinely physical F_a in the Wilson transfer representation, including centering, gauge invariance and cutoff-dependent variance.",
+      "priority": 96,
+      "priority_reason": "Independent witness construction is required; smoothing alone cannot yield nonvanishing overlap.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/54"
+      ],
+      "status": "ready",
+      "title": "Renormalized centered local physical observable"
+    },
+    {
+      "area": "W6-55",
+      "depends_on": [],
+      "id": "task6",
+      "objective": "Construct actual cutoff-uniform lattice rotation matching for local smeared test observables, including discretization/control of limits.",
+      "priority": 95,
+      "priority_reason": "Actual rotation matching is a missing reconstruction hypothesis, not supplied by analytic uniqueness.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/56"
+      ],
+      "status": "ready",
+      "title": "Uniform Wilson rotation matching"
+    },
+    {
+      "area": "W6-D1",
+      "depends_on": [],
+      "id": "task7",
+      "objective": "Establish an actual uniform sup_a v_g(a)/b(a), or a verified obstruction and alternative endpoint route; quantify conditional score/decorrelation with physical Wilson input.",
+      "priority": 94,
+      "priority_reason": "An endpoint likelihood estimate does not bound the unprojected score; quantify independent obstruction.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/92",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/95"
+      ],
+      "status": "ready",
+      "title": "Raw H13T cut-score variance divided by block count"
+    },
+    {
+      "area": "W6-E1",
+      "depends_on": [
+        "task4"
+      ],
+      "id": "task8",
+      "objective": "Derive cutoff/volume-uniform diagonal and off-block estimates for actual innovation projections; compare with old weighted row-sum criterion.",
+      "priority": 93,
+      "priority_reason": "Needed for strict cutoff-uniform contraction.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/52"
+      ],
+      "status": "ready",
+      "title": "Quantitative two-sector diagonal and cross norms"
+    },
+    {
+      "area": "W6-54",
+      "depends_on": [
+        "task5"
+      ],
+      "id": "task9",
+      "objective": "Prove or disprove uniform <F_a,P_a^ceil(t/a)F_a> >= delta > 0 using actual Wilson observables rather than assuming a gap or nonzero mass.",
+      "priority": 92,
+      "priority_reason": "A nonzero lower finite-energy spectral mass requires independent overlap.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/54"
+      ],
+      "status": "ready",
+      "title": "Independent nonvanishing finite-physical-time overlap"
+    },
+    {
+      "area": "W6-55",
+      "depends_on": [],
+      "id": "task10",
+      "objective": "Formalize finite complex spectral measure and positivity/support hypotheses, keeping reconstruction as an independent open assumption.",
+      "priority": 91,
+      "priority_reason": "Foundation of analytic uniqueness formalization; rectangle bookkeeping is insufficient.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/56"
+      ],
+      "status": "ready",
+      "title": "Spectral polarization and timelike pushforward"
+    },
+    {
+      "area": "W6-D1",
+      "depends_on": [],
+      "id": "task11",
+      "objective": "Verify exact finite conditional log-normalizer and integrated Taylor remainder at actual positive Wilson law; control the positive-part variance difference without Qs/Q0 confusion.",
+      "priority": 90,
+      "priority_reason": "Potentially sharper uniform endpoint cost than global path variance.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/92"
+      ],
+      "status": "ready",
+      "title": "Endpoint-versus-bridge variance subtraction"
+    },
+    {
+      "area": "W6-E1",
+      "depends_on": [
+        "task8"
+      ],
+      "id": "task12",
+      "objective": "Establish a cutoff-uniform strict margin, determine explicit kappa, and formalize matching norm/Rayleigh comparison without assuming the desired conclusion.",
+      "priority": 89,
+      "priority_reason": "Converts actual estimates into uniform contraction only with quantitative margin.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/52"
+      ],
+      "status": "ready",
+      "title": "Strict determinant margin for innovation contraction"
+    },
+    {
+      "area": "W6-54",
+      "depends_on": [
+        "task9"
+      ],
+      "id": "task13",
+      "objective": "Combine independently established overlap and energy budget with sharp spectral certificate; verify normalization, uniform L and rho, and exact spectral-calculus Lean scope.",
+      "priority": 88,
+      "priority_reason": "Translate actual physical probe evidence into the requested positive finite-energy mass.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/54"
+      ],
+      "status": "ready",
+      "title": "Energy window from noncircular probe bound"
+    },
+    {
+      "area": "W6-55",
+      "depends_on": [
+        "task10"
+      ],
+      "id": "task14",
+      "objective": "Formalize bounded dominated derivatives and closed boundary continuity; construct minimal API lemmas rather than declaring holomorphy as an axiom.",
+      "priority": 87,
+      "priority_reason": "Analytic continuation requires precise dominated convergence under finite positive-energy measure.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/56"
+      ],
+      "status": "ready",
+      "title": "Fourier–Laplace continuity and holomorphy"
+    },
+    {
+      "area": "W6-55",
+      "depends_on": [
+        "task14"
+      ],
+      "id": "task15",
+      "objective": "Formalize local extension, identity theorem and propagation of zero, with precise domains and assumptions.",
+      "priority": 86,
+      "priority_reason": "Core unformalized analytic uniqueness implication.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/56"
+      ],
+      "status": "ready",
+      "title": "Schwarz reflection and identity theorem"
+    },
+    {
+      "area": "W6-55",
+      "depends_on": [
+        "task15"
+      ],
+      "id": "task16",
+      "objective": "Formalize two-time-direction decomposition, compact localization, translations, partition of unity and Schwartz approximation; check statement alignment.",
+      "priority": 85,
+      "priority_reason": "Bridge analytic uniqueness to actual test-function statement.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/56"
+      ],
+      "status": "ready",
+      "title": "Two-direction localization and Schwartz approximation"
+    },
+    {
+      "area": "W6-55",
+      "depends_on": [
+        "task6"
+      ],
+      "id": "task17",
+      "objective": "Establish actual tightness/limit conditions, reflection positivity, locality/covariance and reconstruction; separate from conditional analytic result.",
+      "priority": 84,
+      "priority_reason": "Essential independent existence problem; conditional uniqueness is not construction.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/56"
+      ],
+      "status": "ready",
+      "title": "Reflection positivity and continuum reconstruction assumptions"
+    },
+    {
+      "area": "W6-D1",
+      "depends_on": [
+        "task3"
+      ],
+      "id": "task18",
+      "objective": "Investigate rigorous fine-history inverse-moment inequalities and p>1 or show exactly why stronger assumptions are needed.",
+      "priority": 83,
+      "priority_reason": "Original budget may require refinement and other exponents.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/95"
+      ],
+      "status": "ready",
+      "title": "Conditional inverse moments beyond coarse p<=1"
+    },
+    {
+      "area": "W6-E1",
+      "depends_on": [
+        "task4"
+      ],
+      "id": "task19",
+      "objective": "Construct physically normalized charged/neutral test vectors and prove cutoff-uniform common-history overlap or a rigorous obstruction.",
+      "priority": 82,
+      "priority_reason": "Sector split requires physically meaningful overlap, not an abstract coercivity assumption.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/blob/7e127ac9f9bfbf7dd4b97128307bc2de4309552f/research/YM-THEORY-01/W6_CONTINUATION_2026-12-29.md",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/52"
+      ],
+      "status": "ready",
+      "title": "Actual charged-sector common-history overlap"
+    },
+    {
+      "area": "W6-D1",
+      "depends_on": [],
+      "id": "task20",
+      "objective": "Compare exact current source, packet hashes, existing archives and backup branches; recover missing eligible public-safe files and update catalogs/PR Watch with honest status, no duplicate publication.",
+      "priority": 81,
+      "priority_reason": "Current primary #95 has no corresponding H13T-A archive in observed recent Lab PR listing; confirm and repair without duplicate.",
+      "sources": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/95",
+        "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/63"
+      ],
+      "status": "ready",
+      "title": "H13T-A exact packet, proof status and archive reconciliation"
+    }
+  ]
+}

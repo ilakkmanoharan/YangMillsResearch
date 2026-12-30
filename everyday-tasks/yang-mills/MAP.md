@@ -1,0 +1,41 @@
+# Yang–Mills task map — revision 3
+100 = highest. Blocked/waiting are OPEN, not proofs.
+
+## Next eligible
+- task1.1 (100) Local log-oscillation of the integrated Wilson row likelihood
+- task2 (99) H13T-A exact Lean replay and scope repair
+- task3 (98) Physical fine filtration including residual gauge information
+- task4 (97) Construct physical innovation Gram spaces
+- task5 (96) Renormalized centered local physical observable
+- task6 (95) Uniform Wilson rotation matching
+- task7 (94) Raw H13T cut-score variance divided by block count
+- task1.3 (92) Audit scalar log-oscillation and block scaling against prior Lean proofs
+- task10 (91) Spectral polarization and timelike pushforward
+- task11 (90) Endpoint-versus-bridge variance subtraction
+- task20 (81) H13T-A exact packet, proof status and archive reconciliation
+
+## Whole recursive objective tree
+
+    task1 [100, waiting_children] Physical running-coupling localized row estimate | children=task1.1,task1.2,task1.3 | deps=- | schedule={'at': '2026-12-29T21:11:35-06:00', 'kind': 'awaiting prerequisites'} | batch=https://github.com/ilakkmanoharan/YangMillsResearch/pull/95
+      task1.1 [100, ready] Local log-oscillation of the integrated Wilson row likelihood | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+      task1.2 [96, ready] Optimize temporal block scale using genuinely local estimates | children=- | deps=task1.1 | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+      task1.3 [92, ready] Audit scalar log-oscillation and block scaling against prior Lean proofs | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task2 [99, ready] H13T-A exact Lean replay and scope repair | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task3 [98, ready] Physical fine filtration including residual gauge information | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task4 [97, ready] Construct physical innovation Gram spaces | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task5 [96, ready] Renormalized centered local physical observable | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task6 [95, ready] Uniform Wilson rotation matching | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task7 [94, ready] Raw H13T cut-score variance divided by block count | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task8 [93, ready] Quantitative two-sector diagonal and cross norms | children=- | deps=task4 | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task9 [92, ready] Independent nonvanishing finite-physical-time overlap | children=- | deps=task5 | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task10 [91, ready] Spectral polarization and timelike pushforward | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task11 [90, ready] Endpoint-versus-bridge variance subtraction | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task12 [89, ready] Strict determinant margin for innovation contraction | children=- | deps=task8 | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task13 [88, ready] Energy window from noncircular probe bound | children=- | deps=task9 | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task14 [87, ready] Fourier–Laplace continuity and holomorphy | children=- | deps=task10 | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task15 [86, ready] Schwarz reflection and identity theorem | children=- | deps=task14 | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task16 [85, ready] Two-direction localization and Schwartz approximation | children=- | deps=task15 | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task17 [84, ready] Reflection positivity and continuum reconstruction assumptions | children=- | deps=task6 | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task18 [83, ready] Conditional inverse moments beyond coarse p<=1 | children=- | deps=task3 | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task19 [82, ready] Actual charged-sector common-history overlap | children=- | deps=task4 | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-
+    task20 [81, ready] H13T-A exact packet, proof status and archive reconciliation | children=- | deps=- | schedule={'date': '2026-12-29', 'kind': 'priority queue; no guaranteed execution time'} | batch=-

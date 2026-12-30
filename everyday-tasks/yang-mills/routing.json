@@ -1,0 +1,13 @@
+{
+  "canonical_queue": "ilakkmanoharan/LemmaPilot:everyday-tasks",
+  "canonical_queue_backup": "ilakkmanoharan/LemmaPilot-backup:everyday-tasks",
+  "topic_primary": ["YangMillsResearch", "YangMillsMassGapLab"],
+  "topic_backup": "YangMillsMassGapLab-backup",
+  "shared_evidence_when_applicable": ["LemmaPilot", "LemmaPilot-backup", "LemmaPilot-evidence", "LemmaPilot-PR-Watch", "LemmaPilot-PR-Watch-backup", "ilak-conjectures", "Ilak-conjectures-backup"],
+  "reusable_lemma_only": ["lemmalib", "lemmalib-backup"],
+  "manuscript_subject_match_only": ["book_writing"],
+  "other_subjects_only_if_genuinely_relevant": ["FractalDynamicsAtlas", "collatz-finite-odd-window", "SpacetimeGeometryLab", "ComputationalSpacetimeResearch", "ComputationalSpacetimeResearch-backup", "SingleRealityCommitModel", "SingleRealityCommitModel-backup", "UniversalProbabilisticStateAssignmentModel", "UniversalProbabilisticStateAssignmentModel-backup"],
+  "owner_forks_exact_eligibility_only": ["open-math-agents", "formal-conjectures", "formal-papers-2026", "mathlib4", "cslib-frontier", "ccchallenge", "TauCetiRoadmap"],
+  "venues_check_current_policy_and_exact_authorization": ["LeftToSolve", "SciLayer", "Zenodo", "alphaXiv", "Formal Conjectures", "Formal Papers 2026", "Mathlib", "CSLib", "CCChallenge"],
+  "rules": ["No unrelated copying or forced sync", "Public projections require explicit privacy review", "No paid overage or duplicate backup CI", "One official proof delivery writer", "One unique submission/record per actual eligible paper/version", "Actual receipts and verified readback; blocked is not complete"]
+}

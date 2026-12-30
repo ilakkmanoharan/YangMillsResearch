@@ -1,0 +1,89 @@
+# Yang–Mills decisive objectives — 2026-12-29
+Morning/initial snapshot; open hypotheses are not proofs.
+Observed: 2026-12-29T21:00:00-06:00
+## Repository evidence
+- YangMillsMassGapLab: 1a28ad2f2275a4e3929559a8ca730d73c6aeee0c — main catalog and first 50 open PRs; latest observed H13T archive #63; older pages not exhausted
+- YangMillsMassGapLab-backup: Private repository pin withheld from public projection; exact inspection recorded in private canonical ledger. — Private backup checked; exact refs/evidence retained in private ledger.
+- YangMillsResearch: 7e127ac9f9bfbf7dd4b97128307bc2de4309552f — main continuation plan and catalog; first 50 current open PRs, exact H13T-A #95 source/checker note; older pages not exhausted
+
+## Ranked worklist
+- **task1 · 100/100 · Physical running-coupling localized row estimate** (ready)
+  - Derive a genuinely physical, volume-sensitive localized row-likelihood estimate along beta(a), b(a), d_g(a); prove or disprove uniform endpoint budget, rather than assuming raw-score control.
+  - Priority: Direct continuum-uniform bottleneck; finite H13T-A estimate is volume dependent.
+  - Dependencies: none
+- **task2 · 99/100 · H13T-A exact Lean replay and scope repair** (ready)
+  - Run pinned eligible no-cost Lean replay and #print axioms, repair genuine failures and reviews on exact #93–#95 heads; distinguish proof of scalar statements from finite transfer analysis.
+  - Priority: Existing batch has candidate declarations and unresolved review/CI evidence; unblock proof integrity before claiming acceptance.
+  - Dependencies: none
+- **task3 · 98/100 · Physical fine filtration including residual gauge information** (ready)
+  - Construct and verify the actual common-history sigma fields and final residual gauge reveal; control incremental conditional inverse moments without substituting the coarse reveal.
+  - Priority: Coarse endpoint control does not imply the prescribed refinement or residual gauge budget.
+  - Dependencies: none
+- **task4 · 97/100 · Construct physical innovation Gram spaces** (ready)
+  - Construct actual finite physical innovation spaces, common history and Gram blocks; prove identification of the diagonal and off-block conditional influences.
+  - Priority: Necessary to turn the existing two-sector conditional comparison into an actual Wilson statement.
+  - Dependencies: none
+- **task5 · 96/100 · Renormalized centered local physical observable** (ready)
+  - Define and control a genuinely physical F_a in the Wilson transfer representation, including centering, gauge invariance and cutoff-dependent variance.
+  - Priority: Independent witness construction is required; smoothing alone cannot yield nonvanishing overlap.
+  - Dependencies: none
+- **task6 · 95/100 · Uniform Wilson rotation matching** (ready)
+  - Construct actual cutoff-uniform lattice rotation matching for local smeared test observables, including discretization/control of limits.
+  - Priority: Actual rotation matching is a missing reconstruction hypothesis, not supplied by analytic uniqueness.
+  - Dependencies: none
+- **task7 · 94/100 · Raw H13T cut-score variance divided by block count** (ready)
+  - Establish an actual uniform sup_a v_g(a)/b(a), or a verified obstruction and alternative endpoint route; quantify conditional score/decorrelation with physical Wilson input.
+  - Priority: An endpoint likelihood estimate does not bound the unprojected score; quantify independent obstruction.
+  - Dependencies: none
+- **task8 · 93/100 · Quantitative two-sector diagonal and cross norms** (ready)
+  - Derive cutoff/volume-uniform diagonal and off-block estimates for actual innovation projections; compare with old weighted row-sum criterion.
+  - Priority: Needed for strict cutoff-uniform contraction.
+  - Dependencies: task4
+- **task9 · 92/100 · Independent nonvanishing finite-physical-time overlap** (ready)
+  - Prove or disprove uniform <F_a,P_a^ceil(t/a)F_a> >= delta > 0 using actual Wilson observables rather than assuming a gap or nonzero mass.
+  - Priority: A nonzero lower finite-energy spectral mass requires independent overlap.
+  - Dependencies: task5
+- **task10 · 91/100 · Spectral polarization and timelike pushforward** (ready)
+  - Formalize finite complex spectral measure and positivity/support hypotheses, keeping reconstruction as an independent open assumption.
+  - Priority: Foundation of analytic uniqueness formalization; rectangle bookkeeping is insufficient.
+  - Dependencies: none
+- **task11 · 90/100 · Endpoint-versus-bridge variance subtraction** (ready)
+  - Verify exact finite conditional log-normalizer and integrated Taylor remainder at actual positive Wilson law; control the positive-part variance difference without Qs/Q0 confusion.
+  - Priority: Potentially sharper uniform endpoint cost than global path variance.
+  - Dependencies: none
+- **task12 · 89/100 · Strict determinant margin for innovation contraction** (ready)
+  - Establish a cutoff-uniform strict margin, determine explicit kappa, and formalize matching norm/Rayleigh comparison without assuming the desired conclusion.
+  - Priority: Converts actual estimates into uniform contraction only with quantitative margin.
+  - Dependencies: task8
+- **task13 · 88/100 · Energy window from noncircular probe bound** (ready)
+  - Combine independently established overlap and energy budget with sharp spectral certificate; verify normalization, uniform L and rho, and exact spectral-calculus Lean scope.
+  - Priority: Translate actual physical probe evidence into the requested positive finite-energy mass.
+  - Dependencies: task9
+- **task14 · 87/100 · Fourier–Laplace continuity and holomorphy** (ready)
+  - Formalize bounded dominated derivatives and closed boundary continuity; construct minimal API lemmas rather than declaring holomorphy as an axiom.
+  - Priority: Analytic continuation requires precise dominated convergence under finite positive-energy measure.
+  - Dependencies: task10
+- **task15 · 86/100 · Schwarz reflection and identity theorem** (ready)
+  - Formalize local extension, identity theorem and propagation of zero, with precise domains and assumptions.
+  - Priority: Core unformalized analytic uniqueness implication.
+  - Dependencies: task14
+- **task16 · 85/100 · Two-direction localization and Schwartz approximation** (ready)
+  - Formalize two-time-direction decomposition, compact localization, translations, partition of unity and Schwartz approximation; check statement alignment.
+  - Priority: Bridge analytic uniqueness to actual test-function statement.
+  - Dependencies: task15
+- **task17 · 84/100 · Reflection positivity and continuum reconstruction assumptions** (ready)
+  - Establish actual tightness/limit conditions, reflection positivity, locality/covariance and reconstruction; separate from conditional analytic result.
+  - Priority: Essential independent existence problem; conditional uniqueness is not construction.
+  - Dependencies: task6
+- **task18 · 83/100 · Conditional inverse moments beyond coarse p<=1** (ready)
+  - Investigate rigorous fine-history inverse-moment inequalities and p>1 or show exactly why stronger assumptions are needed.
+  - Priority: Original budget may require refinement and other exponents.
+  - Dependencies: task3
+- **task19 · 82/100 · Actual charged-sector common-history overlap** (ready)
+  - Construct physically normalized charged/neutral test vectors and prove cutoff-uniform common-history overlap or a rigorous obstruction.
+  - Priority: Sector split requires physically meaningful overlap, not an abstract coercivity assumption.
+  - Dependencies: task4
+- **task20 · 81/100 · H13T-A exact packet, proof status and archive reconciliation** (ready)
+  - Compare exact current source, packet hashes, existing archives and backup branches; recover missing eligible public-safe files and update catalogs/PR Watch with honest status, no duplicate publication.
+  - Priority: Current primary #95 has no corresponding H13T-A archive in observed recent Lab PR listing; confirm and repair without duplicate.
+  - Dependencies: none
