@@ -1,0 +1,47 @@
+{
+  "scope": "Exact scalar helpers only; H13T-A finite transfer/physical hypotheses and full H13T-C geometry/Haar theorem are not formalized. Reuse matching exact bytes on all listed current heads.",
+  "lean": "leanprover/lean4:v4.19.0",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "pr_sources": [
+    {
+      "n": 101,
+      "head": "23bd11d3273d3aa164cc2d58efa62e78361142b2",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-C/formal/EndpointLog.lean",
+      "blob": "0f34083fc887c491a6b0cc170cf6c48b1a9cc3d1"
+    },
+    {
+      "n": 100,
+      "head": "928c35690de9c0787d68079692cd045bbe140b1d",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-C/formal/EndpointLog.lean",
+      "blob": "0f34083fc887c491a6b0cc170cf6c48b1a9cc3d1"
+    },
+    {
+      "n": 95,
+      "head": "1c1326ac7609de862a168b519f5aa7e5a01b4aab",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/formal/BlockBudget.lean",
+      "blob": "83db31966d93b7b3872dd6c3a67f46fcde4712a1"
+    },
+    {
+      "n": 94,
+      "head": "5a08318435ede30fe357d28b25745d877eb386fb",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/formal/BlockBudget.lean",
+      "blob": "83db31966d93b7b3872dd6c3a67f46fcde4712a1"
+    },
+    {
+      "n": 93,
+      "head": "c4e629da6eaa397c9d232293ad0efdcab00b16cd",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/formal/BlockBudget.lean",
+      "blob": "83db31966d93b7b3872dd6c3a67f46fcde4712a1"
+    }
+  ],
+  "expected_declarations": [
+    "H13TA.equalBlockBudget",
+    "H13TA.coarseBudgetScalar",
+    "WilsonEndpoint.reciprocal_log_gap"
+  ],
+  "source_sha256": {
+    "BlockBudget.lean": "d6e4e1d6dbd6b988cbf513eeb126687464e995e6523bac8888140280683c0b6e",
+    "EndpointLog.lean": "04a560e8b41ffc272c82f330ea5bdd7ff6693750f589945c9b3406e937998427"
+  },
+  "prior_public_standard_runner": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920"
+}

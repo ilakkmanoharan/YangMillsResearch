@@ -1,4 +1,4 @@
-name: W6 exact-source kernel audit
+name: W6 H13T-A-C exact scoped Lean audit
 on:
   push:
     branches: ['research/w6-kernel-audit-20261229']
@@ -9,46 +9,49 @@ jobs:
     if: ${{ github.event.repository.private == false }}
     runs-on: ubuntu-latest
     timeout-minutes: 28
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - group: v419
-            expected: 6
-          - group: v433
-            expected: 2
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - name: Install Lean
+      - name: Install Lean toolchain manager
         run: |
           set -euo pipefail
           curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
-      - name: Verify exact candidates
-        working-directory: research/w6-kernel-audit-20261229/${{ matrix.group }}
+      - name: Verify exact proof sources, dependency, and axioms
+        working-directory: research/w6-kernel-audit-20261229/h13ta-c
         run: |
           set -euo pipefail
           cat lean-toolchain
           lean --version
+          sha256sum -c SHA256SUMS
           lake update
           lake exe cache get
-          git -C .lake/packages/mathlib rev-parse HEAD
-          for source in *.lean; do
-            if [ "$source" = lakefile.lean ]; then continue; fi
-            sha256sum "$source"
-            if grep -nE '^[[:space:]]*(sorry|admit|axiom)[[:space:]]' "$source"; then exit 1; fi
-            lake env lean "$source" 2>&1 | tee "$source.log"
-            if grep -iE 'declaration uses.*sorry|sorryAx' "$source.log"; then exit 1; fi
+          pin="$(git -C .lake/packages/mathlib rev-parse HEAD)"
+          echo "Mathlib commit: $pin"
+          test "$pin" = c44e0c8ee63ca166450922a373c7409c5d26b00b
+          failed=0
+          for f in BlockBudget.lean EndpointLog.lean; do
+            echo "Checking $f"
+            if grep -nE '^[[:space:]]*(sorry|admit|axiom)[[:space:]]' "$f"; then exit 1; fi
+            if ! lake env lean "$f" 2>&1 | tee "$f.log"; then failed=1; fi
+            if grep -iE 'declaration uses.*sorry|sorryAx' "$f.log"; then failed=1; fi
           done
           python3 - <<'PY'
-          import glob,re
-          lines = [line for path in glob.glob('*.lean.log') for line in open(path) if 'depends on axioms:' in line or 'does not depend on any axioms' in line]
-          assert len(lines) == ${{ matrix.expected }}, lines
+          import glob, re
+          expected = {'H13TA.equalBlockBudget','H13TA.coarseBudgetScalar','WilsonEndpoint.reciprocal_log_gap'}
+          lines = [line.strip() for path in glob.glob('*.lean.log') for line in open(path)
+                   if 'depends on axioms:' in line or 'does not depend on any axioms' in line]
+          observed=set()
           for line in lines:
-              print(line.rstrip())
+              print(line)
+              match=re.search(r"'([^']+)'",line)
+              assert match, line
+              observed.add(match.group(1))
               if 'depends on axioms:' in line:
-                  ax = re.search(r'\[(.*)\]', line)
+                  ax=re.search(r'\[(.*)\]',line)
                   assert ax and set(x.strip() for x in ax[1].split(',')) <= {'propext','Classical.choice','Quot.sound'}, line
+          assert observed == expected and len(lines)==len(expected), (observed,expected,lines)
+          print("Exact scoped declarations accepted with permitted axioms; full mathematical hypotheses remain open.")
           PY
+          test "$failed" = 0
