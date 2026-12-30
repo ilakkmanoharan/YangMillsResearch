@@ -1,0 +1,94 @@
+{
+  "schema": "lemmapilot.scoped-lean-audit.v1",
+  "recorded_at": "2026-12-30T11:00:11.758Z",
+  "status": "passed",
+  "run_id": 52734899966,
+  "job_id": 163213406586,
+  "run_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52734899966",
+  "audit_commit": "5096a7b226c912a2709a2cd0a4b64d3568e6e638",
+  "checked_source_commit": "944a56b021ce7c7811638a52d70febfa2610bebb",
+  "source_prs": [
+    {
+      "number": 141,
+      "head": "8b99af582ed911a2d3c0c1abcd68fe9767bade0a"
+    },
+    {
+      "number": 146,
+      "head": "944a56b021ce7c7811638a52d70febfa2610bebb"
+    }
+  ],
+  "lean": "4.19.0",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "source_files": [
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-LOCAL-OCCUPATION/formal/LocalOccupation.lean",
+      "sha256": "f0e20fe1ab693ff76ed5352de31790441d14300f011ca5b4faa797d0ab6709c7"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-LOCAL-OCCUPATION/formal/lakefile.toml",
+      "sha256": "c02032e831a44aac039ebd902c99abbe2d311f7a9069f6f4c19a14584adcfb45"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-LOCAL-OCCUPATION/formal/lean-toolchain",
+      "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE-AXIS-CONGESTION/formal/LocalCongestion.lean",
+      "sha256": "794627ee1387be28d8c236a4764ab17f570b12e5ca767e1f487f181f983ffad5"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE-AXIS-CONGESTION/formal/lakefile.toml",
+      "sha256": "2c755b89c868dfd9bfb68d6758e8505f14554a3f60378255874955cbae0986a4"
+    },
+    {
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE-AXIS-CONGESTION/formal/lean-toolchain",
+      "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+    }
+  ],
+  "declarations": [
+    {
+      "name": "WilsonLocalCongestion.shared_load_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "name": "WilsonLocalOccupation.survival_step",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "name": "WilsonLocalOccupation.loss_from_norm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "log_sha256": "c90f5df090e60cf3ab89c21ae7fcaf3f6f6351babd33a7f32f56f5a0b738c33a",
+  "observed_log_excerpt": [
+    "2026-12-30T10:53:26.6455252Z theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-LOCAL-OCCUPATION/formal/LocalOccupation.lean: OK",
+    "2026-12-30T10:53:26.6459524Z theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE-AXIS-CONGESTION/formal/LocalCongestion.lean: OK",
+    "2026-12-30T10:53:33.9962324Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+    "2026-12-30T10:54:59.2353944Z Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "2026-12-30T10:55:05.4769928Z 'WilsonLocalCongestion.shared_load_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-30T10:55:09.0730492Z 'WilsonLocalOccupation.survival_step' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-30T10:55:09.0743195Z 'WilsonLocalOccupation.loss_from_norm' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-30T10:55:09.1551252Z 'WilsonLocalCongestion.shared_load_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-30T10:55:09.1552234Z 'WilsonLocalOccupation.survival_step' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-30T10:55:09.1552981Z 'WilsonLocalOccupation.loss_from_norm' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-30T10:55:09.1554012Z Three exact scoped scalar declarations accepted; full hypotheses remain open.",
+    "2026-12-30T10:55:09.1607933Z theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-LOCAL-OCCUPATION/formal/LocalOccupation.lean: OK",
+    "2026-12-30T10:55:09.1612459Z theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE-AXIS-CONGESTION/formal/LocalCongestion.lean: OK"
+  ],
+  "limitations": "Only three scalar declarations are kernel verified. The 4 numbered full hypotheses in PRs #141 and #146 and the physical scaling and continuum claims remain conditional/open; this is not an official LeftToSolve acceptance."
+}
