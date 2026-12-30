@@ -1,7 +1,7 @@
 {
   "schema": "research-observability.v1",
   "family": "YM",
-  "observed_at": "2026-12-30T19:38:25.275Z",
+  "observed_at": "2026-12-30T19:59:31Z",
   "coverage_complete": false,
   "nodes": [
     {
@@ -224,18 +224,17 @@
   "repositories": [
     {
       "role": "book",
-      "pr_total": 152,
-      "pr_open": 149,
+      "pr_total": 153,
+      "pr_open": 150,
       "pr_closed": 3,
       "search_incomplete": false,
-      "source_head": "aaa7d509935270d21222f8e0b900c46f75ecff11",
+      "source_head": "3e7633056befd07ebed3b9d8aef5f1299da03bb3",
       "workflow_runs_total": 82,
       "latest_run": {
-        "name": "W6 congestion and occupation exact scoped Lean audit",
+        "url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52734899966",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52734899966",
-        "updated_at": "2026-12-30T10:55:12Z"
+        "head_sha": "5096a7b226c912a2709a2cd0a4b64d3568e6e638"
       },
       "worker_enabled": null
     }

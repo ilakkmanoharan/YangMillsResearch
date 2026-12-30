@@ -1,9 +1,9 @@
 # Research observability checkpoint — Yang–Mills mass gap
 
-Observed 2026-12-30T19:38:25.275Z; source head `aaa7d509935270d21222f8e0b900c46f75ecff11`. Role: **book**. Read-only publication-facing projection. Do not create or lease execution tasks; private content remains private.
+Observed 2026-12-30T19:59:31Z; source head `3e7633056befd07ebed3b9d8aef5f1299da03bb3`. Role: **book**. Read-only publication-facing projection. Do not create or lease execution tasks; private content remains private.
 
-- PRs (GitHub search, all): **152**; open **149**; closed **3** (not necessarily merged).
-- Latest repository Actions run: [W6 congestion and occupation exact scoped Lean audit](https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52734899966) — completed/success, 2026-12-30T10:55:12Z
+- PRs (GitHub search, all): **153**; open **150**; closed **3** (not necessarily merged).
+- Latest repository Actions run: success (https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52734899966), checked workflow head 5096a7b226c912a2709a2cd0a4b64d3568e6e638; not necessarily current main.
 - Indexed node counts (partial source records, not full historical totals): theory 1; conjecture 0; objective 4; reduction 9; hypothesis 13; proof 0.
 - Full-hypothesis Lean proofs in normalized index: no exact full-statement receipt imported; count **unknown across history**, not evidence of no proofs. Historical register: 47 paper IDs, 185 reduction occurrences, 434 hypothesis occurrences and 48 distinct checked declaration/source pairs including restricted support; not universal proof.
 - **Blocker:** historical coverage incomplete. 
