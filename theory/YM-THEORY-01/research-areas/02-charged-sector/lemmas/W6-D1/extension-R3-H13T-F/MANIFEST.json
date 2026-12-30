@@ -2,7 +2,7 @@
   "id": "W6-D1.R3.H13T-F",
   "status": "finite analytic reduction; three scoped declarations accepted; actual uniform physical Wilson posterior open",
   "files": {
-    "BATCH_REGISTRATION.json": "85ff49b647f333179512e492513a4121d583f2d210ba657b214d14167b954ad3",
+    "BATCH_REGISTRATION.json": "182ce3dacd0da73ae2ac1315714616f150e0c897dd1d3a0ac02e1d4e378389cc",
     "HYPOTHESES.md": "d9791343dd1d5c3f34299e38ef484077d7693b15c0a39b120366f03e266b80ab",
     "PUBLICATION_RECEIPTS.md": "c7a5915667c017efc63dff375e32725d434de971710af529e9ade69ef9b9f2b6",
     "R1-SHA256SUMS": "9037fdc0fc6a4cc926d4bc0d72fcbed679f62eaad28a2e32d74cdbed21feec31",
@@ -29,5 +29,6 @@
   "component_prs": [
     "https://github.com/ilakkmanoharan/YangMillsResearch/pull/109",
     "https://github.com/ilakkmanoharan/YangMillsResearch/pull/110"
-  ]
+  ],
+  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/111"
 }

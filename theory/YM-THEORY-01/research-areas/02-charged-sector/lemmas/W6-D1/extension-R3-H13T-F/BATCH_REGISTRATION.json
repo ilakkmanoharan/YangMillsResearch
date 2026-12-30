@@ -26,7 +26,9 @@
       "id": "W6-D1.R3.H13T-F",
       "branch": "batch/w6-d1.r3.h13t-f",
       "paper": "pdf/manuscript.pdf",
-      "scope": "finite analytic partial result only; physical uniform bound open"
+      "scope": "finite analytic partial result only; physical uniform bound open",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/111",
+      "initial_packet": "99ffe9674ab29b75d9ea6c73e5e254e48d7a8051"
     }
   ],
   "status": "review-only components, integrated parent staged; no official target/delivery"
