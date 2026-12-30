@@ -1389,6 +1389,20 @@
       ],
       "review_only": true,
       "current_review_head": "9860f2646c20100f057ed6000fb7429be46586a4"
+    },
+    {
+      "id": "W6-D1.R3.H13T-A.R1",
+      "title": "Temporal block averaging of central-twist likelihoods",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/pdf/block-averaging.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "9ed0c4c20adeeaa6d98dd8be3e3d2766ab5bf934",
+      "status": "finite analytic proof; exact rational synthetic checks; Lean candidates unexecuted; continuum-uniform physical estimates open",
+      "dependencies": [
+        "W6-D1.R3.H13T #92"
+      ],
+      "review_only": true
     }
   ]
 }
