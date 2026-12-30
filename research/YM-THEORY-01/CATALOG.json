@@ -603,6 +603,18 @@
                 "W6-D1.R3.H13T #92"
               ],
               "next_action": "Verify scoped Lean helpers; derive physically uniform row bound and actual common-history budget."
+            },
+            {
+              "id": "W6-D1.R3.H13T-G.R1",
+              "status": "finite analytic all-order moment equivalence, symmetric KL and overlap; exact finite-sector scalar/power declarations accepted; physical uniformity OPEN",
+              "statement": "Exact posterior inverse moments, entropy and winding-sector overlap",
+              "source_commit": "d76b4989572256e3845626d5e70391a7225419ee",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d76b4989572256e3845626d5e70391a7225419ee/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/posterior-moments.pdf",
+              "dependencies": [
+                "W6-D1.R3.H13T-F #111"
+              ],
+              "next_action": "Derive uniform projected conditional bridge covariance in interacting 3+1D Wilson measure; no full mass-gap theorem.",
+              "kernel_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028"
             }
           ]
         }
