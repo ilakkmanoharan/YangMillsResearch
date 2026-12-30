@@ -1,0 +1,24 @@
+{
+  "pr": 59,
+  "pr_head_tested": "4d648f8c0160aafdf5334d936f164ef54fc89ed2",
+  "source": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/formal/StapleBudget.lean",
+  "source_blob": "fbb79f5bf54c07dbc364fdb1a0c7cf67595abb72",
+  "audit_blob_readback": "fbb79f5bf54c07dbc364fdb1a0c7cf67595abb72",
+  "source_blob_match": true,
+  "declarations": [
+    "WilsonStapleBudget.directional_bound",
+    "WilsonStapleBudget.angular_radial_budget",
+    "WilsonStapleBudget.equal_radius_cost"
+  ],
+  "toolchain": "leanprover/lean4:v4.19.0",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "audit_commit": "615d7db9ebe42196ae5640d40f56d63df4f6bfda",
+  "run_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920",
+  "job_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865433",
+  "verdict": "success",
+  "axiom_policy": "workflow enforced allowlist propext, Classical.choice, Quot.sound and rejected sorryAx; direct job log download unavailable",
+  "full_statement_match": false,
+  "scope": "only listed scalar/conditional declarations, not full physical or measure-theoretic hypotheses",
+  "official_submission": null,
+  "publication_receipt": null
+}

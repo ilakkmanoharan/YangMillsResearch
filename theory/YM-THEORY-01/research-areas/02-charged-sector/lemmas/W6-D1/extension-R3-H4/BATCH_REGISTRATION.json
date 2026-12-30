@@ -1,7 +1,7 @@
 {
   "schema": "lemmapilot.lemma-batch.registration.v2",
   "lemma_id": "W6-D1.R3.H4",
-  "status": "conditional; no kernel; canonical scientific claim IDs mapped to workflow graph",
+  "status": "conditional; three scalar support declarations kernel-checked; actual Wilson endpoint representation and uniform budgets OPEN",
   "parent_source_commit": "9f2ef3286a5bb6686bbd188d9f5922d590983431",
   "component_prs": [
     {
@@ -18,5 +18,22 @@
   "proof_candidate_sha256": "2457c29f5daec299115a607d2b7721ef5401d07ebb3e3a69c16cd1d9cde004ab",
   "publication": "one scholarly record; no official receipt",
   "scientific_identity_map": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/IDENTITIES.json",
-  "identity_repair_previous_head": "09c4f265b1cd0e391b1b63d4c9133612962df466"
+  "identity_repair_previous_head": "09c4f265b1cd0e391b1b63d4c9133612962df466",
+  "scoped_kernel_receipt": {
+    "path": "evidence/KERNEL_RECEIPT_2026-12-29.json",
+    "tested_pr_head": "4d648f8c0160aafdf5334d936f164ef54fc89ed2",
+    "run": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920",
+    "job": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865433",
+    "source_blob": "fbb79f5bf54c07dbc364fdb1a0c7cf67595abb72",
+    "declarations": [
+      "WilsonStapleBudget.directional_bound",
+      "WilsonStapleBudget.angular_radial_budget",
+      "WilsonStapleBudget.equal_radius_cost"
+    ],
+    "verdict": "success",
+    "axiom_policy_pass": true,
+    "full_hypothesis_formalized": false,
+    "exact_axiom_inventory": "direct log fetch unavailable; checked allowlist enforced in successful job",
+    "immutable_archived_papers": "original v0.1 PDFs and sources retained; this receipt supplements them"
+  }
 }
