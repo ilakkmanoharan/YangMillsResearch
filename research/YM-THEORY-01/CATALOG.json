@@ -759,6 +759,53 @@
               "receipt": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-CAP/receipts/parent.json",
               "official_status": "Not submitted; no verified eligible exact proof target",
               "next_action": "Actual transfer realization, pair geometry, full quotient matching, uniform accumulated hazard, formalize proofs; no eligible proof delivery."
+            },
+            {
+              "id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR",
+              "status": "Conditional finite analytical reduction and counterexample; actual survivor-conditioned bound open; no Lean verdict or official venue receipt.",
+              "statement": "A common-transport defect criterion and opposed-staple obstruction",
+              "source_commit": "72bf2cc674b19ef6b3273de14bdc75d4119e47b7",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/72bf2cc674b19ef6b3273de14bdc75d4119e47b7/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR/pdf/manuscript.pdf",
+              "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/72bf2cc674b19ef6b3273de14bdc75d4119e47b7/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR/manuscript.md",
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/152",
+              "dependencies": [
+                "W6-D1.R3.H13T-I-NEUTRAL-CAP"
+              ],
+              "pinned_dependencies": [
+                {
+                  "id": "W6-D1.R3.H13T-I-NEUTRAL-CAP",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/149",
+                  "head": "f252cc6bd07c5e6282ae5cfaf9a072532b3a8f25"
+                }
+              ],
+              "components": [
+                {
+                  "id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/150",
+                  "head": "40f9ea023a1ff7d577daaec6fcba5e239be094c8",
+                  "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/40f9ea023a1ff7d577daaec6fcba5e239be094c8/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR/pdf/r01.pdf",
+                  "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/40f9ea023a1ff7d577daaec6fcba5e239be094c8/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR/papers/r01.md",
+                  "status": "Conditional finite analytical reduction and counterexample; actual survivor-conditioned bound open; no Lean verdict or official venue receipt.",
+                  "dependencies": [
+                    "W6-D1.R3.H13T-I-NEUTRAL-CAP"
+                  ]
+                },
+                {
+                  "id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01.H01",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/151",
+                  "head": "b66301396ef6955271779c61f9026750240b5f47",
+                  "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/b66301396ef6955271779c61f9026750240b5f47/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR/pdf/r01.h01.pdf",
+                  "source": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/b66301396ef6955271779c61f9026750240b5f47/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR/papers/r01.h01.md",
+                  "status": "Conditional finite analytical reduction and counterexample; actual survivor-conditioned bound open; no Lean verdict or official venue receipt.",
+                  "dependencies": [
+                    "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01"
+                  ]
+                }
+              ],
+              "evidence": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/40f9ea023a1ff7d577daaec6fcba5e239be094c8/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR/evidence/check.json",
+              "receipt": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR/PUBLICATION_RECEIPTS.md",
+              "official_status": "Not submitted; no verified eligible exact proof target",
+              "next_action": "Construct actual measurable common transport; prove or falsify survival-conditioned defect mean; formalize scalar bounds; maintain open physical hypothesis."
             }
           ]
         }
