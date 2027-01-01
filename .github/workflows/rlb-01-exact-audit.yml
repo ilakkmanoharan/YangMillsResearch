@@ -1,0 +1,51 @@
+name: RLB-01 exact scalar Lean audit
+on:
+  push:
+    branches: ['research/rlb-01-r03-h03-manual-20261231']
+    paths:
+      - 'theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-SPP-01-R03-H03-RLB-01/lean/**'
+      - '.github/workflows/rlb-01-exact-audit.yml'
+permissions:
+  contents: read
+jobs:
+  exact-kernel:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-SPP-01-R03-H03-RLB-01
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --silent --show-error https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o /tmp/rlb-lean.tar.zst
+          tar --zstd -xf /tmp/rlb-lean.tar.zst -C /tmp
+          /tmp/lean-4.19.0-linux/bin/lean --version | grep -F 'version 4.19.0'
+          echo /tmp/lean-4.19.0-linux/bin >> "$GITHUB_PATH"
+      - name: Pin mathlib and obtain compiled dependency cache
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake update
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = c44e0c8ee63ca166450922a373c7409c5d26b00b
+          lake exe cache get
+      - name: Exact-source kernel and axiom check
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum lean/PropensityRefresh.lean lean-toolchain lakefile.toml
+          if grep -En '\b(sorry|admit|axiom)\b' lean/PropensityRefresh.lean; then exit 1; fi
+          lake env lean lean/PropensityRefresh.lean | tee /tmp/rlb-kernel.log
+          for theorem in perspective_gap_identity quadratic_perspective_two shell_exponential_drift; do
+            grep -F "NeutralAnchorRefresh.$theorem" /tmp/rlb-kernel.log
+          done
+          if grep -E 'sorryAx|depends on axioms:.*(Quot.sound|propext|Classical.choice)' /tmp/rlb-kernel.log; then
+            if grep -F sorryAx /tmp/rlb-kernel.log; then exit 1; fi
+          fi
+          python3 experiments/check.py
+          sha256sum -c SHA256SUMS
