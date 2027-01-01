@@ -1,0 +1,29 @@
+{
+  "id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01.H01.SPP-01",
+  "classification": "public-safe",
+  "parent": {
+    "repository": "ilakkmanoharan/YangMillsResearch",
+    "pr": 152,
+    "head": "dbf735d4df12fa30ccf2dc542fb3fd67d1c3c931"
+  },
+  "status": "conditional_review_candidate",
+  "lean_status": "NOT_RUN",
+  "analytic_claims": 5,
+  "open_physical_obligations": 4,
+  "files": {
+    "CONJECTURES.md": "1bf11b5cac6a8515d10a527c2ed3bab13412dfc633c74a20b1cc782d41eab4d3",
+    "LEAN_AUDIT.md": "2a2337161b4834a54224f738653b5155ac8469b268fece17213f896e27f61152",
+    "OPEN_PROBLEMS.md": "09df5415c0baf8f5fd955deb9a5da5d264d3fd6a6ae0ea2e4f4595fb9bde3a62",
+    "PUBLICATION_RECEIPTS.md": "2c91585db4a316c029b080eb40119f5e82564d46dad52dd34f021629b9cc91dd",
+    "README.md": "e97eefa83423565fff1b9311e3a0c1b8bd643aa82500a0c3ac42b714adfb1c95",
+    "REDUCTIONS.md": "18c9e7c2865db26cea25e4232cb2c43a47cecd5ff5d9a477829b97f3c68c44ee",
+    "RELEASE.md": "8929f26f7e4454256acd1da4afbde46c8cdcc13cc2e992385677fe3abc9ae82c",
+    "Research_Paper.pdf": "b54f06281ee9eee04a060b8165e0001ed85e6fbbca966119f606496586a664f2",
+    "VERIFICATION_MATRIX.md": "5ce961d2a8a73709df7d5aacd9d1b82c8773e25118a178f4f6a4410523e5f672",
+    "evidence/regression.json": "72754a18a4a832c234d19d5461b1ca04142a613044f98b4c0129545c44c86c1d",
+    "experiments/check.py": "8fb1b0f75e66f1cebfd1ce3a81107f605b2e3dc7103e28e00221367b574e349b",
+    "lean/Propensity.lean": "fd70c8e0df24510bd90d55702e79763d6948df5e287e82dae57ee0b108443d63",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "manuscript.md": "77a0f314ec2735a0fdcd2f63d099f8f32968f9c5a14bbfb61b161b13b13dca48"
+  }
+}

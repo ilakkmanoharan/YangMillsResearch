@@ -1,0 +1,9 @@
+{
+  "seed": 20261231,
+  "random_exact_laws": 29990,
+  "sharp_two_atom_laws": 1000,
+  "rare_independent_laws": 1000,
+  "total": 31990,
+  "status": "PASS",
+  "scope": "synthetic exact rational conditional propensity identities; no Wilson samples or Lean kernel check"
+}
