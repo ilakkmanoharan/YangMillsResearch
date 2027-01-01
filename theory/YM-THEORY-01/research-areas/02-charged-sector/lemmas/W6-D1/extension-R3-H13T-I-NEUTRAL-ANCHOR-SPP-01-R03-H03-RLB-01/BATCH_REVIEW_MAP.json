@@ -1,0 +1,57 @@
+{
+  "batch_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01.H01.SPP-01.R03.H03.RLB-01",
+  "parent": {
+    "pr": 159,
+    "head": "9ab83af2962d6bc8b64d4cd441c46ec5ca172356",
+    "base": "6a9543fd3c68ad7017d83be68082518bc88b57a4"
+  },
+  "components": [
+    {
+      "number": 156,
+      "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/156",
+      "base": "research/w6-e1-neutral-anchor-spp-01-manual-20261231",
+      "head": "research/rlb-01-r03-h03-manual-20261231-r01",
+      "draft": false,
+      "sha": "2777b916eab4dc704d6d752854c7bf889b7917ae",
+      "id": "R01",
+      "paper": "components/R01/Research_Paper.pdf",
+      "hypotheses": [
+        "R01.H01",
+        "R01.H02"
+      ]
+    },
+    {
+      "number": 157,
+      "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/157",
+      "base": "research/rlb-01-r03-h03-manual-20261231-r01",
+      "head": "research/rlb-01-r03-h03-manual-20261231-r02",
+      "draft": false,
+      "sha": "010d34bed6ce673fda56411caad109ebb8486f2c",
+      "id": "R02",
+      "paper": "components/R02/Research_Paper.pdf",
+      "hypotheses": [
+        "R02.H01",
+        "R02.H02"
+      ]
+    },
+    {
+      "number": 158,
+      "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/158",
+      "base": "research/rlb-01-r03-h03-manual-20261231-r02",
+      "head": "research/rlb-01-r03-h03-manual-20261231-r03",
+      "draft": false,
+      "sha": "b4e10f257d055a900824161113f9755cd93177b3",
+      "id": "R03",
+      "paper": "components/R03/Research_Paper.pdf",
+      "hypotheses": [
+        "R03.H01",
+        "R03.H02",
+        "R03.H03"
+      ]
+    }
+  ],
+  "reuse_reason": "Each reduction's hypotheses and scalar helpers are integrated analytically inseparable parts of its companion manuscript; reusing one companion per reduction avoids duplicate publication records. Strict machine gate unique-document-ID mapping is not asserted as passed. Exact hash audit and actual stack independently checked.",
+  "status": "PARTIAL_REVIEWABLE",
+  "official_writer": "existing sole PR Watch, no new lease",
+  "external_target_search": "No exact R03.H03 / projected survival result in official LeftToSolve issue/PR search; no official submission made"
+}

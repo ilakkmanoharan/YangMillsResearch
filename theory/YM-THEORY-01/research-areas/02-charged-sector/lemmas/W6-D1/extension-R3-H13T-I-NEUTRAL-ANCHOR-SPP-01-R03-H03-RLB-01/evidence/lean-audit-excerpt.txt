@@ -1,0 +1,39 @@
+2027-01-01T04:46:50.0302354Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+2027-01-01T04:47:31.8264139Z info: mathlib: checking out revision 'c44e0c8ee63ca166450922a373c7409c5d26b00b'
+2027-01-01T04:48:15.3145817Z 3cb48ce0bfb4fb40f0a8a14277354df326203481410030d4f172d3a33cc6788a  lean/PropensityRefresh.lean
+2027-01-01T04:48:15.3146630Z 55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  lean-toolchain
+2027-01-01T04:48:15.3147413Z e477f846750abfb344a2048b1599cd2b7900c77d6f7c305bd9d1f6ff884d937c  lakefile.toml
+2027-01-01T04:48:22.1065240Z lean/PropensityRefresh.lean:10:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+2027-01-01T04:48:22.1087600Z 'NeutralAnchorRefresh.perspective_gap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T04:48:22.1088665Z 'NeutralAnchorRefresh.quadratic_perspective_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T04:48:22.1089454Z 'NeutralAnchorRefresh.shell_exponential_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T04:48:22.1695127Z 'NeutralAnchorRefresh.perspective_gap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T04:48:22.1706757Z 'NeutralAnchorRefresh.quadratic_perspective_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T04:48:22.1718005Z 'NeutralAnchorRefresh.shell_exponential_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T04:48:22.1731003Z 'NeutralAnchorRefresh.perspective_gap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T04:48:22.1732646Z 'NeutralAnchorRefresh.quadratic_perspective_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T04:48:22.1733825Z 'NeutralAnchorRefresh.shell_exponential_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T04:48:24.8355657Z   "total": 41000,
+2027-01-01T04:48:24.8425567Z ./COMPONENTS.md: OK
+2027-01-01T04:48:24.8426248Z ./CONJECTURES.md: OK
+2027-01-01T04:48:24.8426703Z ./LEAN_AUDIT.md: OK
+2027-01-01T04:48:24.8427248Z ./OPEN_PROBLEMS.md: OK
+2027-01-01T04:48:24.8427739Z ./PUBLICATION_RECEIPTS.md: OK
+2027-01-01T04:48:24.8428209Z ./README.md: OK
+2027-01-01T04:48:24.8429124Z ./REDUCTIONS.md: OK
+2027-01-01T04:48:24.8429500Z ./RELEASE.md: OK
+2027-01-01T04:48:24.8432395Z ./Research_Paper.pdf: OK
+2027-01-01T04:48:24.8432840Z ./VERIFICATION_MATRIX.md: OK
+2027-01-01T04:48:24.8433294Z ./components/R01/Research_Paper.pdf: OK
+2027-01-01T04:48:24.8433814Z ./components/R01/manuscript.md: OK
+2027-01-01T04:48:24.8434371Z ./components/R02/Research_Paper.pdf: OK
+2027-01-01T04:48:24.8435200Z ./components/R02/manuscript.md: OK
+2027-01-01T04:48:24.8435693Z ./components/R03/Research_Paper.pdf: OK
+2027-01-01T04:48:24.8436207Z ./components/R03/manuscript.md: OK
+2027-01-01T04:48:24.8436631Z ./evidence/regression.json: OK
+2027-01-01T04:48:24.8437078Z ./experiments/check.py: OK
+2027-01-01T04:48:24.8437603Z ./lakefile.toml: OK
+2027-01-01T04:48:24.8437886Z ./lean-toolchain: OK
+2027-01-01T04:48:24.8438245Z ./lean/PropensityRefresh.lean: OK
+2027-01-01T04:48:24.8438574Z ./manuscript.md: OK
+2027-01-01T04:48:24.8438875Z ./tests/README.md: OK
