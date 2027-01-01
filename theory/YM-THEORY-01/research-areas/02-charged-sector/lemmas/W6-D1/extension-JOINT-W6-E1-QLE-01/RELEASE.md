@@ -1,0 +1,1 @@
+Public-safe original research packet, AI-assisted, author review and independent scientific review pending. No protected/private prompt or credentials; no claim of priority over elementary inequalities. Intended review-only conditional finite result. No new paid compute or scheduler.

@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "budget_and_comparison": 76800,
+    "cap_and_combined": 65280,
+    "fixtures": 38400,
+    "half_retention": 11146
+  },
+  "rare_edge_obstruction": [
+    {
+      "actual_energy": "0",
+      "chi_squared": "1",
+      "lower_tail_cost": "1/2",
+      "n": 2,
+      "reference_energy": "1"
+    },
+    {
+      "actual_energy": "0",
+      "chi_squared": "1/3",
+      "lower_tail_cost": "1/4",
+      "n": 4,
+      "reference_energy": "1"
+    },
+    {
+      "actual_energy": "0",
+      "chi_squared": "1/15",
+      "lower_tail_cost": "1/16",
+      "n": 16,
+      "reference_energy": "1"
+    },
+    {
+      "actual_energy": "0",
+      "chi_squared": "1/63",
+      "lower_tail_cost": "1/64",
+      "n": 64,
+      "reference_energy": "1"
+    },
+    {
+      "actual_energy": "0",
+      "chi_squared": "1/255",
+      "lower_tail_cost": "1/256",
+      "n": 256,
+      "reference_energy": "1"
+    },
+    {
+      "actual_energy": "0",
+      "chi_squared": "1/1023",
+      "lower_tail_cost": "1/1024",
+      "n": 1024,
+      "reference_energy": "1"
+    }
+  ],
+  "scope": "synthetic exact integer and rational checks; not Wilson simulation"
+}

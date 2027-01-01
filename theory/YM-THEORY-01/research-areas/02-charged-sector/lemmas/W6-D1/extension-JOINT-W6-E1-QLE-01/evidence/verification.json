@@ -1,0 +1,89 @@
+{
+  "schema": "qle-local-kernel-receipt.v1",
+  "checked_at": "2027-01-01T04:42:01Z",
+  "toolchain": "leanprover/lean4:v4.19.0",
+  "lean_commit": "6caaee842e94",
+  "source": "lean/JointEnergy.lean",
+  "source_sha256": "15bad3a28f5636130ff8f5773df05496060e675c76a8380a1e32c60ed3ac2201",
+  "source_release_url": "https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst",
+  "observed_release_archive_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "command": "lean lean/JointEnergy.lean",
+  "exit_code": 0,
+  "verification_mode": "actual local core Lean compiler/kernel; no Actions job",
+  "axiom_policy_pass": true,
+  "log_sha256": "6b47ceb6bd444667e4c4a1613e077638b54bb460d0a470c40b52407236ca5561",
+  "declarations": [
+    {
+      "id": "helper",
+      "declaration": "JointQLE.total_domination",
+      "statement": "theorem total_domination (xs : List Atom) (f g : Atom \u2192 Nat) (P Q : Nat)\n    (h : \u2200 a \u2208 xs, P * f a \u2264 Q * g a) :\n    P * total f xs \u2264 Q * total g xs",
+      "statement_sha256": "b0a0cdffcb952c639522d1f6e458193f206e7d949f67eae5d4dc8f1feafcc470",
+      "axioms": [
+        "propext"
+      ],
+      "verdict": "PASS",
+      "scope": "exact finite Nat statement only"
+    },
+    {
+      "id": "R01.H01",
+      "declaration": "JointQLE.bad_mass_budget",
+      "statement": "theorem bad_mass_budget (xs : List Atom) (D t : Nat) :\n    ((D-t)*(D-t)) * total (bm t) xs \u2264 total (score D) xs",
+      "statement_sha256": "162d85f8728d4fa567291cafe89afdd270a397789288be8ffe424d8fd014ee24",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "verdict": "PASS",
+      "scope": "exact finite Nat statement only"
+    },
+    {
+      "id": "R01.H02",
+      "declaration": "JointQLE.bad_energy_cap",
+      "statement": "theorem bad_energy_cap (xs : List Atom) (t c K : Nat)\n    (hc : \u2200 a \u2208 xs, a.density < t \u2192 c * a.energy \u2264 K) :\n    c * total (be t) xs \u2264 K * total (bm t) xs",
+      "statement_sha256": "eb9cf4e6552932090c0e47aca6e012680371d7ca0ba9b1b91610ea3479aca443",
+      "axioms": [
+        "propext"
+      ],
+      "verdict": "PASS",
+      "scope": "exact finite Nat statement only"
+    },
+    {
+      "id": "R02.H01",
+      "declaration": "JointQLE.reference_comparison",
+      "statement": "theorem reference_comparison (xs : List Atom) (t : Nat) :\n    t * total ref xs \u2264 total act xs + t * total (be t) xs",
+      "statement_sha256": "beea36e6f5c449afa49f1be5017241a55056b022d2c0b5584e95656a471d1a77",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "verdict": "PASS",
+      "scope": "exact finite Nat statement only"
+    },
+    {
+      "id": "R02.H02",
+      "declaration": "JointQLE.coupled_budget",
+      "statement": "theorem coupled_budget (xs : List Atom) (D t c K : Nat)\n    (hc : \u2200 a \u2208 xs, a.density < t \u2192 c * a.energy \u2264 K) :\n    (c*((D-t)*(D-t))) * (t * total ref xs) \u2264\n      (c*((D-t)*(D-t))) * total act xs + t*K*total (score D) xs",
+      "statement_sha256": "52a4371894ce44ccd0a6dfe5816a487e4be9fa61e23c412709921e84f8a528e0",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "verdict": "PASS",
+      "scope": "exact finite Nat statement only"
+    },
+    {
+      "id": "R02.H03",
+      "declaration": "JointQLE.half_retention",
+      "statement": "theorem half_retention (xs : List Atom) (D t c K : Nat)\n    (hc : \u2200 a \u2208 xs, a.density < t \u2192 c * a.energy \u2264 K)\n    (hsmall : 2*(t*K*total (score D) xs) \u2264\n      (c*((D-t)*(D-t)))*(t*total ref xs)) :\n    (c*((D-t)*(D-t)))*(t*total ref xs) \u2264\n      2*((c*((D-t)*(D-t)))*total act xs)",
+      "statement_sha256": "f3a57c89f656e75d11c138ec097664d129be4337bbb8b035ee1a8085537b8600",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "verdict": "PASS",
+      "scope": "exact finite Nat statement only"
+    }
+  ],
+  "physical_hypotheses_status": "OPEN",
+  "external_acceptance": false
+}

@@ -1,0 +1,104 @@
+{
+  "schema": "qle-research-batch.v1",
+  "batch_id": "W6-D1-E1-QLE-01",
+  "classification": "public-safe",
+  "status": "partial-review-ready",
+  "parent_dependency": {
+    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/154",
+    "head": "6a9543fd3c68ad7017d83be68082518bc88b57a4"
+  },
+  "paper": {
+    "source": "manuscript.md",
+    "source_sha256": "a23acaf589d15aa942f1108e900a06d67196f605f4fe29f6120e8ee7d339ebf3",
+    "pdf": "Research_Paper.pdf",
+    "pdf_sha256": "79ee7b3af5213ff9cca24174796a47c58df3edc53e67642000bfbb76dae7a327",
+    "independent_review": false
+  },
+  "reductions": [
+    "R01",
+    "R02"
+  ],
+  "hypotheses": [
+    {
+      "id": "R01.H01",
+      "declaration": "JointQLE.bad_mass_budget",
+      "statement": "theorem bad_mass_budget (xs : List Atom) (D t : Nat) :\n    ((D-t)*(D-t)) * total (bm t) xs \u2264 total (score D) xs",
+      "statement_sha256": "162d85f8728d4fa567291cafe89afdd270a397789288be8ffe424d8fd014ee24",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "verdict": "PASS",
+      "scope": "exact finite Nat statement only"
+    },
+    {
+      "id": "R01.H02",
+      "declaration": "JointQLE.bad_energy_cap",
+      "statement": "theorem bad_energy_cap (xs : List Atom) (t c K : Nat)\n    (hc : \u2200 a \u2208 xs, a.density < t \u2192 c * a.energy \u2264 K) :\n    c * total (be t) xs \u2264 K * total (bm t) xs",
+      "statement_sha256": "eb9cf4e6552932090c0e47aca6e012680371d7ca0ba9b1b91610ea3479aca443",
+      "axioms": [
+        "propext"
+      ],
+      "verdict": "PASS",
+      "scope": "exact finite Nat statement only"
+    },
+    {
+      "id": "R02.H01",
+      "declaration": "JointQLE.reference_comparison",
+      "statement": "theorem reference_comparison (xs : List Atom) (t : Nat) :\n    t * total ref xs \u2264 total act xs + t * total (be t) xs",
+      "statement_sha256": "beea36e6f5c449afa49f1be5017241a55056b022d2c0b5584e95656a471d1a77",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "verdict": "PASS",
+      "scope": "exact finite Nat statement only"
+    },
+    {
+      "id": "R02.H02",
+      "declaration": "JointQLE.coupled_budget",
+      "statement": "theorem coupled_budget (xs : List Atom) (D t c K : Nat)\n    (hc : \u2200 a \u2208 xs, a.density < t \u2192 c * a.energy \u2264 K) :\n    (c*((D-t)*(D-t))) * (t * total ref xs) \u2264\n      (c*((D-t)*(D-t))) * total act xs + t*K*total (score D) xs",
+      "statement_sha256": "52a4371894ce44ccd0a6dfe5816a487e4be9fa61e23c412709921e84f8a528e0",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "verdict": "PASS",
+      "scope": "exact finite Nat statement only"
+    },
+    {
+      "id": "R02.H03",
+      "declaration": "JointQLE.half_retention",
+      "statement": "theorem half_retention (xs : List Atom) (D t c K : Nat)\n    (hc : \u2200 a \u2208 xs, a.density < t \u2192 c * a.energy \u2264 K)\n    (hsmall : 2*(t*K*total (score D) xs) \u2264\n      (c*((D-t)*(D-t)))*(t*total ref xs)) :\n    (c*((D-t)*(D-t)))*(t*total ref xs) \u2264\n      2*((c*((D-t)*(D-t)))*total act xs)",
+      "statement_sha256": "f3a57c89f656e75d11c138ec097664d129be4337bbb8b035ee1a8085537b8600",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "verdict": "PASS",
+      "scope": "exact finite Nat statement only"
+    }
+  ],
+  "helper": {
+    "id": "helper",
+    "declaration": "JointQLE.total_domination",
+    "statement": "theorem total_domination (xs : List Atom) (f g : Atom \u2192 Nat) (P Q : Nat)\n    (h : \u2200 a \u2208 xs, P * f a \u2264 Q * g a) :\n    P * total f xs \u2264 Q * total g xs",
+    "statement_sha256": "b0a0cdffcb952c639522d1f6e458193f206e7d949f67eae5d4dc8f1feafcc470",
+    "axioms": [
+      "propext"
+    ],
+    "verdict": "PASS",
+    "scope": "exact finite Nat statement only"
+  },
+  "verification_receipt": "evidence/verification.json",
+  "verification_sha256": "660cb9ed748fda9f1a3fb3fc0bc806fbb5bc9dc1bf721abe822ce06e5a000709",
+  "physical_obligations": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+  ],
+  "physical_status": "OPEN",
+  "official_submission": "sole writer eligibility pending"
+}
