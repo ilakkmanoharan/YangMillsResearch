@@ -1,0 +1,2 @@
+PASS: 26,912 exact rational inequalities and counterexample checks; seed 20261231.
+Scope: finite discrete measures only; no Lean, Wilson physical or continuum theorem check.
