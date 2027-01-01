@@ -1,0 +1,58 @@
+name: GAR-01 exact scalar Lean audit
+on:
+  push:
+    branches: ['research/gar-01-r04-h01-manual-20261231']
+    paths:
+      - 'theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-RLB-01-R04-H01-GAR-01/lean/**'
+      - '.github/workflows/gar-01-exact-audit.yml'
+permissions:
+  contents: read
+jobs:
+  exact-kernel:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-RLB-01-R04-H01-GAR-01
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --silent --show-error https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o /tmp/gar-lean.tar.zst
+          tar --zstd -xf /tmp/gar-lean.tar.zst -C /tmp
+          /tmp/lean-4.19.0-linux/bin/lean --version | grep -F 'version 4.19.0'
+          echo /tmp/lean-4.19.0-linux/bin >> "$GITHUB_PATH"
+      - name: Pin mathlib and obtain dependency cache
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake update
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = c44e0c8ee63ca166450922a373c7409c5d26b00b
+          lake exe cache get
+      - name: Exact source kernel and axiom audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum lean/GaugeAnchorRefresh.lean lean-toolchain lakefile.toml
+          if grep -En '\b(sorry|admit|axiom)\b' lean/GaugeAnchorRefresh.lean; then exit 1; fi
+          lake env lean lean/GaugeAnchorRefresh.lean | tee /tmp/gar-kernel.log
+          python3 - <<'PY'
+          import re, pathlib
+          log = pathlib.Path('/tmp/gar-kernel.log').read_text()
+          names = ['residual_interval','normalized_residual_interval','diagonal_min_ratio','offdiag_ratio']
+          for name in names:
+              m = re.search(r"'GaugeAnchorRefresh\."+name+r"' depends on axioms: \[([^\]]*)\]",log)
+              assert m, name
+              assert set(s.strip() for s in m.group(1).split(',') if s.strip()) <= {'propext','Classical.choice','Quot.sound'}, m.group(0)
+          assert 'sorryAx' not in log
+          print('Four exact declarations; permitted axiom dependencies only')
+          PY
+          python3 experiments/check.py > /tmp/gar-regression.json
+          diff -u evidence/regression.json /tmp/gar-regression.json
+          cat /tmp/gar-regression.json
+          sha256sum -c SHA256SUMS
