@@ -1,0 +1,71 @@
+{
+  "batch_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.GAR-01.R04.H02.WSB-01",
+  "checked_at": "2027-01-01T05:32:34.5461209Z",
+  "run_id": 53094855208,
+  "job_id": 164414423435,
+  "checker_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/53094855208/job/164414423435",
+  "head_sha": "7562f85b26bf1d9b956f450784cdf514adf99462",
+  "toolchain": "leanprover/lean4:v4.19.0",
+  "lean_commit": "6caaee842e94",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "command": "lake env lean lean/WeightedSurvivalBridge.lean",
+  "source_path": "lean/WeightedSurvivalBridge.lean",
+  "source_sha256": "9afefaaf852a6ac50414eefc92e4da4e6ae4247c7b5d4dff5421b14ece5cbf3a",
+  "source_git_blob": "aa2d59ab81c0d241c246654ae91d334aa582b0dc",
+  "toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "lakefile_sha256": "15020e6410d7f9dd1368e745b5760564652c64d1dffe692dd002d8e8369e8bbd",
+  "verdict": "pass",
+  "statement_match": true,
+  "axiom_policy_pass": true,
+  "declarations": [
+    {
+      "declaration": "WeightedSurvivalBridge.interval_quadratic",
+      "statement": "(l u x : \u211d) (hl : l \u2264 x) (hu : x \u2264 u) :\n    x^2 \u2264 (l+u)*x-l*u",
+      "statement_sha256": "18efd8a91215a504c760d534cb1a281a44e0b3f8c95f1b12578ce465cbe15d47",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "scalar"
+    },
+    {
+      "declaration": "WeightedSurvivalBridge.kantorovich_second_moment",
+      "statement": "(l u m s : \u211d)\n    (hl : 0 < l) (hu : 0 < u) (hm : 0 < m)\n    (hs : s \u2264 (l+u)*m-l*u) :\n    s/m^2 \u2264 (l+u)^2/(4*l*u)",
+      "statement_sha256": "2bdc61505c07d686b3bce00db2504ba33bfe9e1204a9994fcaaf8f0517e949c1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "scalar"
+    },
+    {
+      "declaration": "WeightedSurvivalBridge.ground_bridge_two_step",
+      "statement": "(k1 k2 hx hy hz lam : \u211d)\n    (hX : 0 < hx) (hY : 0 < hy) (hL : 0 < lam) :\n    (k1*hy/(lam*hx))*(k2*hz/(lam*hy)) =\n      (k1*k2)*hz/(lam^2*hx)",
+      "statement_sha256": "d1d1d5c06adfa0aa44dd8f9f483db2619536de99f4cacc6e04cf599821550bc5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "scalar"
+    },
+    {
+      "declaration": "WeightedSurvivalBridge.weighted_exception_budget",
+      "statement": "{\u03b9 : Type*} (I : Finset \u03b9)\n    (w b e : \u03b9 \u2192 \u211d) (M K : \u211d)\n    (hw : \u2200 i \u2208 I, 0 \u2264 w i) (hW : \u2211 i \u2208 I, w i = 1)\n    (hb : \u2200 i \u2208 I, b i \u2264 M+e i)\n    (he : \u2211 i \u2208 I, w i*e i \u2264 K) :\n    \u2211 i \u2208 I, w i*b i \u2264 M+K",
+      "statement_sha256": "f00614ffd261128e009bfe15ada87d9ca2ca02e976a8df5004f95a652776de51",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "finite sum"
+    }
+  ],
+  "regression_checks": 33966,
+  "regression_status": "PASS",
+  "original_packet_checksums": "PASS",
+  "physical_R04_H01_H02": "OPEN",
+  "note": "One harmless Lean tactic linter warning; no sorryAx. Exact source remote readback matched."
+}

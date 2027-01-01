@@ -1,0 +1,59 @@
+{
+  "batch_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.GAR-01.R04.H02.WSB-01",
+  "parent": {
+    "number": 167,
+    "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/167",
+    "head": "7562f85b26bf1d9b956f450784cdf514adf99462",
+    "draft": false,
+    "base": "research/gar-01-r04-h01-manual-20261231",
+    "state": "open"
+  },
+  "components": [
+    {
+      "number": 164,
+      "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/164",
+      "head": "c49d7ca1553f3599efe05a6ea9ced99d1c7caf2e",
+      "draft": false,
+      "base": "research/gar-01-r04-h01-manual-20261231",
+      "state": "open",
+      "id": "R01",
+      "paper": "components/R01/Research_Paper.pdf",
+      "hypotheses": [
+        "R01.H01",
+        "R01.H02"
+      ]
+    },
+    {
+      "number": 165,
+      "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/165",
+      "head": "c9311b1a500b01ddf105859efb1633b1cadec8e2",
+      "draft": false,
+      "base": "research/wsb-01-r04-h02-manual-20261231-r01",
+      "state": "open",
+      "id": "R02",
+      "paper": "components/R02/Research_Paper.pdf",
+      "hypotheses": [
+        "R02.H01",
+        "R02.H02"
+      ]
+    },
+    {
+      "number": 166,
+      "url": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/166",
+      "head": "a635e7ffbc3f3479c6b6684c6b3d4d6dd716d7f6",
+      "draft": false,
+      "base": "research/wsb-01-r04-h02-manual-20261231-r02",
+      "state": "open",
+      "id": "R03",
+      "paper": "components/R03/Research_Paper.pdf",
+      "hypotheses": [
+        "R03.H01",
+        "R03.H02"
+      ]
+    }
+  ],
+  "status": "PARTIAL_REVIEWABLE",
+  "reuse_reason": "Interdependent hypotheses share substantive companion paper, no duplicate publication IDs; strict unique-document manifest gate not certified.",
+  "official_writer": "existing sole PR Watch",
+  "official_exact_target": "No confirmed matching registered official target; no official submission receipt."
+}

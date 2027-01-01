@@ -1,0 +1,16 @@
+{
+  "seed": 20270101,
+  "counts": {
+    "interval_moment": 8000,
+    "sharp_two_atom": 8000,
+    "ground_bridge_identity": 4800,
+    "endpoint_first_marginals": 1600,
+    "survival_bridge_mixture": 1600,
+    "squared_path_identity": 3983,
+    "weighted_exception_budget": 3983,
+    "opposed_thinned_residual": 2000
+  },
+  "total": 33966,
+  "status": "PASS",
+  "scope": "exact rational surrogate transfer/bridge and weighted likelihood proofs; no physical Wilson samples"
+}

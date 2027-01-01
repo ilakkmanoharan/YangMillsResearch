@@ -1,0 +1,32 @@
+2027-01-01T05:31:11.8714842Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+2027-01-01T05:32:30.3711140Z 9afefaaf852a6ac50414eefc92e4da4e6ae4247c7b5d4dff5421b14ece5cbf3a  lean/WeightedSurvivalBridge.lean
+2027-01-01T05:32:34.4648832Z lean/WeightedSurvivalBridge.lean:34:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+2027-01-01T05:32:34.4650881Z 'WeightedSurvivalBridge.interval_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T05:32:34.4651804Z 'WeightedSurvivalBridge.kantorovich_second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T05:32:34.4652710Z 'WeightedSurvivalBridge.ground_bridge_two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T05:32:34.4653720Z 'WeightedSurvivalBridge.weighted_exception_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T05:32:34.5461209Z Four exact declarations; permitted axiom dependencies only
+2027-01-01T05:32:37.2492998Z   "status": "PASS",
+2027-01-01T05:32:37.2508170Z ./COMPONENTS.md: OK
+2027-01-01T05:32:37.2508618Z ./CONJECTURES.md: OK
+2027-01-01T05:32:37.2509103Z ./LEAN_AUDIT.md: OK
+2027-01-01T05:32:37.2509478Z ./OPEN_PROBLEMS.md: OK
+2027-01-01T05:32:37.2509917Z ./PUBLICATION_RECEIPTS.md: OK
+2027-01-01T05:32:37.2510345Z ./README.md: OK
+2027-01-01T05:32:37.2510720Z ./REDUCTIONS.md: OK
+2027-01-01T05:32:37.2511133Z ./RELEASE.md: OK
+2027-01-01T05:32:37.2511642Z ./Research_Paper.pdf: OK
+2027-01-01T05:32:37.2512006Z ./VERIFICATION_MATRIX.md: OK
+2027-01-01T05:32:37.2512391Z ./components/R01/Research_Paper.pdf: OK
+2027-01-01T05:32:37.2512825Z ./components/R01/manuscript.md: OK
+2027-01-01T05:32:37.2513285Z ./components/R02/Research_Paper.pdf: OK
+2027-01-01T05:32:37.2513746Z ./components/R02/manuscript.md: OK
+2027-01-01T05:32:37.2514727Z ./components/R03/Research_Paper.pdf: OK
+2027-01-01T05:32:37.2515238Z ./components/R03/manuscript.md: OK
+2027-01-01T05:32:37.2515718Z ./evidence/regression.json: OK
+2027-01-01T05:32:37.2516321Z ./experiments/check.py: OK
+2027-01-01T05:32:37.2516718Z ./lakefile.toml: OK
+2027-01-01T05:32:37.2517384Z ./lean-toolchain: OK
+2027-01-01T05:32:37.2517799Z ./lean/WeightedSurvivalBridge.lean: OK
+2027-01-01T05:32:37.2518464Z ./manuscript.md: OK
+2027-01-01T05:32:37.2518825Z ./tests/README.md: OK

@@ -1,0 +1,2 @@
+# One integrated WSB-01 batch
+R01 exact transfer/bridge (H01/H02 inseparable); R02 sharp block and weighted exception criterion (H01/H02 and scalar/finite proof helpers are one substantive derivation); R03 opposed-prefix obstruction/squared-Doob path formula (H01/H02 inseparable). Distinct self-contained companion sources/PDFs; do not duplicate supporting papers. Parent integrates exact companion commits once. Dependency GAR-01 #163. No new official writer or research lease.
