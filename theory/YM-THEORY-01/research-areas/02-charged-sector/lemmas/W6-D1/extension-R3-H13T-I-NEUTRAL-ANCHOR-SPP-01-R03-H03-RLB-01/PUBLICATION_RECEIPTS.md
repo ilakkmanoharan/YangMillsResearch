@@ -1,0 +1,2 @@
+# Publication status
+This is an AI-assisted conditional research continuation (one coherent paper). No DOI, external peer review, external venue acceptance or official proof-target submission is claimed. Owner repository review and execution-lab handoff are distinct roles for the same batch; no second research lease. Existing sole official submission writer retains upstream eligibility and delivery. The paper does not claim the physical hypothesis is solved.
