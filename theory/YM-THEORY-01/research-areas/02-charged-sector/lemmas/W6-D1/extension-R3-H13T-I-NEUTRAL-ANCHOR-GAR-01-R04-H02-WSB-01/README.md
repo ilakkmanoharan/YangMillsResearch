@@ -1,0 +1,2 @@
+# WSB-01 — R04.H02 weighted Wilson survival bridge
+One integrated review batch: exact finite ground-state transfer bridge and specified endpoint-first coupling, actual interior block conditional, sharp action-oscillation/tilted-variance comparison, weighted exceptions, opposed-prefix obstruction and squared-Doob path identity. Actual original joint survivor-law equivalence and cutoff-uniform physical weighted estimates OPEN. Reproduce python3 experiments/check.py; pinned Lean 4.19.0 / Mathlib project, actual separate audit receipt.

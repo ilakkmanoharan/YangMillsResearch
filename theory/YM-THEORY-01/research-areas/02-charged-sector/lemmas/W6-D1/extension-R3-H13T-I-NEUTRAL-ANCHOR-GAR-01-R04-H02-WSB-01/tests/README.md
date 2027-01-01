@@ -1,0 +1,1 @@
+Run python3 experiments/check.py. Exact rational surrogate tests of interval bound sharpness, synthetic reversible transfer bridges, selected mixture and squared-path identities. Not Wilson samples. Run Lean only in the trusted pinned checker and preserve actual receipt.
