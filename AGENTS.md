@@ -87,3 +87,16 @@ Follow [repository role](designs/REPOSITORY_ROLE.md). Use immutable evidence, ex
 ## Research project observability v1
 
 Follow [project observability](designs/RESEARCH_PROJECT_OBSERVABILITY.md) and [checkpoint](research/observability/STATUS.md). Read-only publication-facing projection. Do not create or lease execution tasks; private content remains private. Use stable IDs, objective milestone, nested reduction/hypothesis issues, exact Lean evidence and explicit blockers. Do not infer a completed proof from PR status or copied artifacts. Keep existing task ownership; do not acquire an independent execution lease.
+
+<!-- scilayer-production-profile-gate-v1:start -->
+## Mandatory SciLayer production/profile completion — owner directive 2027-01-01
+
+For every owner-authorized public-safe preprint, the existing authorized publication workflow must complete GitHub → Vercel production → Ilakkuvaselvi Manoharan's author profile. A review PR, branch commit, upload, preview deployment or submission is not a completed publication.
+
+1. Deduplicate by research ID, slug and version; preserve the pinned canonical source, exact manuscript/PDF, evidence and truthful proof status. Label conditional results, unchecked Lean candidates, open obligations, AI assistance and independent review status accurately. Respect release authorization, rights, privacy, fees and venue rules.
+2. Add the approved paper and metadata in SciLayer (`content/articles/<slug>/`, `public/papers/<slug>/Research_Paper.pdf`), with the author ORCID `0009-0008-8073-5416`, actual release date, appropriate preprint status and correct catalog and author-project mappings (`content/articles/catalog.json`, `content/articles/projects.json`). Never inflate publication counts or points.
+3. Publish the authorized release to SciLayer's production-connected `main`, verify its actual Vercel production deployment is Ready, then read back the canonical live article and matching PDF and the exact paper title/link under its correct project at https://sci-layer.vercel.app/authors/0009-0008-8073-5416 . A PR or preview alone must never count as published.
+4. Record the exact production commit, deployment URL, live article/PDF/profile links, verification timestamp and verified status in the individual and hourly publication receipts. If any check fails, report the concrete blocker and reconcile using the existing authorized workflow; do not represent pending or blocked items as published.
+5. Follow SciLayer's canonical [AGENTS.md](https://github.com/ilakkmanoharan/SciLayer/blob/main/AGENTS.md) and [content publication checklist](https://github.com/ilakkmanoharan/SciLayer/blob/main/content/README.md). No duplicate venue submission, new writer, new scheduler or additional paid compute. The existing single writer owns publication; passive backup repositories preserve exact observed evidence and must never deploy or schedule jobs.
+
+<!-- scilayer-production-profile-gate-v1:end -->
