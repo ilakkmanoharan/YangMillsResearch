@@ -1,0 +1,62 @@
+-- CANDIDATE ONLY; no Lean acceptance claimed. Initial 90-second check timed out.
+import Mathlib.MeasureTheory.Integral.Bochner.Set
+import Mathlib.Analysis.SpecialFunctions.Exp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Ring
+
+open MeasureTheory Set Filter
+
+namespace YMTail
+
+theorem laplace_tail {α : Type*} [MeasurableSpace α]
+    (μ : Measure α) [IsFiniteMeasure μ] (E : α → ℝ)
+    (hm : Measurable E) (hn : ∀ x, 0 ≤ E x)
+    (a b : ℝ) (ha : 1 ≤ a) (hb : 0 < b) :
+    a * (∫ x, Real.exp (-(a*b) * E x) ∂μ) ≤
+      a * μ.real {x | b * E x < 1} + μ.real univ := by
+  let A : Set α := {x | b * E x < 1}
+  let f : α → ℝ := fun x => Real.exp (-(a*b) * E x)
+  have ha0 : 0 < a := by linarith
+  have hA : MeasurableSet A := measurableSet_lt (measurable_const.mul hm) measurable_const
+  have hf1 (x : α) : f x ≤ 1 := by
+    apply Real.exp_le_one_iff.mpr
+    exact mul_nonpos_of_nonpos_of_nonneg (neg_nonpos.mpr (mul_nonneg ha0.le hb.le)) (hn x)
+  have hfi : Integrable f μ := by
+    apply Integrable.mono' (integrable_const (1 : ℝ))
+    · exact (Real.continuous_exp.measurable.comp (measurable_const.mul hm)).aestronglyMeasurable
+    · filter_upwards with x
+      change ‖Real.exp (-(a*b) * E x)‖ ≤ 1
+      rw [Real.norm_eq_abs, abs_of_pos (Real.exp_pos _)]
+      exact hf1 x
+  have hl : (∫ x in A, f x ∂μ) ≤ μ.real A := by
+    calc
+      _ ≤ ∫ x in A, (1 : ℝ) ∂μ :=
+        integral_mono_ae hfi.integrableOn (integrable_const _) (ae_of_all _ hf1)
+      _ = _ := by simp [setIntegral_const, smul_eq_mul]
+  have hex : Real.exp (-a) ≤ 1/a := by
+    rw [Real.exp_neg, ← one_div]
+    apply one_div_le_one_div_of_le ha0
+    linarith [Real.add_one_le_exp a]
+  have hh : (∫ x in Aᶜ, f x ∂μ) ≤ (1/a) * μ.real univ := by
+    calc
+      _ ≤ ∫ x in Aᶜ, (1/a : ℝ) ∂μ := by
+        apply integral_mono_ae hfi.integrableOn (integrable_const _)
+        filter_upwards [ae_restrict_mem hA.compl] with x hx
+        have hx' : 1 ≤ b * E x := le_of_not_gt hx
+        have hmul : a ≤ (a*b)*E x := by
+          simpa [mul_assoc] using mul_le_mul_of_nonneg_left hx' ha0.le
+        exact (Real.exp_le_exp.mpr (by linarith : -(a*b)*E x ≤ -a)).trans hex
+      _ ≤ ∫ x, (1/a : ℝ) ∂μ :=
+        setIntegral_le_integral (integrable_const _) (ae_of_all _ fun _ => by positivity)
+      _ = _ := by simp [integral_const, smul_eq_mul, mul_comm]
+  change a * (∫ x, f x ∂μ) ≤ a * μ.real A + μ.real univ
+  rw [← integral_add_compl hA hfi]
+  calc
+    _ ≤ a * (μ.real A + (1/a) * μ.real univ) :=
+      mul_le_mul_of_nonneg_left (add_le_add hl hh) ha0.le
+    _ = _ := by field_simp; ring
+
+#print axioms laplace_tail
+end YMTail
