@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "program_id": "QICM",
+  "title": "Quantum Information–Curvature–Mass Gap Research Program",
+  "version": "2027-01-01",
+  "research_direction": "Ilakkuvaselvi Manoharan",
+  "scope": "Owner-directed, AI-assisted research roadmap, not an article or proof submission. No newly verified proofs or external submission receipts.",
+  "dispatch": false,
+  "execution_policy": "Existing authoritative Yang–Mills queue and single writer only. Static priorities are not live task leases; deduplicate against W6/W7 before any enqueue. Gravity-only research is cross-referenced, not dispatched from Yang–Mills repositories; the private backup is passive.",
+  "objectives": [
+    {
+      "id": "QICM-01",
+      "title": "Quantify information transfer during interaction",
+      "priority": 100,
+      "track": "quantum-information foundation",
+      "status": "proposed_formalization_of_established_identity",
+      "depends_on": [],
+      "target": "For normalized pure conditional environmental states in an ideal balanced two-path model, C=|⟨E_B,E_A⟩|, D=(1/2)|| |E_A⟩⟨E_A|−|E_B⟩⟨E_B| ||₁, and C²+D²=1; identify the reduced-state off-diagonal factor.",
+      "acceptance": "Prove exact identity and reduced-state coherence for stated assumptions; compare with known which-path complementarity; no novelty claim without review."
+    },
+    {
+      "id": "QICM-04",
+      "title": "Control disturbance likelihood and rare configurations",
+      "priority": 100,
+      "track": "flat-spacetime Yang–Mills",
+      "status": "open_model_specific_bound",
+      "depends_on": [
+        "QICM-01"
+      ],
+      "existing_alignment": [
+        "W6-D1",
+        "W7-D1"
+      ],
+      "target": "For specified common-support endpoint/separator distributions P_{a,r}, Q_{a,r}, let L=dQ/dP. Prove E_P[(L−1)²] ≤ K exp(−2μr), uniformly in cutoff a and the specified physical scaling regime; control exceptional fibers.",
+      "acceptance": "Define actual Wilson-compatible distributions, scale and admissible class; prove uniform constants and exceptional-fiber control; deduplicate against existing W6/W7 obligations."
+    },
+    {
+      "id": "QICM-05",
+      "title": "Uniform information and innovation Gram contraction",
+      "priority": 100,
+      "track": "flat-spacetime Yang–Mills",
+      "status": "open_model_specific_bound",
+      "depends_on": [
+        "QICM-04"
+      ],
+      "existing_alignment": [
+        "W6-E1",
+        "W7-E1",
+        "adaptive transport"
+      ],
+      "target": "On the explicitly chosen centered, gauge-invariant physical innovation subspaces, prove ||K_a f||₂ ≤ q||f||₂ with q<1 uniformly at fixed physical block scale, or prove the corresponding weighted multi-step bound; establish uniform Schur/Gram margin.",
+      "acceptance": "Define transport, weighting, centering, common information and admissible subspaces; prove norm compatibility, rare-block bounds, and uniform margin for actual Wilson model."
+    },
+    {
+      "id": "QICM-06",
+      "title": "Positive spectral gap from uniform physical correlation decay",
+      "priority": 100,
+      "track": "flat-spacetime Yang–Mills",
+      "status": "conditional_spectral_reduction_open_continuum",
+      "depends_on": [
+        "QICM-04",
+        "QICM-05"
+      ],
+      "existing_alignment": [
+        "W6-54",
+        "W6-55",
+        "W7-54",
+        "W7-55",
+        "OS reconstruction"
+      ],
+      "target": "For H≥0 and normalized vacuum Ω, prove a common Δ>0 bound ⟨v,e^(−tH)v⟩≤C_v e^(−Δt) on a dense spanning family in Ω⊥, using physical transfer/reconstruction; exclude spectrum in (0,Δ).",
+      "acceptance": "Positive spectral measure, fixed physical units, dense physical coverage, nontrivial renormalized observables, continuum reconstruction and survival of uniform gap; no implication from one channel alone."
+    },
+    {
+      "id": "QICM-03",
+      "title": "Curvature fluctuations from quantum stress-energy correlations",
+      "priority": 95,
+      "track": "cross-disciplinary gravity context",
+      "status": "established_framework_open_extension",
+      "depends_on": [
+        "QICM-01"
+      ],
+      "target": "Construct smeared renormalized stress-energy covariance N(f,h)=½⟨{δT(f),δT(h)}⟩; derive bounds on appropriate gauge-invariant linearized curvature observables under a specified gravitational response.",
+      "acceptance": "Renormalization, domains, conservation, smearing, background, response and stochastic-gravity assumptions; separate mean and noise."
+    },
+    {
+      "id": "QICM-07",
+      "title": "Mass gap–gravity bridge through stress-energy correlations",
+      "priority": 95,
+      "track": "cross-disciplinary Yang–Mills/gravity interface",
+      "status": "open_conditional_bridge",
+      "depends_on": [
+        "QICM-03",
+        "QICM-06"
+      ],
+      "target": "Conditional on a reconstructed gapped Yang–Mills QFT and a controlled renormalized stress tensor, obtain clustering for appropriate connected, separated smeared stress-energy correlators; propagate those estimates through a specified weak-gravity response.",
+      "acceptance": "Prove operator/domain and uniform cutoff bounds; control contact terms, infrared/boundary conditions, and response; do not infer gravitational mass gap."
+    },
+    {
+      "id": "QICM-02",
+      "title": "Gravitational environmental records and decoherence",
+      "priority": 90,
+      "track": "cross-disciplinary gravity context",
+      "status": "open_model_dependent",
+      "depends_on": [
+        "QICM-01",
+        "QICM-03"
+      ],
+      "target": "In an explicitly factorized effective two-branch model, define C_G(t)=|⟨g_B(t),g_A(t)⟩|. Test whether a strictly positive exponential decoherence rate exists in a specified regime; construct counterexamples outside it.",
+      "acceptance": "Conserved branch sources, gauge-invariant/dressed observables as appropriate, justified environment split, specified initial state and regimes, compare with known models; distinguish decoherence from collapse."
+    },
+    {
+      "id": "QICM-08",
+      "title": "Discriminate semiclassical, entangling and collapse models",
+      "priority": 85,
+      "track": "cross-disciplinary gravity context",
+      "status": "open_foundational_hypothesis",
+      "depends_on": [
+        "QICM-01",
+        "QICM-02",
+        "QICM-03",
+        "QICM-07"
+      ],
+      "target": "Compare model-dependent coherence C(t), mean stress-energy and smeared curvature correlations; derive distinct, falsifiable predictions and identify observational degeneracies.",
+      "acceptance": "State each dynamical model, consistency/energy accounting assumptions, alternative ordinary decoherence, uncertainties, and discriminating measurements; no universal collapse inference."
+    }
+  ],
+  "formalization_targets": [
+    {
+      "id": "QICM-R01.H01",
+      "objective": "QICM-01",
+      "name": "Coherence–distinguishability identity",
+      "statement": "For normalized pure states u,v, with C=|⟨u,v⟩| and D=½||uu†−vv†||₁, prove C²+D²=1 in finite dimension.",
+      "lean_target": "qicm_pure_state_coherence_distinguishability",
+      "status": "planned_unchecked"
+    },
+    {
+      "id": "QICM-R01.H02",
+      "objective": "QICM-01",
+      "name": "Reduced-state off-diagonal factor",
+      "statement": "For a normalized two-branch pure state α|A⟩⊗u+β|B⟩⊗v with orthogonal A,B and unit u,v, partial trace gives off-diagonal entry α conjugate(β)⟨v,u⟩.",
+      "lean_target": "qicm_partial_trace_off_diagonal",
+      "status": "planned_unchecked"
+    },
+    {
+      "id": "QICM-R02.H01",
+      "objective": "QICM-04",
+      "name": "Likelihood second moment implies TV control",
+      "statement": "For finite probability distributions Q≪P, L=dQ/dP, prove TV(P,Q)≤½ sqrt(E_P[(L−1)²]); extend to probability measures by Cauchy–Schwarz.",
+      "lean_target": "qicm_likelihood_chi_square_tv",
+      "status": "planned_unchecked"
+    },
+    {
+      "id": "QICM-R02.H02",
+      "objective": "QICM-04",
+      "name": "Rare-event likelihood-tail bound",
+      "statement": "For K>0 and L≥0 with E_P[L]=1 and finite E_P[L²], prove Q{L>K} ≤ E_P[L²]/K and P{L>K} ≤ E_P[L²]/K².",
+      "lean_target": "qicm_likelihood_tail_budget",
+      "status": "planned_unchecked"
+    },
+    {
+      "id": "QICM-R03.H01",
+      "objective": "QICM-05",
+      "name": "Contraction under iteration",
+      "statement": "For a bounded linear operator K on a normed space, ||K||≤q with 0≤q<1 implies ||K^n f||≤q^n||f||; extend to compatible varying spaces/operators.",
+      "lean_target": "qicm_uniform_contraction_iterate",
+      "status": "planned_unchecked"
+    },
+    {
+      "id": "QICM-R04.H01",
+      "objective": "QICM-06",
+      "name": "Positive spectral measure exclusion",
+      "statement": "If μ is a finite positive measure on [0,∞) and ∫ exp(−tE)dμ(E) ≤ C exp(−Δt) for all t≥0 with finite C and Δ>0, prove μ([0,Δ))=0. Then formulate the dense-family Hamiltonian spectral projection corollary with explicit assumptions.",
+      "lean_target": "qicm_laplace_decay_spectral_exclusion",
+      "status": "planned_unchecked"
+    },
+    {
+      "id": "QICM-R05.H01",
+      "objective": "QICM-03",
+      "name": "Positive smeared noise covariance",
+      "statement": "For a state ω on an operator algebra and finite family of centered self-adjoint observables A_i, prove ∑_{ij}c_i c_j ω({A_i,A_j}/2)≥0 for real coefficients c_i.",
+      "lean_target": "qicm_symmetric_covariance_psd",
+      "status": "planned_unchecked"
+    },
+    {
+      "id": "QICM-R06.H01",
+      "objective": "QICM-02",
+      "name": "Deterministic phase does not cause decoherence",
+      "statement": "For diagonal unitary U=diag(e^{iφ_A},e^{iφ_B}) in a two-path basis, prove |(UρU†)_{AB}|=|ρ_{AB}|; localization/collapse is not implied by deterministic phase evolution.",
+      "lean_target": "qicm_diagonal_unitary_preserves_coherence",
+      "status": "planned_unchecked"
+    }
+  ]
+}
