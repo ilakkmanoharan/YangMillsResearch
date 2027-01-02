@@ -1,0 +1,32 @@
+{
+  "id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01.H01.SPP-01.R02.H01.finite",
+  "status": "kernel_verified_restricted",
+  "scope": "Integer-count finite propensity domination only; not the full conditional-expectation statement, actual interacting Wilson law, physical contraction or continuum mass gap.",
+  "repository": "ilakkmanoharan/YangMillsResearch",
+  "pr": 154,
+  "checked_head": "5b54e0d3aecfbee94e32313fbbc4f5f66aa04082",
+  "artifact_parent": "5e90ccda6cc8c2226d136a140c1e1c075615c53d",
+  "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-SPP-01/lean/Propensity.lean",
+  "source_blob_sha": "4b772100694284efab462054464403254aabcd85",
+  "source_sha256": "fd70c8e0df24510bd90d55702e79763d6948df5e287e82dae57ee0b108443d63",
+  "declaration": "NeutralAnchorSPP.finite_propensity_domination",
+  "exact_statement": "For a list xs of atoms with natural-valued reference, surviving, defect, and natural P,Q, if P*a.surviving ≤ Q*a.reference for every a in xs, then P*survivingMoment xs ≤ Q*referenceMoment xs, where each moment sums count times defect.",
+  "toolchain": "leanprover/lean4:v4.19.0",
+  "compiler_commit": "6caaee842e94",
+  "checker_command": "/tmp/lean-4.19.0-linux/bin/lean lean/Propensity.lean",
+  "run_id": 53088767084,
+  "job_id": 164395185383,
+  "checker_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/53088767084/job/164395185383",
+  "checked_at": "2027-01-01T04:31:30.2521737Z",
+  "verdict": "success",
+  "axioms": [
+    "propext"
+  ],
+  "axiom_policy_pass": true,
+  "statement_match": "Finite certificate only; manually compared exact source against R02.H01 finite certificate.",
+  "synthetic_regression_total": 31990,
+  "actual_wilson_samples": 0,
+  "scope_limit": "R03.H01–H04 open; R01.H01–H03, R02.H02 and continuum-scope R02.H01 are analytic only.",
+  "publication_status": "Owner PR opened; no external publication or upstream acceptance.",
+  "original_status": "The v0.1 paper and audit predated the kernel run; those bytes remain immutable. This receipt supersedes NOT_RUN only for the exact finite declaration."
+}
