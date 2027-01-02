@@ -1078,6 +1078,45 @@
         "open_obligations": 1,
         "review_status": "open non-draft, read-back verified"
       }
+    },
+    {
+      "id": "YM-CSC-01",
+      "title": "Continuous Spectral Certificates for Wilson Cutoff Limits",
+      "area": "04-spectral-assembly",
+      "path": "theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-CSC-01",
+      "source_ref": "79cb3193df23d1acf97dc3bf92702b88fea3b877",
+      "pdf": "theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-CSC-01/Research_Paper.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "Public conditional preprint; eight actual physical hypotheses OPEN; six unchecked Lean candidates; zero verified Lean declarations",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/169",
+      "lab_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/109",
+      "numbered_reductions": 4,
+      "hypotheses": 8,
+      "open_obligations": 8,
+      "recorded_lean_checks": 0,
+      "exact_rational_checks": 26912,
+      "dependencies": [
+        "P100/YM-33.H1",
+        "P99/YM-32.H1",
+        "P98/R3.H1",
+        "P97/R1.H1",
+        "W6-D1",
+        "W6-E1",
+        "W6-54",
+        "W6-55"
+      ],
+      "publication": {
+        "venue": "SciLayer",
+        "status": "published_preprint",
+        "version": "1",
+        "article": "https://sci-layer.vercel.app/articles/ym-csc-01-continuous-spectral-certificates",
+        "pdf": "https://sci-layer.vercel.app/papers/ym-csc-01-continuous-spectral-certificates/Research_Paper.pdf",
+        "profile": "https://sci-layer.vercel.app/authors/0009-0008-8073-5416",
+        "production_commit": "ec2050363398af1ebe3b2e7dafb19bcf1a18ac64",
+        "deployment": "https://vercel.com/ilakkmanoharans-projects/sci-layer/PwPr8HFpvyrMGcB9NKRQ4BnEbYGy",
+        "pdf_sha256": "77dfefe9be364b67d065d41efa21070fe181fea62a852ce2fe4aec0565ab8a3a"
+      },
+      "lefttosolve_wiki": "blocked: no locally kernel-verified Lean; official targets open"
     }
   ]
 }
