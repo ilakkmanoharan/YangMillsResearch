@@ -1,0 +1,12 @@
+{
+  "work_id": "SPP-01",
+  "version": "0.2",
+  "canonical_previous_head": "6a9543fd3c68ad7017d83be68082518bc88b57a4",
+  "original_pdf_sha256": "b54f06281ee9eee04a060b8165e0001ed85e6fbbca966119f606496586a664f2",
+  "release_pdf_sha256": "4ebc136becd99fdb9d352698fa4edbf7b756583c81b8b974f4a0ffa1895708be",
+  "scope": "Verification cover addendum; original four pages rendered pixel-identical; revised editable source updates stale verification status and clarifies sufficient/not necessary selection control. No new Lean run. No manuscript-specific human/independent review recorded.",
+  "check": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/53088767084/job/164395185383",
+  "checked_declaration": "NeutralAnchorSPP.finite_propensity_domination",
+  "actual_wilson_hypotheses": "R03.H01-H04 OPEN",
+  "publication_status": "release prepared; no external receipt yet"
+}
