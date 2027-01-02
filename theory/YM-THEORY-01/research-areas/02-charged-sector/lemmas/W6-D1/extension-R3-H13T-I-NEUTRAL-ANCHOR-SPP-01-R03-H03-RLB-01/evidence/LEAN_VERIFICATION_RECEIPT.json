@@ -1,0 +1,67 @@
+{
+  "batch_id": "W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01.H01.SPP-01.R03.H03.RLB-01",
+  "checked_at": "2027-01-01T04:48:22.1089454Z",
+  "run_id": 53090350629,
+  "job_id": 164400206808,
+  "checker_url": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/53090350629/job/164400206808",
+  "head_sha": "9ab83af2962d6bc8b64d4cd441c46ec5ca172356",
+  "toolchain": "leanprover/lean4:v4.19.0",
+  "lean_commit": "6caaee842e94",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "command": "lake env lean lean/PropensityRefresh.lean",
+  "source_path": "lean/PropensityRefresh.lean",
+  "source_sha256": "3cb48ce0bfb4fb40f0a8a14277354df326203481410030d4f172d3a33cc6788a",
+  "source_git_blob": "d2cb78e5a0a44fbedf36e284d46da89623f65e97",
+  "toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "lakefile_sha256": "e477f846750abfb344a2048b1599cd2b7900c77d6f7c305bd9d1f6ff884d937c",
+  "verdict": "pass",
+  "statement_match": true,
+  "axiom_policy_pass": true,
+  "warning": "style only: Used tac1 <;> tac2 where (tac1; tac2) would suffice",
+  "declarations": [
+    {
+      "declaration": "NeutralAnchorRefresh.perspective_gap_identity",
+      "statement": "(a b c d t : ℝ) (hc : c ≠ 0) (hd : d ≠ 0) :\n    ((t * a^2 / c + (1-t) * b^2 / d) * (t*c + (1-t)*d) -\n      (t*a + (1-t)*b)^2) * (c*d) =\n      t*(1-t)*(a*d-b*c)^2",
+      "statement_sha256": "c31c4ca3c815172ce64c60fb43b9b0d83e26fae25a58ce07ea15b7a750e5ea8e",
+      "id": "R01.H01.S01",
+      "status": "kernel_verified_scalar",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "NeutralAnchorRefresh.quadratic_perspective_two",
+      "statement": "(a b c d t : ℝ)\n    (hc : 0 < c) (hd : 0 < d) (ht0 : 0 ≤ t) (ht1 : t ≤ 1) :\n    (t*a + (1-t)*b)^2 / (t*c + (1-t)*d) ≤\n      t*a^2/c + (1-t)*b^2/d",
+      "statement_sha256": "4cad7f046405955ba861918f9579e9d37d4be7f6b122fde140aed4c895ac80fb",
+      "id": "R01.H01.S02",
+      "status": "kernel_verified_scalar",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "NeutralAnchorRefresh.shell_exponential_drift",
+      "statement": "(B r s w δ : ℝ)\n    (hB : 0 < B) (hrl : 3*B/4 ≤ r) (hsl : 3*B/4 ≤ s)\n    (hr : r ≤ B) (hs : s ≤ B) (hw : 2*r-s ≤ w) (hδ : 0 ≤ δ)\n    (hid : w^2 = (2*r-s)^2 + 2*r*s*δ) :\n    w+s-2*r ≤ 2*B*δ",
+      "statement_sha256": "138a591dfa75cfef88d79c3b25ca60b2700f4b021f65219f518d7b95c88508cf",
+      "id": "R02.H02.S01",
+      "status": "kernel_verified_scalar",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "regression": {
+    "total": 41000,
+    "status": "PASS",
+    "scope": "synthetic finite rational checks"
+  },
+  "original_sha256sums": "PASS",
+  "actual_R03_H03": "OPEN",
+  "scope": "Three exact scalar declarations only; broad analytic measure and physical statements not kernel verified."
+}

@@ -1,0 +1,12 @@
+{
+  "seed": 20270101,
+  "two_point_perspective": 10000,
+  "mixture_bound": 8000,
+  "projection_bound": 8000,
+  "path_bound": 4000,
+  "shell_squared_drift": 10000,
+  "rare_selection_obstruction": 1000,
+  "total": 41000,
+  "status": "PASS",
+  "scope": "exact finite rational surrogate checks; no actual Wilson joint-history samples"
+}

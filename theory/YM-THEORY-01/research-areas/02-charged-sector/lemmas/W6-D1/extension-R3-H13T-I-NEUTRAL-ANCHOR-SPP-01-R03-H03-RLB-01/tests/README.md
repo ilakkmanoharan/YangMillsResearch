@@ -1,0 +1,1 @@
+Run `python3 experiments/check.py` from the packet root. The fixed seed, counts, scope and expected result are recorded in evidence/regression.json. For exact Lean replay use the pinned lake project and the audit commands. Numerical successes do not prove the continuum target.
