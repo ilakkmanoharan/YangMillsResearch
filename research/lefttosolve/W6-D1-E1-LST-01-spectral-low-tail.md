@@ -83,3 +83,11 @@ end OMA.R_wpc_yang_mills_existence_and_mass_gap_R1_H2_R1_H2_R1_H2_R1_H1_R1_H1_R1
 ## Execution gate
 
 Codespaces symmetrical-fishstick opened a terminal (12 GB free on workspace reported); `lean --version` returned command not found, and no Lean toolchain/cache was found at the checked default paths. Preserve pre-existing work in the Codespace. Installed and read back Lean 4.33.1 and Lake 5.0.0-src+819816b in isolated `/workspaces/ym-lean-rBFIbJ/elan`; checked out exact official Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53` in its own subdirectory. A time-bounded selective Mathlib cache setup started, and a separately written generic Laplace-envelope candidate file is in that checkout. No verified Mathlib or proof receipt at this observation. Use official claim/check/batch pathway, record exit status and axiom audit. No paid use without approval. If verification fails, repair rather than submitting an unverified reduction. SPP-01 remains distinct from this proposed reduction.
+
+## Codespaces verification checkpoint
+
+- Exact pinned Lean 4.33.1, Lake 5.0.0-src+819816b, FC commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53 verified.
+- Selective cache retrieval completed, exit 0; all 2,504 requested compiled dependency files decompressed. Remaining workspace free storage 5.3 GB. Full official root imports Mathlib; do not claim that the selective cache covers it.
+- Standalone generic candidate: [YMTailEnvelope.candidate.lean.txt](https://github.com/ilakkmanoharan/YangMillsResearch/blob/0677c73bc27d8341ba42156063f2bc5433d28313/research/lefttosolve/W6-D1-E1-LST-01/YMTailEnvelope.candidate.lean.txt).
+- Initial command `timeout 90 lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false YMTailEnvelope.lean` exited 124 (timeout), with no declaration acceptance/axiom audit. Warm-cache bounded 180-second retry was started with log `/workspaces/ym-lean-rBFIbJ/formal-conjectures/YMTailEnvelope-check.log`. No new proof receipt unless actual exit 0 and acceptable axiom list are read back.
+- Existing checked PR #400903 is independent upstream evidence, not a proof by this batch. Do not count it as a new deliverable.
