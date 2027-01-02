@@ -1,0 +1,45 @@
+{
+  "schema": "lemmapilot.publication-receipt.v1",
+  "date": "2026-12-29 Central",
+  "venue": "SciLayer",
+  "repository": "ilakkmanoharan/SciLayer",
+  "publication_commit": "8322fc7d2862da0117497fdd87857d7cb3b5d26f",
+  "vercel_status": "success, Deployment has completed",
+  "public_article_pages_verified": 2,
+  "records": [
+    {
+      "id": "W6-D1.R3.H13T-A",
+      "pr": 95,
+      "article": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-a-temporal-block-likelihood",
+      "pdf": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-a-temporal-block-likelihood/Research_Paper.pdf",
+      "addendum": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-a-temporal-block-likelihood/Verification_Addendum_v0.2.pdf",
+      "original_pdf_blob": "84e5e7c3373975f9be727bdb2748b17b1522402a",
+      "addendum_blob": "83e525edb606f1c2e84377af6b49d5bc8f441bc2",
+      "canonical_head": "1c1326ac7609de862a168b519f5aa7e5a01b4aab",
+      "publication_status": "published_preprint",
+      "article_page_verified": true,
+      "observed": "live SciLayer PUBLISHED PREPRINT, exact title/date, original PDF/addendum links, explicit scoped verification and AI disclosure; original and addendum Git blobs match; public PDF download not separately tested",
+      "independent_peer_review": false,
+      "zenodo_status": "not deposited — manuscript-specific verifiable human-conducted research basis not established; verify policy and author accountability",
+      "alphaXiv_status": "AI Track eligible subject to exact author attestations, access and dedup; no submission receipt observed",
+      "official_upstream_status": "no exact target eligibility established"
+    },
+    {
+      "id": "W6-D1.R3.H13T-C",
+      "pr": 101,
+      "article": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-c-central-twist-oscillation",
+      "pdf": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-c-central-twist-oscillation/Research_Paper.pdf",
+      "addendum": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-c-central-twist-oscillation/Verification_Addendum_v0.2.pdf",
+      "original_pdf_blob": "e5db374d51d195f80c1e40812bb9ba3903211046",
+      "addendum_blob": "512eddfa8ba072b98444203495ac13ef2ef1738f",
+      "canonical_head": "23bd11d3273d3aa164cc2d58efa62e78361142b2",
+      "publication_status": "published_preprint",
+      "article_page_verified": true,
+      "observed": "live SciLayer PUBLISHED PREPRINT, exact title/date, original PDF/addendum links, explicit scoped verification and AI disclosure; original and addendum Git blobs match; public PDF download not separately tested",
+      "independent_peer_review": false,
+      "zenodo_status": "not deposited — manuscript-specific verifiable human-conducted research basis not established; verify policy and author accountability",
+      "alphaXiv_status": "AI Track eligible subject to exact author attestations, access and dedup; no submission receipt observed",
+      "official_upstream_status": "no exact target eligibility established"
+    }
+  ]
+}

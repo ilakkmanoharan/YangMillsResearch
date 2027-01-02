@@ -637,5 +637,65 @@
     "zenodo": "pending",
     "alphaXiv": "pending",
     "official_upstream": "no exact matching eligible target demonstrated"
+  },
+  "staged_h13ta_c_verification_receipt": {
+    "date": "2026-12-29 America/Chicago",
+    "run": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52679620267",
+    "job": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52679620267/job/163030280526",
+    "receipt": "registers/verification-receipts/2026-12-29-W6-H13T-A-C-kernel-audit.json",
+    "status": "three exact scalar declarations passed; research batches still open",
+    "entries": [
+      {
+        "id": "W6-D1.R3.H13T-A",
+        "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/95",
+        "component_prs": [
+          "https://github.com/ilakkmanoharan/YangMillsResearch/pull/93",
+          "https://github.com/ilakkmanoharan/YangMillsResearch/pull/94"
+        ],
+        "head": "1c1326ac7609de862a168b519f5aa7e5a01b4aab",
+        "scoped_declarations": [
+          "H13TA.equalBlockBudget",
+          "H13TA.coarseBudgetScalar"
+        ],
+        "status": "open research PR; exact scoped scalar checker acceptance; full physical hypotheses OPEN",
+        "addendum_source": "research/YM-THEORY-01/verification-addenda/2026-12-29-H13T-A-C/H13T-A-verification-addendum-v0.2.md",
+        "addendum_pdf": "research/YM-THEORY-01/verification-addenda/2026-12-29-H13T-A-C/H13T-A-verification-addendum-v0.2.pdf"
+      },
+      {
+        "id": "W6-D1.R3.H13T-C",
+        "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/101",
+        "component_prs": [
+          "https://github.com/ilakkmanoharan/YangMillsResearch/pull/99",
+          "https://github.com/ilakkmanoharan/YangMillsResearch/pull/100"
+        ],
+        "head": "23bd11d3273d3aa164cc2d58efa62e78361142b2",
+        "scoped_declarations": [
+          "WilsonEndpoint.reciprocal_log_gap"
+        ],
+        "status": "open research PR; exact scoped scalar checker acceptance; analytic full theorem unformalized, joint physical regime OPEN",
+        "addendum_source": "research/YM-THEORY-01/verification-addenda/2026-12-29-H13T-A-C/H13T-C-verification-addendum-v0.2.md",
+        "addendum_pdf": "research/YM-THEORY-01/verification-addenda/2026-12-29-H13T-A-C/H13T-C-verification-addendum-v0.2.pdf"
+      }
+    ],
+    "scilayer_publication": {
+      "receipt": "registers/publication-receipts/2026-12-29-W6-H13T-A-C-SciLayer.json",
+      "publication_commit": "8322fc7d2862da0117497fdd87857d7cb3b5d26f",
+      "records": [
+        {
+          "id": "W6-D1.R3.H13T-A",
+          "article": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-a-temporal-block-likelihood",
+          "pdf": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-a-temporal-block-likelihood/Research_Paper.pdf",
+          "addendum": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-a-temporal-block-likelihood/Verification_Addendum_v0.2.pdf",
+          "status": "published_preprint"
+        },
+        {
+          "id": "W6-D1.R3.H13T-C",
+          "article": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-c-central-twist-oscillation",
+          "pdf": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-c-central-twist-oscillation/Research_Paper.pdf",
+          "addendum": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-c-central-twist-oscillation/Verification_Addendum_v0.2.pdf",
+          "status": "published_preprint"
+        }
+      ]
+    }
   }
 }
