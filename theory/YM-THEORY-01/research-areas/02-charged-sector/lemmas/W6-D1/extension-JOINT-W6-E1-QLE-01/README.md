@@ -1,0 +1,3 @@
+# QLE-01 — From quadratic likelihood loss to neutral energy retention
+One coherent partial review batch, not a solution of the mass gap. [Paper](Research_Paper.pdf), [source](manuscript.md), [reductions](REDUCTIONS.md), [open physical problems](OPEN_PROBLEMS.md), [Lean](lean/JointEnergy.lean), [verification matrix](VERIFICATION_MATRIX.md), [regression](evidence/regression.json), [audit](LEAN_AUDIT.md), [publication receipts](PUBLICATION_RECEIPTS.md).
+Distinct from SPP-01; no duplicate official writer or execution lease; no claim of external acceptance. Exact verification receipt controls kernel status.

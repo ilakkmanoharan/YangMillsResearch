@@ -1,0 +1,2 @@
+# W6-D1/E1 joint physical conjecture (unproved)
+For the actual renormalized Wilson neutral innovation form at fixed physical block time, a common reference transition measure with reference coercivity and D1-controlled bad likelihood mass admits a cutoff- and volume-uniform relative bad-energy estimate with loss strictly below one. Establish the exact form and uniform constants; the finite result alone is insufficient. See P1--P5.

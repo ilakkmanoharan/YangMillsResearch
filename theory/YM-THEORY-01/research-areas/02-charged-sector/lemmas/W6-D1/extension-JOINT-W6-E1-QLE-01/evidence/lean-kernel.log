@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+15bad3a28f5636130ff8f5773df05496060e675c76a8380a1e32c60ed3ac2201  lean/JointEnergy.lean
+'JointQLE.total_domination' depends on axioms: [propext]
+'JointQLE.bad_mass_budget' depends on axioms: [propext, Quot.sound]
+'JointQLE.bad_energy_cap' depends on axioms: [propext]
+'JointQLE.reference_comparison' depends on axioms: [propext, Quot.sound]
+'JointQLE.coupled_budget' depends on axioms: [propext, Quot.sound]
+'JointQLE.half_retention' depends on axioms: [propext, Quot.sound]

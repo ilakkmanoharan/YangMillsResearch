@@ -1,0 +1,4 @@
+# Exact-source local kernel audit — PASS
+Checked 2027-01-01 04:42:01 UTC (December 31, 2026, CST). Official core Lean 4.19.0 release, x86_64 Linux, commit 6caaee842e94. Downloaded public release SHA-256 6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe (observed, not a separately signed digest).
+Source SHA-256 15bad3a28f5636130ff8f5773df05496060e675c76a8380a1e32c60ed3ac2201.
+Command: lean lean/JointEnergy.lean. Exit 0; all six named axiom reports in evidence/lean-kernel.log; no sorry/admit/axiom declarations. Only propext and Quot.sound were reported. See evidence/verification.json for statement hashes and scopes. This is local actual checking, not hosted CI or external acceptance. Physical P1–P5 remain open. The exact same source is intended for the review commit; verify remote blob identity before claiming synchronization.
