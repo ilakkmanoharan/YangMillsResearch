@@ -133,3 +133,7 @@ This is an agenda, not a paper or an execution lease. The canonical research boo
 - C. Monroe et al., [A Schrödinger Cat Superposition State of an Atom](https://www.nist.gov/publications/schrodinger-cat-superposition-state-atom), 1996.
 - C. J. Myatt et al., [Decoherence of Quantum Superpositions Through Coupling to Engineering Reservoirs](https://www.nist.gov/publications/decoherence-quantum-superpositions-through-coupling-engineering-reservoirs), 2000.
 - Existing Yang–Mills work: [W6-D1 likelihood budgets](https://sci-layer.vercel.app/articles/ym-w6-likelihood-budgets), [W6-E1 innovation Gram contraction](https://sci-layer.vercel.app/articles/ym-w6-innovation-gram).
+
+## First research batch
+
+[QICM-R01: finite two-path coherence and likelihood interface](../../research/QICM-R01-20270101/README.md) — six scoped declarations kernel checked; physical endpoint/phase/continuum obligations open. Review pending.
